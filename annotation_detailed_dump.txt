@@ -1,0 +1,1709 @@
+== Keyword: adamant ==
+ - [body] This spell has an additional effect if cast with three mana of the indicated color. => 표시된 색의 마나 3개로 발동하면 추가 효과를 받는 주문입니다.
+ - [title] Adamant => 표시된 색의 마나 3개로 발동하면 추가 효과를 받는 주문입니다.
+
+== Keyword: addendum ==
+ - [body] This spell has an additional effect if you cast it during your main phase. => 당신이 본단계에서 주문을 발동하면 추가 효과를 받는 주문입니다.
+ - [title] Addendum => 당신이 본단계에서 주문을 발동하면 추가 효과를 받는 주문입니다.
+
+== Keyword: ascend ==
+ - [body] If you control ten or more permanents, you get the city's blessing for the rest of the game. => 당신이 지속물을 열 개 이상 조종하면 이 게임이 끝날 때까지 도시의 축복을 받습니다.
+ - [title] Ascend => 당신이 지속물을 열 개 이상 조종하면 이 게임이 끝날 때까지 도시의 축복을 받습니다.
+ - [title] Ascend => 승격
+
+== Keyword: channel ==
+ - [title] Channel => 변환
+
+== Keyword: cipher ==
+ - [body] After casting you may imprint this card on a creature you control. If you do, whenever that creature deals combat damage to a player you may cast a copy of this spell without paying its mana cost. => 발동 후 이 카드를 당신이 조종하는 생물에 각인할 수 있다. 그렇게 한다면, 해당 생물이 전투 피해를 플레이어에게 입힐 때마다 마나 비용을 지불하지 않고 이 주문의 복사본을 발동할 수 있다.
+ - [title] Cipher => 암호문
+
+== Keyword: constellation ==
+ - [body] This ability triggers when an enchantment enters the battlefield under your control. => 당신이 조종하는 부여마법이 전장에 들어오면 이 능력이 격발됩니다.
+ - [title] Constellation => 당신이 조종하는 부여마법이 전장에 들어오면 이 능력이 격발됩니다.
+
+== Keyword: enrage ==
+ - [body] This ability triggers whenever this creature takes damage. => 이 생물이 피해를 입을 때마다 이 능력이 격발됩니다.
+ - [title] Enrage => 이 생물이 피해를 입을 때마다 이 능력이 격발됩니다.
+ - [title] Enrage => 격노
+
+== Keyword: formirrodin ==
+ - [body] When this Equipment enters the battlefield, create a 2/2 red Rebel creature token, then attach this to it. => 이 장비가 전장에 들어올 때, 2/2 적색 반란군 생물 토큰 한 개를 만들고 그 생물에 이 장비를 부착한다.
+ - [title] For Mirrodin => 미로딘을 위하여!
+
+== Keyword: fuse ==
+ - [body] You may cast one or both halves of this card out of your hand. => 당신은 이 카드의 한쪽 또는 양쪽을 손에서 발동할 수 있다.
+ - [title] Fuse => 융합
+
+== Keyword: gift_rhystic_study ==
+ - [body] You may promise an opponent a gift as you cast this spell. If you do, they conjure a card named Rhystic Study onto the battlefield before its other effects. => 당신은 이 주문을 발동하면서 상대에게 선물을 약속할 수 있다. 그렇게 한다면, 상대는 다른 효과보다 먼저 이름이 리스틱 연구라는 카드를 전장으로 부른다.
+ - [title] Gift a Rhystic Study => 리스틱 연구 선물하기
+
+== Keyword: impending ==
+ - [body] If you cast this spell for its impending cost, it enters with  time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it. => 임박 비용을 지불하여 이 주문을 발동한다면, 시간 카운터 numeral개를 가지고 전장에 들어오고 마지막 카운터가 제거될 때까지 생물이 아니다. 당신의 종료단 시작에 시간 카운터 한 개를 제거한다.
+ - [title] Impending => 
+
+== Keyword: impending_header ==
+ - [body] Impending => 임박 numeral
+ - [title] Impending_Header => 임박 numeral
+
+== Keyword: instantsorceryspellscast ==
+ - [body] Currently  instant/sorcery cards. => 현재 순간마법/집중마법 카드는 spellsCast장입니다.
+ - [title] InstantSorcerySpellsCast => 현재 순간마법/집중마법 카드는 spellsCast장입니다.
+
+== Keyword: intimidate ==
+ - [body] A creature with Intimidate can't be blocked except by artifact creatures and/or creatures that share a color with it. => 위협 능력을 가진 생물은 마법물체 생물과 이 생물과 색을 공유하는 생물에게만 방어될 수 있다.
+ - [title] Intimidate => 위협
+
+== Keyword: landfall ==
+ - [body] This ability triggers when a land enters the battlefield under your control. => 당신이 조종하는 대지가 전장에 들어오면 이 능력이 격발됩니다.
+ - [title] Landfall => 당신이 조종하는 대지가 전장에 들어오면 이 능력이 격발됩니다.
+
+== Keyword: lifegainedthisturn ==
+ - [body] You have gained  life this turn. => 당신은 이 턴에 생명 lifeGained점을 얻었습니다.
+ - [title] LifeGainedThisTurn => 당신은 이 턴에 생명 lifeGained점을 얻었습니다.
+
+== Keyword: lifegainedthisturnopponent ==
+ - [body] Your opponent has gained  life this turn. => 상대는 이 턴에 생명 lifeGained점을 얻었습니다.
+ - [title] LifeGainedThisTurnOpponent => 상대는 이 턴에 생명 lifeGained점을 얻었습니다.
+
+== Keyword: magecraft ==
+ - [body] This ability triggers when you cast or copy an instant or sorcery spell. => 순간마법 또는 집중마법을 발동하거나 복사할 때 이 능력이 격발됩니다.
+ - [title] Magecraft => 마도제작술
+
+== Keyword: offspring ==
+ - [body] You may pay an additional cost as you cast a creature with Offspring. If you do, when that creature enters, create a 1/1 copy of it. => 당신은 자손을 가진 생물을 발동하면서 추가로 비용을 지불할 수 있다. 그렇게 한다면, 생물이 전장에 들어올 때, 1/1 복사본을 하나 생성한다.
+ - [body] You may pay an additional  as you cast this spell. If you do, when this creature enters, create a 1/1 copy of it. => 당신은 이 주문을 발동하면서 추가로 비용 를 지불할 수 있다. 그렇게 한다면, 이 생물이 전장에 들어올 때, 1/1 복사본을 하나 생성한다.
+ - [title] Offspring => 자손
+
+== Keyword: otherinstantsourceryspellscast ==
+ - [body] Currently  other instant/sorcery cards. => 현재 다른 순간마법/집중마법 카드는 spellsCast장입니다.
+ - [title] OtherInstantSourcerySpellsCast => 현재 다른 순간마법/집중마법 카드는 spellsCast장입니다.
+
+== Keyword: raid ==
+ - [body] This ability triggers if a creature you control attacked this turn. => 당신이 조종하는 생물이 이 턴에 공격하면 이 능력이 격발됩니다.
+ - [title] Raid => 당신이 조종하는 생물이 이 턴에 공격하면 이 능력이 격발됩니다.
+ - [title] Raid => 습격
+
+== Keyword: renown_1 ==
+ - [body] When this creature deals combat damage to a player, if it isn't renowned, put a +1/+1 counter on it, and it becomes renowned. => 이 생물이 플레이어에게 전투피해를 입힐 때, 이 생물에 명성이 없다면 +1/+1 카운터 한 개를 올려놓고 이 생물은 명성을 얻는다.
+ - [title] Renown 1 => 명성 1
+
+== Keyword: renown_n ==
+ - [body] When this creature deals combat damage to a player, if it isn't renowned, put  +1/+1 counters on it, and it becomes renowned. => 이 생물이 플레이어에게 전투피해를 입힐 때, 이 생물에 명성이 없다면 +1/+1 카운터 numeral개를 올려놓고 이 생물은 명성을 얻는다.
+ - [title] Renown => 명성 numeral
+
+== Keyword: revolt ==
+ - [body] This ability triggers if another permanent you control left the battlefield this turn. => 이 턴에 당신이 조종하는 다른 지속물이 전장을 떠나면 이 능력이 격발됩니다.
+ - [title] Revolt => 이 턴에 당신이 조종하는 다른 지속물이 전장을 떠나면 이 능력이 격발됩니다.
+ - [title] Revolt => 봉기
+
+== Keyword: spellscastthisturn ==
+ - [body] You have cast  spells this turn. => 당신은 이 턴에 주문 spellsCast개를 발동했습니다.
+ - [title] SpellsCastThisTurn => 당신은 이 턴에 주문 spellsCast개를 발동했습니다.
+
+== Keyword: spellscastthisturnopponent ==
+ - [body] Your opponent has cast  spells this turn. => 상대는 이 턴에 주문 spellsCast개를 발동했습니다.
+ - [title] SpellsCastThisTurnOpponent => 상대는 이 턴에 주문 spellsCast개를 발동했습니다.
+
+== Keyword: startyourengines ==
+ - [body] If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4. => 속도가 없다면 1에서 시작한다. 속도는 당신의 각 턴에 한 번씩, 상대가 생명점을 잃을 때 증가한다. 최대 속도는 4다.
+ - [title] Start Your Engines => 엔진에 시동 걸어!
+
+== Keyword: surge ==
+ - [body] You may cast this spell for its surge cost if you or a teammate has cast another spell this turn. => 이번 턴에 당신 또는 팀원이 다른 주문을 발동했다면, 당신은 급등 비용을 지불하여 주문을 발동할 수 있다.
+ - [title] Surge => 격동
+
+== Keyword: toxic ==
+ - [body] A player dealt combat damage by a creature with toxic also gets poison counters equal to that creature's total toxic value. => 독성을 가진 생물에게 전투피해를 입는 플레이어는 그 생물의 총 독성 값만큼 추가로 독 카운터를 받는다.
+ - [title] Toxic => 독성
+
+== Keyword: undergrowth ==
+ - [body] This ability checks the number of creature cards in your graveyard. => 이 능력은 당신의 무덤에 있는 생물 카드 수를 확인합니다.
+ - [title] Undergrowth => 이 능력은 당신의 무덤에 있는 생물 카드 수를 확인합니다.
+
+== Keyword: unknown_ability ==
+ - [body] Unknown Ability # => 알 수 없는 능력 #grpId
+ - [title] Unknown_Ability => 알 수 없는 능력 #grpId
+
+== Keyword: accept ==
+ - [body] Choose one of three random offers, then one of three random conditions. => 세 가지 무작위 제안 중 하나를 선택한 다음 세 가지 무작위 조건 중 하나를 선택합니다.
+ - [title] Accept => 수락
+
+== Keyword: adapt4 ==
+ - [title] Adapt 4 => 적응 4
+ - [body] If this creature has no +1/+1 counters on it, put four +1/+1 counters on it. => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 네 개를 올려놓는다.
+ - [title] Adapt4 => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 네 개를 올려놓는다.
+
+== Keyword: affinityforcitizens ==
+ - [body] This spell costs  less to cast for each Citizens you control. => 이 주문은 당신이 조종하는 시민 한 개당 발동하는 데 1이 덜 든다.
+ - [title] Affinity for Citizens => 시민 친화
+
+== Keyword: affinityforcreatures ==
+ - [body] This spell costs  less to cast for each creature you control. => 이 주문은 당신이 조종하는 생물 한 개당 발동하는 데 1이 덜 든다.
+ - [title] Affinity for Creatures => 생물 친화
+
+== Keyword: affinityforenchantments ==
+ - [body] This spell costs  less to cast for each enchantment you control. => 이 주문은 당신이 조종하는 부여마법 한 개당 발동하는 데 1이 덜 든다.
+ - [title] Affinity for Enchantments => 부여마법 친화
+
+== Keyword: affinityforgates ==
+ - [body] This spell costs  less to cast for each Gate you control. => 이 주문은 당신이 조종하는 관문 한 개당 발동하는 비용이 1만큼 덜 든다.
+ - [title] Affinity for Gates => 관문 친화
+
+== Keyword: affinityforhumans ==
+ - [body] This spell costs  less to cast for each Human you control. => 이 주문은 당신이 조종하는 인간 한 개당 발동하는 데 1이 덜 든다.
+ - [title] Affinity for Humans => 인간 친화
+
+== Keyword: affinityforknights ==
+ - [body] This spell costs  less to cast for each Knight you control. => 이 주문은 당신이 조종하는 기사 한 개당 발동하는 비용이 1만큼 덜 든다.
+ - [title] Affinity for Knights => 기사 친화
+
+== Keyword: affinityforoutlaws ==
+ - [body] This spell costs  less to cast for each Assassin, Mercenary, Pirate, Rogue, and/or Warlock you control. => 이 주문은 당신이 조종하는 각 암살자, 용병, 해적, 도적 및/또는 흑마법사마다 발동하는 데 1이 덜 든다.
+ - [title] Affinity for Outlaws => 무법자 친화
+
+== Keyword: affinityforsnowlands ==
+ - [body] This spell costs  less to cast for each snow land you control. => 이 주문은 당신이 조종하는 눈 대지 한 개당 발동하는 데 1이 덜 든다.
+ - [title] Affinity for Snow Lands => 눈 대지 친화
+
+== Keyword: afflict ==
+ - [body] Whenever this creature becomes blocked, defending player loses  life. => 이 생물이 방어될 때마다 수비플레이어는 생명 numeral점을 잃는다.
+ - [title] Afflict => 이 생물이 방어될 때마다 수비플레이어는 생명 numeral점을 잃는다.
+
+== Keyword: afflict1 ==
+ - [body]  => 
+ - [title] Afflict1 => 
+
+== Keyword: afflict2 ==
+ - [body]  => 
+ - [title] Afflict2 => 
+
+== Keyword: afflict3 ==
+ - [body]  => 
+ - [title] Afflict3 => 
+
+== Keyword: afflict4 ==
+ - [body]  => 
+ - [title] Afflict4 => 
+
+== Keyword: afinityforequipment ==
+ - [body] This spell costs  less to cast for each Equipment you control. => 이 주문의 발동비용은 당신이 조종하는 장비마다 1만큼 감소한다.
+ - [title] Affinity for Equipment => 장비 친화
+
+== Keyword: afterlife ==
+ - [body] When this creature dies, create this many 1/1 white and black Spirit creature tokens with flying => 이 생물이 죽을 때, 이만큼의 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰을 만든다
+ - [title] Afterlife => 이 생물이 죽을 때, 이만큼의 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰을 만든다
+
+== Keyword: afterlife1 ==
+ - [body] When this creature dies, create a 1/1 white and black Spirit creature token with flying. => 이 생물이 죽을 때, 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰 한 개를 만든다.
+ - [title] Afterlife1 => 이 생물이 죽을 때, 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰 한 개를 만든다.
+
+== Keyword: afterlife2 ==
+ - [body] When this creature dies, create two 1/1 white and black Spirit creature tokens with flying. => 이 생물이 죽을 때, 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰 두 개를 만든다.
+ - [title] Afterlife2 => 이 생물이 죽을 때, 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰 두 개를 만든다.
+
+== Keyword: afterlife3 ==
+ - [body] When this creature dies, create three 1/1 white and black Spirit creature tokens with flying. => 이 생물이 죽을 때, 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰 세 개를 만든다.
+ - [title] Afterlife3 => 이 생물이 죽을 때, 비행을 가진 1/1 백색이면서 흑색인 신령 생물 토큰 세 개를 만든다.
+
+== Keyword: aftermath ==
+ - [body] Cast this spell only from your graveyard. Then exile it. => 이 주문은 무덤에서만 발동할 수 있습니다. 발동 후에는 이 주문을 추방한다.
+ - [title] Aftermath => 이 주문은 무덤에서만 발동할 수 있습니다. 발동 후에는 이 주문을 추방한다.
+
+== Keyword: amass ==
+ - [body] Put +1/+1 counters on an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first. => 당신이 조종하는 군대 한 개에 +1/+1 카운터를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass => 당신이 조종하는 군대 한 개에 +1/+1 카운터를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass Zombies => 좀비 축적
+
+== Keyword: amass1 ==
+ - [body] Put a +1/+1 counter on an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first. => 당신이 조종하는 군대 한 개에 +1/+1 카운터 한 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass1 => 당신이 조종하는 군대 한 개에 +1/+1 카운터 한 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass Zombies 1 => 좀비 축적 1
+
+== Keyword: amass2 ==
+ - [body] Put two +1/+1 counters on an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first. => 당신이 조종하는 군대 한 개에 +1/+1 카운터 두 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass2 => 당신이 조종하는 군대 한 개에 +1/+1 카운터 두 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass Zombies 2 => 좀비 축적 2
+
+== Keyword: amass3 ==
+ - [body] Put three +1/+1 counters on an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first. => 당신이 조종하는 군대 한 개에 +1/+1 카운터 세 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass3 => 당신이 조종하는 군대 한 개에 +1/+1 카운터 세 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass Zombies 3 => 좀비 축적 3
+
+== Keyword: amass4 ==
+ - [body] Put four +1/+1 counters on an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first. => 당신이 조종하는 군대 한 개에 +1/+1 카운터 네 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass4 => 당신이 조종하는 군대 한 개에 +1/+1 카운터 네 개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass Zombies 4 => 좀비 축적 4
+
+== Keyword: amassorcs1 ==
+ - [body] Put a +1/+1 counter on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first. => 당신이 조종하는 군대에 +1/+1 카운터 한 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] AmassOrcs1 => 당신이 조종하는 군대에 +1/+1 카운터 한 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] Amass Orcs 1 => 오크 축적 1
+
+== Keyword: amassorcs2 ==
+ - [body] Put two +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first. => 당신이 조종하는 군대에 +1/+1 카운터 두 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] AmassOrcs2 => 당신이 조종하는 군대에 +1/+1 카운터 두 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] Amass Orcs 2 => 오크 축적 2
+
+== Keyword: amassorcs3 ==
+ - [body] Put three +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first. => 당신이 조종하는 군대에 +1/+1 카운터 세 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] AmassOrcs3 => 당신이 조종하는 군대에 +1/+1 카운터 세 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] Amass Orcs 3 => 오크 축적 3
+
+== Keyword: amassorcs4 ==
+ - [body] Put four +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first. => 당신이 조종하는 군대에 +1/+1 카운터 네 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] AmassOrcs4 => 당신이 조종하는 군대에 +1/+1 카운터 네 개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] Amass Orcs 4 => 오크 축적 4
+
+== Keyword: amassorcsx ==
+ - [body] Put X +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first. => 당신이 조종하는 군대에 +1/+1 카운터 X개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] AmassOrcsX => 당신이 조종하는 군대에 +1/+1 카운터 X개를 올려놓는다. 그 군대는 또한 오크이기도 하다. 당신이 군대를 조종하고 있지 않다면, 먼저 0/0 흑색 오크 군대 생물 토큰 한 개를 만든다.
+ - [title] Amass Orcs X => 오크 축적 X
+
+== Keyword: amassx ==
+ - [body] Put X +1/+1 counters on an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first. => 당신이 조종하는 군대 한 개에 +1/+1 카운터를 X개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] AmassX => 당신이 조종하는 군대 한 개에 +1/+1 카운터를 X개를 올려놓는다. 당신이 군대를 조종하지 않으면 먼저 0/0 흑색 좀비 군대 생물 토큰을 생성한다.
+ - [title] Amass Zombies X => 좀비 축적 X
+
+== Keyword: awaken ==
+ - [body] If you cast this spell for the awaken cost, also put  +1/+1 counters on target land you control. It becomes a 0/0 Elemental creature with haste. => 각성 비용을 지불하고 이 주문을 발동하면, 추가로 당신이 조종하는 대지를 목표로 정한다. 그 대지에 +1/+1 카운터 numeral개를 놓고 그 대지는 신속을 가진 0/0 정령 생물이 된다.
+ - [title] Awaken => 각성 numeral
+
+== Keyword: backup1 ==
+ - [body] When this creature enters the battlefield, put a +1/+1 counter on target creature. If that's another creature, it also gains the abilities printed below this one until end of turn. => 이 생물이 전장에 들어올 때 목표 생물에 +1/+1 카운터 한 개를 올려놓는다. 목표 생물이 다른 생물이라면 턴종료까지 아래에 인쇄된 능력도 얻는다.
+ - [title] Backup1 => 
+
+== Keyword: backupn ==
+ - [body] When this creature enters the battlefield, put  +1/+1 counters on target creature. If that's another creature, it also gains the abilities printed below this one until end of turn. => 이 생물이 전장에 들어올 때 목표 생물에 +1/+1 카운터 numeral개를 올려놓는다. 목표 생물이 다른 생물이라면 턴종료까지 아래에 인쇄된 능력도 얻는다.
+ - [title] Backup => 예비 numeral
+
+== Keyword: bargain ==
+ - [body] You may sacrifice an artifact, enchantment, or token as you cast this spell. => 당신이 이 주문을 발동할 때 마법물체, 부여마법, 또는 토큰 한 개를 희생할 수 있다.
+ - [title] Bargain => 흥정
+
+== Keyword: battle_cry ==
+ - [body] Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn. => 이 생물이 공격할 때마다, 다른 공격생물이 턴종료까지 +1/+0을 가진다.
+ - [title] Battle Cry => 전투함성
+
+== Keyword: battlecry ==
+ - [body] Whenever a creature with battle cry attacks, each other attacking creature gets +1/+0 until end of turn. => 전투함성을 가진 생물이 공격할 때마다, 다른 공격 중인 생물들은 각각 턴종료까지 +1/+0을 받는다.
+ - [title] Battle Cry => 전투함성
+
+== Keyword: blitz ==
+ - [body] If you cast this spell for its blitz cost, it gains haste and "When this creature dies, draw a card." Sacrifice it at the beginning of the next end step. => 기습 비용을 지불해서 이 주문을 발동했다면 이 생물은 신속 및 "이 생물이 죽을 때, 카드 한 장을 뽑는다."를 얻는다. 다음 종료단 시작에 이 생물을 희생한다.
+ - [title] Blitz => 
+
+== Keyword: boast ==
+ - [body] Activate this ability only if this creature attacked this turn and only once each turn. => 이 생물이 이번 턴에 공격했다면 한 턴에 한 번만 이 능력을 활성화할 수 있다.
+ - [title] Boast => 이 생물이 이번 턴에 공격했다면 한 턴에 한 번만 이 능력을 활성화할 수 있다.
+
+== Keyword: bolster1 ==
+ - [body] Choose a creature with the least toughness among creatures you control and put a +1/+1 counter on it. => 당신이 조종하는 생물 중에서 방어력이 가장 낮은 생물을 선택하고 그 생물에 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Bolster 1 => 강화 1
+
+== Keyword: bushido ==
+ - [body] Whenever this creature blocks or becomes blocked, it gets +/+ until end of turn. => 이 생물이 방어하거나 방어될 때마다, 이 생물은 턴종료까지 +numeral/+numeral을 받는다.
+ - [title] Bushido => 무사도 numeral
+
+== Keyword: cascade ==
+ - [body] When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast that card without paying its mana cost if its mana value is less than this spell's. Put the exiled cards on the bottom of your library in a random order. => 이 주문을 발동하면 해당 주문의 전환마나비용보다 낮은 대지가 아닌 지속물을 추방할 때까지 서고 맨 위의 카드를 추방합니다. 해당 카드의 마나 비용이 이 주문의 마나 비용보다 낮다면 마나 비용 없이 발동할 수 있습니다. 추방된 카드는 서고 맨 밑에 무작위 순서로 추가됩니다.
+ - [title] Cascade => 이 주문을 발동하면 해당 주문의 전환마나비용보다 낮은 대지가 아닌 지속물을 추방할 때까지 서고 맨 위의 카드를 추방합니다. 해당 카드의 마나 비용이 이 주문의 마나 비용보다 낮다면 마나 비용 없이 발동할 수 있습니다. 추방된 카드는 서고 맨 밑에 무작위 순서로 추가됩니다.
+
+== Keyword: casualty2 ==
+ - [body] As you cast a spell with casualty 2, you may sacrifice a creature with power 2 or greater. When you do, copy that spell, and if it has any targets you may choose new targets for the copy. => 사상자 2 주문을 발동할 때, 당신은 공격력이 2 이상인 생물 하나를 희생할 수 있다. 당신이 그렇게 한다면 이 주문을 복사하고 주문의 목표가 있다면 복사본의 목표를 새로 정할 수 있다.
+ - [title] Casualty 2 => 사상자 2
+
+== Keyword: casualtyn ==
+ - [body] As you cast this spell, you may sacrifice a creature with power  or greater. When you do, copy this spell, and if it has any targets you may choose new targets for the copy. => 이 주문을 발동할 때 당신은 공격력이 numeral 이상인 생물 하나를 희생할 수 있다. 그렇게 한다면 이 주문을 복사하고 주문의 목표가 있다면 복사본의 목표를 새로 정할 수 있다.
+ - [title] Casualty => 사상자 numeral
+
+== Keyword: casualtyx ==
+ - [body] As you cast this spell, you may sacrifice a creature with power X. When you do, copy this spell. => 이 주문을 발동할 때 당신은 공격력이 X인 생물 하나를 희생할 수 있다. 그렇게 한다면 이 주문을 복사한다.
+ - [title] Casualty X => 사상자 X
+
+== Keyword: changeling ==
+ - [body] This creature is every creature type. => 이 생물은 모든 생물 유형이다.
+ - [title] Changeling => 이 생물은 모든 생물 유형이다.
+
+== Keyword: classlevel_1 ==
+ - [body] Level 1 => 레벨 1
+ - [title] ClassLevel_1 => 레벨 1
+
+== Keyword: classlevel_2 ==
+ - [body] Level 2 => 레벨 2
+ - [title] ClassLevel_2 => 레벨 2
+
+== Keyword: classlevel_3 ==
+ - [body] Level 3 => 레벨 3
+ - [title] ClassLevel_3 => 레벨 3
+
+== Keyword: cleave ==
+ - [body] You may cast this spell for its cleave cost. If you do, remove the words in square brackets. => 이 주문을 쪼개기 비용으로 발동할 수 있다. 그렇게 한다면, 대괄호 안의 단어들을 제거한다.
+ - [title] Cleave => 
+
+== Keyword: commanderninjutsu ==
+ - [body] , Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand or the command zone tapped and attacking. => 비용 당신이 조종하는 공격생물 중 방어당하지 않은 생물 한 개를 손으로 되돌린다: 당신의 손 또는 커맨드 영역에서 이 카드를 탭된 채로 공격하는 상태로 전장에 놓는다.
+ - [title] Commander Ninjutsu => 커맨더 인술
+
+== Keyword: compleated ==
+ - [body] <sprite="SpriteSheet_ManaIcons" name=""> can be paid with <sprite="SpriteSheet_ManaIcons" name="">, <sprite="SpriteSheet_ManaIcons" name="">, or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters. => 혼합 피렉시아 마나는 좌측 배경색의 유색마나, 우측 배경색의 유색마나 또는 생명 2점으로 지불할 수 있다. 만약 생명점을 지불했다면 이 플레인즈워커는 충성 카운터를 두 개 적게 가지고 전장에 들어온다.
+ - [title] Compleated => 완성됨
+
+== Keyword: compleated_mono_color ==
+ - [body] <sprite="SpriteSheet_ManaIcons" name="xP" color="#FFFFFF"> can be paid with <sprite="SpriteSheet_ManaIcons" name="x">, or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters. => 유색 피렉시아 마나는 유색마나 또는 생명 2점으로 지불할 수 있다. 만약 생명점을 지불했다면 이 플레인즈워커는 충성 카운터를 두 개 적게 가지고 전장에 들어온다.
+ - [title] Compleated_Mono_Color => 
+
+== Keyword: compleated_plural_mono_color ==
+ - [body] <sprite="SpriteSheet_ManaIcons" name="xP" color="#FFFFFF"> can be paid with <sprite="SpriteSheet_ManaIcons" name="x">, or 2 life. For each <sprite="SpriteSheet_ManaIcons" name="xP" color="#FFFFFF"> paid with life, this planeswalker enters with two fewer loyalty counters. => 유색 피렉시아 마나는 유색마나 또는 생명 2점으로 지불할 수 있다. 생명점으로 지불한 유색 피렉시아 마나마다 이 플레인즈워커는 충성 카운터를 두 개 적게 가지고 전장에 들어온다.
+ - [title] Compleated_Plural_Mono_Color => 
+
+== Keyword: conjure ==
+ - [body] A conjured card is added to the game. => 부르기한 카드가 게임에 추가됩니다.
+ - [title] Conjure => 부르기
+
+== Keyword: connive ==
+ - [body] To have a creature connive, draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature. => 생물이 묵인하게 하려면, 카드 한 장을 뽑은 후, 카드 한 장을 버린다. 당신이 대지가 아닌 카드를 버렸다면 해당 생물에 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Connive => 묵인
+
+== Keyword: connivex ==
+ - [body] To have a creature connive X, draw X cards, then discard X cards. Put a +1/+1 counter on that creature for each nonland card discarded this way. => 생물이 묵인 X하게 하려면, 카드 X장을 뽑은 후, 카드 X장을 버린다. 이런 식으로 버린 대지가 아닌 카드 수만큼 해당 생물에 +1/+1 카운터를 올려놓는다.
+ - [title] Connive X => 묵인 X
+
+== Keyword: convoke ==
+ - [body] Your creatures can help you cast this spell. Each creature you tap while casting this spell pays for  or one mana of that creature's color. => 당신의 생물들은 이 주문을 발동하는 것을 도울 수 있다. 이 주문을 발동하는 동안 탭하는 각 생물은 이 주문의 비용 중 1 또는 그 생물의 색 마나 한 개를 지불한다.
+ - [title] Convoke => 당신의 생물들은 이 주문을 발동하는 것을 도울 수 있다. 이 주문을 발동하는 동안 탭하는 각 생물은 이 주문의 비용 중 1 또는 그 생물의 색 마나 한 개를 지불한다.
+
+== Keyword: craftwithadinosauramerfolkapirateandavampire ==
+ - [body] , Exile the four from among permanents you control and/or cards in your graveyard, Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 다른 지속물들 및/또는 당신의 무덤에 있는 카드들 중 해당되는 네 장을 추방한다, 이 카드를 추방한다: 이 카드를 소유자의 조종하에 변신된 상태로 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with a Dinosaur, a Merfolk, a Pirate, and a Vampire => 공룡, 인어, 해적 및 흡혈귀를 사용한 제작
+
+== Keyword: craftwithartifact ==
+ - [body] , Exile another artifact you control or an artifact card from your graveyard, Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 다른 마법물체 또는 당신의 무덤에 있는 마법물체 카드 중 한 장을 추방한다, 이 카드를 추방한다: 이 카드를 변신된 상태로 소유자의 조종하에 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with artifact => 마법물체를 사용한 제작
+
+== Keyword: craftwithcave ==
+ - [body] , Exile a Cave you control or a Cave card from your graveyard, Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 다른 동굴 또는 당신의 무덤에 있는 동굴 카드 중 한 장을 추방한다, 이 카드를 추방한다: 이 카드를 변신된 상태로 소유자의 조종하에 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with Cave => 동굴을 사용한 제작
+
+== Keyword: craftwithcreature ==
+ - [body] , Exile a creature you control or a creature card from your graveyard, Exile this card:  Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 다른 생물 또는 당신의 무덤에 있는 생물 카드 중 한 장을 추방한다, 이 카드를 추방한다: 이 카드를 변신된 상태로 소유자의 조종하에 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with creature => 생물을 사용한 제작
+
+== Keyword: craftwithfourormorenonlandswithactivatedabilities  ==
+ - [body] , Exile the four from among other permanents you control and/or cards in your graveyard, Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 다른 지속물들 및/또는 당신의 무덤에 있는 카드들 중 해당되는 네 장을 추방한다, 이 카드를 추방한다: 이 카드를 소유자의 조종하에 변신된 상태로 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with four or more nonlands with activated abilities => 활성화능력을 가진 대지가 아닌 네 개 이상을 사용한 제작
+
+== Keyword: craftwithisland ==
+ - [body] , Exile an Island you control or an Island card from your graveyard, Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 섬 또는 당신의 무덤에 있는 섬 카드 중 한 장을 추방한다, 이 카드를 추방한다: 이 카드를 변신된 상태로 소유자의 조종하에 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with Island => 섬을 사용한 제작
+
+== Keyword: craftwithoneormore ==
+ - [body] , Exile one or more other permanents you control and/or cards from your graveyard, Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 다른 지속물 및/또는 당신의 무덤에 있는 지속물 카드 중 한 장 이상을 추방한다, 이 카드를 추방한다: 이 카드를 변신된 상태로 소유자의 조종하에 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with one or more => 한 개 이상을 사용한 제작
+
+== Keyword: craftwithoneormoredinosaurs ==
+ - [body] , Exile one or more Dinosaurs you control and/or Dinosaur cards from your graveyard. Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 공룡 및/또는 당신의 무덤에 있는 공룡 카드 중 한 장 이상을 추방한다, 이 카드를 추방한다: 이 카드를 변신된 상태로 소유자의 조종하에 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with one or more Dinosaurs => 공룡 한 개 이상을 사용한 제작
+
+== Keyword: craftwithtwocreatures ==
+ - [body] , Exile the two from among creatures you control and/or cards in your graveyard, Exile this card: Return it transformed under its owner's control. Craft only as a sorcery. => 비용 당신이 조종하는 생물 및/또는 당신의 무덤에 있는 생물 카드 중 두 장을 추방한다, 이 카드를 추방한다: 이 카드를 변신된 상태로 소유자의 조종하에 되돌린다. 집중마법을 발동할 수 있는 시기에만 제작할 수 있다.
+ - [title] Craft with two creatures => 생물 두 개를 사용한 제작
+
+== Keyword: crew1 ==
+ - [body] Tap any number of other creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn. => 당신이 조종하는 생물을 공격력 총합이 1 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+ - [title] Crew1 => 당신이 조종하는 생물을 공격력 총합이 1 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+
+== Keyword: crew2 ==
+ - [body] Tap any number of other creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn. => 당신이 조종하는 생물을 공격력 총합이 2 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+ - [title] Crew2 => 당신이 조종하는 생물을 공격력 총합이 2 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+
+== Keyword: crew3 ==
+ - [body] Tap any number of other creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn. => 당신이 조종하는 생물을 공격력 총합이 3 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+ - [title] Crew3 => 당신이 조종하는 생물을 공격력 총합이 3 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+
+== Keyword: crew4 ==
+ - [body] Tap any number of other creatures you control with total power 4 or more: This Vehicle becomes an artifact creature until end of turn. => 당신이 조종하는 생물을 공격력 총합이 4 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+ - [title] Crew4 => 당신이 조종하는 생물을 공격력 총합이 4 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+
+== Keyword: crew5 ==
+ - [body] Tap any number of other creatures you control with total power 5 or more: This Vehicle becomes an artifact creature until end of turn. => 당신이 조종하는 생물을 공격력 총합이 5 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+ - [title] Crew5 => 당신이 조종하는 생물을 공격력 총합이 5 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+
+== Keyword: crew6 ==
+ - [body] Tap any number of other creatures you control with total power 6 or more: This Vehicle becomes an artifact creature until end of turn. => 당신이 조종하는 생물을 공격력 총합이 6 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+ - [title] Crew6 => 당신이 조종하는 생물을 공격력 총합이 6 이상이 되도록 원하는 수만큼 탭한다: 이 탑승물은 턴종료까지 마법물체 생물이 된다.
+
+== Keyword: cycling ==
+ - [body] You may pay the cycling cost to discard this card and draw a card. => 순환 비용을 지불하고 이 카드를 버려 카드 한 장을 뽑을 수 있다.
+ - [title] Cycling => 순환 비용을 지불하고 이 카드를 버려 카드 한 장을 뽑을 수 있다.
+ - [title] Cycling => 순환
+
+== Keyword: dash ==
+ - [body] You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step. => 당신은 질주 비용을 지불하여 이 주문을 발동할 수 있다. 그렇게 한다면, 이 생물은 신속을 얻고, 다음 종료단 시작에 전장에서 소유자의 손으로 돌아간다
+ - [title] Dash => 질주
+
+== Keyword: deathtouch ==
+ - [body] Any amount of damage a source with deathtouch deals to a creature is enough to destroy it. => 치명타를 가진 원천에게 피해를 입은 생물은 입은 피해의 양에 상관없이 파괴된다.
+ - [title] Deathtouch => 치명타를 가진 원천에게 피해를 입은 생물은 입은 피해의 양에 상관없이 파괴된다.
+
+== Keyword: decayed ==
+ - [body] A creature with decayed can't block. When it attacks, sacrifice it at end of combat. => 부패를 가진 생물은 방어할 수 없다. 그 생물이 공격할 때, 전투종료 시 그 생물을 희생한다.
+ - [title] Decayed => 
+
+== Keyword: defender ==
+ - [body] A creature with defender can't attack. => 수비태세 능력을 가진 생물은 공격할 수 없다.
+ - [title] Defender => 수비태세 능력을 가진 생물은 공격할 수 없다.
+
+== Keyword: delve ==
+ - [body] Each card you exile from your graveyard while casting this spell pays for <sprite="SpriteSheet_ManaIcons" name="x1" color="#FFFFFF">. => 이 주문을 발동하는 동안 무덤에서 추방하는 카드마다 1을 지불한다.
+ - [title] Delve => 파헤치기
+
+== Keyword: descend ==
+ - [body] You descend each time a permanent card is put into your graveyard from anywhere. => 어디에서든 지속물 카드가 당신의 무덤에 놓일 때마다 당신은 몰락한다.
+ - [title] Descend => 어디에서든 지속물 카드가 당신의 무덤에 놓일 때마다 당신은 몰락한다.
+ - [title] Descend => 몰락
+
+== Keyword: detain ==
+ - [body] Detained permanents can't attack or block and their activated abilities can't be activated. => 억류된 지속물은 공격하거나 방어할 수 없으며, 그 생물의 활성화능력은 활성화될 수 없다.
+ - [title] Detain => 억류
+
+== Keyword: detain_body_update ==
+ - [body] Until your next turn, detained permanents can't attack or block and their activated abilities can't be activated. => 당신의 다음 턴까지, 억류된 지속물은 공격하거나 방어할 수 없고 활성화능력을 활성화될 수 없다.
+ - [title] Detain_Update => 
+
+== Keyword: detain_body_updated ==
+ - [body] Until your next turn, detained permanents can't attack or block and their activated abilities can't be activated. => 당신의 다음 턴까지, 억류된 지속물은 공격하거나 방어할 수 없으며, 그 생물의 활성화능력은 활성화될 수 없다.
+ - [title] Detain_Updated => 
+
+== Keyword: devoid ==
+ - [body] A devoid card has no color. => 결여 카드는 무색입니다.
+ - [title] Devoid => 결여
+
+== Keyword: devotion ==
+ - [body] Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control. => 어떤 색에 대한 당신의 신앙심은 당신이 조종하는 지속물에 표시된 해당 색 마나 기호의 수와 같다.
+ - [title] Devotion => 어떤 색에 대한 당신의 신앙심은 당신이 조종하는 지속물에 표시된 해당 색 마나 기호의 수와 같다.
+ - [title] Devotion to a Color => 색에 대한 신앙심
+
+== Keyword: devotiontoblack ==
+ - [body] Each  in the mana costs of permanents you control counts towards your devotion to black. => 당신이 조종하는 지속물의 마나 비용에 있는 각 B마다 당신의 흑색 신앙심이 1씩 증가한다.
+ - [title] DevotionToBlack => 당신이 조종하는 지속물의 마나 비용에 있는 각 B마다 당신의 흑색 신앙심이 1씩 증가한다.
+
+== Keyword: devotiontoblackandgreen ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to black and green. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 B 또는 G마다 당신의 흑색 및 녹색 신앙심이 1씩 증가한다((B/G)는 한 번만 인정).
+ - [title] DevotionToBlackAndGreen => 당신이 조종하는 지속물의 마나 비용에 있는 각 B 또는 G마다 당신의 흑색 및 녹색 신앙심이 1씩 증가한다((B/G)는 한 번만 인정).
+ - [title] Devotion to Black And Green => 흑색 및 녹색 신앙심
+
+== Keyword: devotiontoblackandred ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to black and red. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 B 또는 R마다 당신의 흑색 및 적색 신앙심이 1씩 증가한다((B/R)는 한 번만 인정).
+ - [title] DevotionToBlackAndRed => 당신이 조종하는 지속물의 마나 비용에 있는 각 B 또는 R마다 당신의 흑색 및 적색 신앙심이 1씩 증가한다((B/R)는 한 번만 인정).
+ - [title] Devotion to Black And Red => 흑색 및 적색 신앙심
+
+== Keyword: devotiontoblue ==
+ - [body] Each  in the mana costs of permanents you control counts towards your devotion to blue. => 당신이 조종하는 지속물의 마나 비용에 있는 각 U마다 당신의 청색 신앙심이 1씩 증가한다.
+ - [title] DevotionToBlue => 당신이 조종하는 지속물의 마나 비용에 있는 각 U마다 당신의 청색 신앙심이 1씩 증가한다.
+
+== Keyword: devotiontoblueandblack ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to blue and black. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 U 또는 B마다 당신의 청색 및 흑색 신앙심이 1씩 증가한다((U/B)는 한 번만 인정).
+ - [title] DevotionToBlueAndBlack => 당신이 조종하는 지속물의 마나 비용에 있는 각 U 또는 B마다 당신의 청색 및 흑색 신앙심이 1씩 증가한다((U/B)는 한 번만 인정).
+ - [title] Devotion to Blue And Black => 청색 및 흑색 신앙심
+
+== Keyword: devotiontoblueandred ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to blue and red. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 U 또는 R마다 당신의 청색 및 적색 신앙심이 1씩 증가한다((U/R)는 한 번만 인정).
+ - [title] DevotionToBlueAndRed => 당신이 조종하는 지속물의 마나 비용에 있는 각 U 또는 R마다 당신의 청색 및 적색 신앙심이 1씩 증가한다((U/R)는 한 번만 인정).
+ - [title] Devotion to Blue And Red => 청색 및 적색 신앙심
+
+== Keyword: devotiontogreen ==
+ - [body] Each  in the mana costs of permanents you control counts towards your devotion to green. => 당신이 조종하는 지속물의 마나 비용에 있는 각 G마다 당신의 녹색 신앙심이 1씩 증가한다.
+ - [title] DevotionToGreen => 당신이 조종하는 지속물의 마나 비용에 있는 각 G마다 당신의 녹색 신앙심이 1씩 증가한다.
+
+== Keyword: devotiontogreenandblue ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to green and blue. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 G 또는 U마다 당신의 녹색 및 청색 신앙심이 1씩 증가한다((G/U)는 한 번만 인정).
+ - [title] DevotionToGreenAndBlue => 당신이 조종하는 지속물의 마나 비용에 있는 각 G 또는 U마다 당신의 녹색 및 청색 신앙심이 1씩 증가한다((G/U)는 한 번만 인정).
+ - [title] Devotion to Green And Blue => 녹색 및 청색 신앙심
+
+== Keyword: devotiontogreenandwhite ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to green and white. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 G 또는 W마다 당신의 녹색 및 백색 신앙심이 1씩 증가한다((G/W)는 한 번만 인정).
+ - [title] DevotionToGreenAndWhite => 당신이 조종하는 지속물의 마나 비용에 있는 각 G 또는 W마다 당신의 녹색 및 백색 신앙심이 1씩 증가한다((G/W)는 한 번만 인정).
+ - [title] Devotion to Green And White => 녹색 및 백색 신앙심
+
+== Keyword: devotiontored ==
+ - [body] Each  in the mana costs of permanents you control counts towards your devotion to red. => 당신이 조종하는 지속물의 마나 비용에 있는 각 R마다 당신의 적색 신앙심이 1씩 증가한다.
+ - [title] DevotionToRed => 당신이 조종하는 지속물의 마나 비용에 있는 각 R마다 당신의 적색 신앙심이 1씩 증가한다.
+
+== Keyword: devotiontoredandgreen ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to red and green. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 R 또는 G마다 당신의 적색 및 녹색 신앙심이 1씩 증가한다((R/G)는 한 번만 인정).
+ - [title] DevotionToRedAndGreen => 당신이 조종하는 지속물의 마나 비용에 있는 각 R 또는 G마다 당신의 적색 및 녹색 신앙심이 1씩 증가한다((R/G)는 한 번만 인정).
+
+== Keyword: devotiontoredandwhite ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to red and white. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 R 또는 W마다 당신의 적색 및 백색 신앙심이 1씩 증가한다((R/W)는 한 번만 인정).
+ - [title] DevotionToRedAndWhite => 당신이 조종하는 지속물의 마나 비용에 있는 각 R 또는 W마다 당신의 적색 및 백색 신앙심이 1씩 증가한다((R/W)는 한 번만 인정).
+ - [title] Devotion to Red And White => 적색 및 백색 신앙심
+
+== Keyword: devotiontowhite ==
+ - [body] Each  in the mana costs of permanents you control counts towards your devotion to white. => 당신이 조종하는 지속물의 마나 비용에 표시된 W마다 당신의 백색 신앙심이 1씩 증가한다.
+ - [title] DevotionToWhite => 당신이 조종하는 지속물의 마나 비용에 표시된 W마다 당신의 백색 신앙심이 1씩 증가한다.
+
+== Keyword: devotiontowhiteandblack ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to white and black. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 W 또는 B마다 당신의 백색 및 흑색 신앙심이 1씩 증가한다((W/B)는 한 번만 인정).
+ - [title] DevotionToWhiteAndBlack => 당신이 조종하는 지속물의 마나 비용에 있는 각 W 또는 B마다 당신의 백색 및 흑색 신앙심이 1씩 증가한다((W/B)는 한 번만 인정).
+
+== Keyword: devotiontowhiteandblue ==
+ - [body] Each  or  in the mana costs of permanents you control counts towards your devotion to white and blue. (A  only counts once) => 당신이 조종하는 지속물의 마나 비용에 있는 각 W 또는 U마다 당신의 백색 및 청색 신앙심이 1씩 증가한다((W/U)는 한 번만 인정).
+ - [title] DevotionToWhiteAndBlue => 당신이 조종하는 지속물의 마나 비용에 있는 각 W 또는 U마다 당신의 백색 및 청색 신앙심이 1씩 증가한다((W/U)는 한 번만 인정).
+ - [title] Devotion to White And Blue => 백색 및 청색 신앙심
+
+== Keyword: devourland ==
+ - [body] As this creature enters, you may sacrifice any number of lands. It enters with three times that many +1/+1 counters on it. => 이 생물이 들어올 때, 원하는 만큼 대지를 희생할 수 있다. 해당 생물은 희생한 대지 세 배 만큼의 +1/+1 카운터를 가지고 들어온다.
+ - [title] Devour Land => 대지 포식 numeral
+
+== Keyword: discover10 ==
+ - [body] Exile cards from the top of your library until you exile a nonland card with mana value 10 or less. You may cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order. => 마나 비용이 10 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다.
+ - [title] Discover 10 => 발견 10
+
+== Keyword: discover3 ==
+ - [body] Exile cards from the top of your library until you exile a nonland card with mana value 3 or less. You may cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order. => 마나 비용이 3 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다.
+ - [title] Discover 3 => 발견 3
+
+== Keyword: discover4 ==
+ - [body] Exile cards from the top of your library until you exile a nonland card with mana value 4 or less. You may cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order. => 마나 비용이 4 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다.
+ - [title] Discover 4 => 발견 4
+
+== Keyword: discover5 ==
+ - [body] Exile cards from the top of your library until you exile a nonland card with mana value 5 or less. You may cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order. => 마나 비용이 5 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다.
+ - [title] Discover 5 => 발견 5
+
+== Keyword: discoverx ==
+ - [body] Exile cards from the top of your library until you exile a nonland card with mana value X or less. You may cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order. => 마나 비용이 X 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다.
+ - [title] Discover X => 발견 X
+
+== Keyword: disturb ==
+ - [body] You may cast this card from your graveyard transformed for its disturb cost. => 당신은 이 카드의 소란 비용을 지불해 이 카드를 당신의 무덤에서 변신한 채로 발동할 수 있다.
+ - [title] Disturb => 당신은 이 카드의 소란 비용을 지불해 이 카드를 당신의 무덤에서 변신한 채로 발동할 수 있다.
+
+== Keyword: doublestrike ==
+ - [body] This creature deals both first-strike and regular combat damage. (Does not apply when creatures "fight") => 이 생물은 선제공격 전투피해와 일반 전투피해를 모두 입힙니다. (생물들이 서로 "싸울" 때는 적용되지 않습니다)
+ - [title] DoubleStrike => 이 생물은 선제공격 전투피해와 일반 전투피해를 모두 입힙니다. (생물들이 서로 "싸울" 때는 적용되지 않습니다)
+
+== Keyword: doubleteam ==
+ - [body] When a creature with double team attacks, if it's not a token, conjure a duplicate into your hand, then both of them perpetually lose double team. => 이중 결속을 가진 생물이 공격할 때, 그 생물이 토큰이 아니라면, 복제본을 당신의 손으로 부른 후, 양쪽 모두가 영구적으로 이중 결속을 잃는다.
+ - [title] Double Team => 이중 결속
+
+== Keyword: draftfromspellbook ==
+ - [body] To draft from a spellbook select one of three random cards from this card's spellbook to add to your hand. => 주문서에서 드래프트하려면 이 카드의 주문서에서 세 장의 무작위 카드 중 하나를 선택해 손으로 가져가십시오.
+ - [title] Draft from a Spellbook => 주문서에서 드래프트
+
+== Keyword: echo ==
+ - [body] At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost. => 당신의 유지단 시작에, 이 생물이 당신의 지난 유지단 시작 이후로 당신의 조종하에 놓였다면, 당신이 이 생물의 에코 비용을 지불하지 앟는 한 이 생물을 희생한다.
+ - [title] Echo => 
+
+== Keyword: embalm ==
+ - [body] You may pay the Embalm cost and exile this card from your graveyard to create a token that's a copy of this card, except it's white, it has no mana cost, and it's a Zombie in addition to its other types. Activate this ability only any time you could cast a sorcery. => 당신은 방부처리 비용을 지불하고 이 카드를 무덤에서 추방하여 이 카드의 복사본인 토큰 한 개를 만들 수 있다. 그 토큰은 백색이며 마나 비용이 없고 다른 유형에 더불어 좀비이다. 당신이 집중마법을 발동할 수 있는 시기에만 이 능력을 활성화할 수 있다.
+ - [title] Embalm => 당신은 방부처리 비용을 지불하고 이 카드를 무덤에서 추방하여 이 카드의 복사본인 토큰 한 개를 만들 수 있다. 그 토큰은 백색이며 마나 비용이 없고 다른 유형에 더불어 좀비이다. 당신이 집중마법을 발동할 수 있는 시기에만 이 능력을 활성화할 수 있다.
+ - [body] Exile a card with embalm and pay its embalm cost: Create a token that's a copy of it, except it's a white Zombie in addition to its other types and has no mana cost. Embalm only as a sorcery. => 방부처리를 가진 카드 한 장을 추방하고 방부처리 비용을 지불한다: 카드의 복사본인 토큰 한 개를 만든다. 토큰은 다른 유형에 더불어 백색 좀비이며, 마나 비용이 없다. 집중마법을 발동할 수 있는 시기에만 방부처리할 수 있다.
+
+== Keyword: emerge ==
+ - [body] You may cast this spell by sacrificing a creature and paying the emerge cost reduced by that creature's mana value. => 당신은 이 주문을 생물을 희생하고 생물의 마나 값만큼 줄어든 대체비용을 지불해 발동할 수 있다.
+ - [title] Emerge => 당신은 이 주문을 생물을 희생하고 생물의 마나 값만큼 줄어든 대체비용을 지불해 발동할 수 있다.
+
+== Keyword: endure1 ==
+ - [body] Put 1 +1/+1 counter on this creature or create a 1/1 white Spirit creature token. => 이 생물에 +1/+1 카운터 한 개를 올려놓거나 1/1 백색 신령 생물 토큰 한 개를 만든다.
+ - [title] Endure1 => 
+
+== Keyword: enduren ==
+ - [body] Endure => 감내 numeral
+ - [title] EndureN => 감내 numeral
+ - [body] Put  +1/+1 counters on this creature or create a / white Spirit creature token. => 이 생물에 +1/+1 카운터 numeral개를 올려놓거나 numeral/numeral 백색 신령 생물 토큰 한 개를 만든다.
+
+== Keyword: enlist ==
+ - [body] As this creature attacks, you may tap a nonattacking creature you control without summoning sickness. When you do, add its power to this creature's until end of turn. => 이 생물이 공격하면서, 당신은 소환후유증이 없으며 공격 중이 아닌 생물 한 개를 탭할 수 있다. 그렇게 한다면 탭한 생물의 공격력을 턴종료까지 이 생물에 추가한다.
+ - [title] Enlist => 
+
+== Keyword: enweb ==
+ - [body] You may cast this spell for  if you also return a tapped creature you control to its owner's hand. => 당신이 조종하는 탭된 생물을 소유자의 손으로 되돌릴 때에도 비용 를 지불해 이 주문을 발동할 수 있다.
+ - [body] You may cast a spell for its enweb cost if you also return a tapped creature you control to its owner's hand. => 당신이 조종하는 탭된 생물을 소유자의 손으로 되돌릴 때에도 거미줄감기 비용을 지불해 이 주문을 발동할 수 있다.
+ - [title] Enweb => 거미줄감기
+
+== Keyword: equip ==
+ - [body] You may pay the Equip cost to attach this permanent to target creature you control. Equip only as a sorcery. => 당신은 장착 비용을 지불하여 이 지속물을 당신이 조종하는 목표 생물에 부착할 수 있다. 당신이 집중마법을 발동할 수 있는 시기에만 이 능력을 활성화할 수 있다.
+ - [title] Equip => 당신은 장착 비용을 지불하여 이 지속물을 당신이 조종하는 목표 생물에 부착할 수 있다. 당신이 집중마법을 발동할 수 있는 시기에만 이 능력을 활성화할 수 있다.
+
+== Keyword: escalate ==
+ - [body] Pay the escalate cost for each mode chosen beyond the first => 한 개를 초과하는 각 모드에 대한 증가 비용을 지불한다
+ - [title] Escalate => 한 개를 초과하는 각 모드에 대한 증가 비용을 지불한다
+
+== Keyword: escape ==
+ - [body] You may cast this card from your graveyard for its escape cost. => 당신은 이 카드의 탈출 비용을 지불해 이 카드를 당신의 무덤에서 발동할 수 있다.
+ - [title] Escape => 당신은 이 카드의 탈출 비용을 지불해 이 카드를 당신의 무덤에서 발동할 수 있다.
+
+== Keyword: eternalize ==
+ - [body] You may pay the Eternalize cost to exile this card from your graveyard and create a token that's a copy of this card, except it's black, it's 4/4, it has no mana cost, and it's a Zombie in addition to its other types. Activate this ability only any time you could cast a sorcery. => 당신은 영생화 비용을 지불하고 이 카드를 무덤에서 추방하여 이 카드의 복사본인 토큰 한 개를 만들 수 있다. 그 토큰은 마나 비용이 없는 흑색 4/4 토큰으로 다른 유형에 더불어 좀비이다. 당신이 집중마법을 발동할 수 있는 시기에만 이 능력을 활성화할 수 있다.
+ - [title] Eternalize => 당신은 영생화 비용을 지불하고 이 카드를 무덤에서 추방하여 이 카드의 복사본인 토큰 한 개를 만들 수 있다. 그 토큰은 마나 비용이 없는 흑색 4/4 토큰으로 다른 유형에 더불어 좀비이다. 당신이 집중마법을 발동할 수 있는 시기에만 이 능력을 활성화할 수 있다.
+
+== Keyword: evoke ==
+ - [body] You may cast this spell for its evoke cost. If you do it's sacrificed when it enters the battlefield. => 당신은 환기 비용을 지불하고 이 주문을 발동할 수 있다. 그렇게 하면 전장에 들어올 때 희생한다.
+ - [title] Evoke => 당신은 환기 비용을 지불하고 이 주문을 발동할 수 있다. 그렇게 하면 전장에 들어올 때 희생한다.
+
+== Keyword: evolve ==
+ - [body] Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature. => 생물이 당신의 조종하에 전장에 들어올 때마다, 그 생물의 공격력이 이 생물의 공격력보다 높거나 방어력이 이 생물의 방어력보다 높다면, 이 생물에 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Evolve => 생물이 당신의 조종하에 전장에 들어올 때마다, 그 생물의 공격력이 이 생물의 공격력보다 높거나 방어력이 이 생물의 방어력보다 높다면, 이 생물에 +1/+1 카운터 한 개를 올려놓는다.
+
+== Keyword: exalted ==
+ - [body] Whenever a creature you control attacks alone, it gets +1/+1 until end of turn for each instance of exalted among permanents you control. => 당신이 조종하는 생물이 혼자 공격할 때마다, 그 생물은 턴종료까지 당신이 조종하는 지속물들 중 고귀를 가지고 있는 지속물 한 개당 +1/+1을 받는다.
+ - [title] Exalted => 당신이 조종하는 생물이 혼자 공격할 때마다, 그 생물은 턴종료까지 당신이 조종하는 지속물들 중 고귀를 가지고 있는 지속물 한 개당 +1/+1을 받는다.
+ - [body] Whenever a creature you control attacks alone, it gets +1/+1 until end of turn for each instance of exalted among permanents you control. => 당신이 조종하는 생물이 혼자 공격할 때마다, 그 생물은 턴종료까지 당신이 조종하는 지속물들 중 고귀를 가지고 있는 지속물 한 개당 +1/+1을 받는다.
+
+== Keyword: exert ==
+ - [body] An exerted creature won't untap during your next untap step. => 분전한 생물은 당신의 다음 언탭단에 언탭되지 않는다.
+ - [title] Exert => 분전한 생물은 당신의 다음 언탭단에 언탭되지 않는다.
+
+== Keyword: exhaust ==
+ - [body] Activate each exhaust ability only once. => 각 배기 능력은 한 번만 활성화할 수 있다.
+ - [title] Exhaust => 
+
+== Keyword: exploit ==
+ - [body] When this creature enters the battlefield, you may sacrifice a creature. => 이 생물이 전장에 들어올 때, 당신은 생물 하나를 희생할 수 있다.
+ - [title] Exploit => 
+
+== Keyword: explore ==
+ - [body] Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard. => 당신의 서고 맨 위의 카드를 공개한다. 그 카드가 대지라면 그 카드를 당신의 손으로 가져간다. 그렇지 않으면, 이 생물에 +1/+1 카운터 한 개를 올려놓은 후, 그 카드를 당신의 서고에 다시 올려놓거나 당신의 무덤에 넣는다.
+ - [title] Explore => 당신의 서고 맨 위의 카드를 공개한다. 그 카드가 대지라면 그 카드를 당신의 손으로 가져간다. 그렇지 않으면, 이 생물에 +1/+1 카운터 한 개를 올려놓은 후, 그 카드를 당신의 서고에 다시 올려놓거나 당신의 무덤에 넣는다.
+ - [title] Explore => 탐험
+
+== Keyword: extort ==
+ - [body] Whenever you cast a spell, you may pay <sprite="SpriteSheet_ManaIcons" name="xWB">. If you do, each opponent loses 1 life and you gain that much life. => 당신이 주문을 발동할 때마다 W 또는 B를 지불할 수 있다. 그렇게 한다면, 각 상대가 생명 1점을 잃고 당신은 그만큼의 생명점을 얻는다.
+ - [title] Extort => 당신이 주문을 발동할 때마다 W 또는 B를 지불할 수 있다. 그렇게 한다면, 각 상대가 생명 1점을 잃고 당신은 그만큼의 생명점을 얻는다.
+ - [title] Extort => 착취
+
+== Keyword: fabricate1 ==
+ - [body] When this creature enters the battlefield, put a +1/+1 counter on it or create a 1/1 colorless Servo artifact creature token. => 이 생물이 전장에 들어올 때, 이 생물에 +1/+1 카운터 한 개를 올려놓거나 1/1 무색 서보 마법물체 생물 토큰 한 개를 만든다.
+ - [title] Fabricate1 => 이 생물이 전장에 들어올 때, 이 생물에 +1/+1 카운터 한 개를 올려놓거나 1/1 무색 서보 마법물체 생물 토큰 한 개를 만든다.
+
+== Keyword: fabricate2 ==
+ - [body] When this creature enters the battlefield, put two +1/+1 counters on it or create two 1/1 colorless Servo artifact creature tokens. => 이 생물이 전장에 들어올 때, 이 생물에 +1/+1 카운터 두 개를 올려놓거나 1/1 무색 서보 마법물체 생물 토큰 두 개를 만든다.
+ - [title] Fabricate2 => 이 생물이 전장에 들어올 때, 이 생물에 +1/+1 카운터 두 개를 올려놓거나 1/1 무색 서보 마법물체 생물 토큰 두 개를 만든다.
+
+== Keyword: fabricate3 ==
+ - [body] When this creature enters the battlefield, put three +1/+1 counters on it or create three 1/1 colorless Servo artifact creature tokens. => 이 생물이 전장에 들어올 때, 이 생물에 +1/+1 카운터 세 개를 올려 놓거나 1/1 무색 서보 마법물체 생물 토큰 세 개를 만든다.
+ - [title] Fabricate3 => 이 생물이 전장에 들어올 때, 이 생물에 +1/+1 카운터 세 개를 올려 놓거나 1/1 무색 서보 마법물체 생물 토큰 세 개를 만든다.
+
+== Keyword: fear ==
+ - [body] This creature can't be blocked except by artifact creatures and/or black creatures. => 이 생물은 마법물체 생물이나 흑색 생물에게만 방어될 수 있다.
+ - [title] Fear => 
+
+== Keyword: finalitycounter ==
+ - [body] If a permanent with a finality counter on it would go to a graveyard from the battlefield, exile it instead. => 종극 카운터를 가진 지속물이 전장에서 무덤에 놓일 때, 대신 그 지속물을 추방한다.
+ - [title] FinalityCounter => 종극 카운터를 가진 지속물이 전장에서 무덤에 놓일 때, 대신 그 지속물을 추방한다.
+ - [title] Finality Counter => 종극 카운터
+
+== Keyword: firststrike ==
+ - [body] This creature deals combat damage before creatures without first strike. (Does not apply when creatures "fight") => 이 생물은 선제공격이 없는 생물보다 먼저 전투피해를 입힙니다. (생물들이 서로 "싸울" 때는 적용되지 않습니다)
+ - [title] FirstStrike => 이 생물은 선제공격이 없는 생물보다 먼저 전투피해를 입힙니다. (생물들이 서로 "싸울" 때는 적용되지 않습니다)
+
+== Keyword: flash ==
+ - [body] You may cast a spell with flash any time you could cast an instant. => 순간마법을 발동할 수 있는 시기라면 언제든지 섬광 능력을 가진 주문을 발동할 수 있다.
+ - [title] Flash => 순간마법을 발동할 수 있는 시기라면 언제든지 섬광 능력을 가진 주문을 발동할 수 있다.
+
+== Keyword: flashback ==
+ - [body] You may cast this card from your graveyard for its flashback cost. Then exile it. => 당신은 이 카드의 회상 비용을 지불해 이 카드를 당신의 무덤에서 발동할 수 있다. 그 후 이 카드를 추방한다.
+ - [title] Flashback => 당신은 이 카드의 회상 비용을 지불해 이 카드를 당신의 무덤에서 발동할 수 있다. 그 후 이 카드를 추방한다.
+ - [body] You may cast a card with flashback from your graveyard for its flashback cost. Then exile it. => 당신은 카드의 회상 비용을 지불해 이 카드를 당신의 무덤에서 발동할 수 있다. 그 후 이 카드를 추방한다.
+ - [title] Flashback_Reference => 당신은 카드의 회상 비용을 지불해 이 카드를 당신의 무덤에서 발동할 수 있다. 그 후 이 카드를 추방한다.
+
+== Keyword: flying ==
+ - [body] A creature with flying can't be blocked except by creatures with flying or reach. => 비행 능력을 가진 생물은 비행이나 대공 능력을 가진 생물에게만 방어당할 수 있다.
+ - [title] Flying => 비행 능력을 가진 생물은 비행이나 대공 능력을 가진 생물에게만 방어당할 수 있다.
+
+== Keyword: forestcycling ==
+ - [body] , Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle. => 비용 이 카드를 버린다: 당신의 서고에서 숲 카드 한 장을 찾아, 그 카드를 공개하고, 당신의 손으로 가져간 후, 서고를 섞는다.
+ - [title] Forestcycling => 숲순환
+
+== Keyword: forestwalk ==
+ - [body] This creature can't be blocked as long as defending player controls a Forest. => 이 생물은 방어하는 플레이어가 숲을 조종하고 있다면 방어될 수 없다.
+ - [title] Forestwalk => 이 생물은 방어하는 플레이어가 숲을 조종하고 있다면 방어될 수 없다.
+
+== Keyword: foretell ==
+ - [body] During your turn, you may pay <sprite="SpriteSheet_ManaIcons" name="x2"> and exile this card from your hand face down. Cast it on a later turn for its foretell cost. => 당신의 턴 동안, 당신은 2를 지불하고 이 카드를 당신의 손에서 뒷면 상태로 추방할 수 있다. 다음 턴부터 예고 비용을 지불해 이 카드를 발동할 수 있다.
+ - [title] Foretell => 당신의 턴 동안, 당신은 2를 지불하고 이 카드를 당신의 손에서 뒷면 상태로 추방할 수 있다. 다음 턴부터 예고 비용을 지불해 이 카드를 발동할 수 있다.
+
+== Keyword: harness ==
+ - [body] Once harnessed, this permanent's Origin ability is active. => 통제되면 이 지속물의 기원 능력이 활성화된다.
+ - [title] Harness => 통제
+
+== Keyword: hasfinalitycounter ==
+ - [body] If this would go to a graveyard from the battlefield, exile this instead. => 이 카드가 전장에서 무덤에 놓일 때, 대신 이 카드를 추방한다.
+ - [title] HasFinalityCounter => 이 카드가 전장에서 무덤에 놓일 때, 대신 이 카드를 추방한다.
+
+== Keyword: haste ==
+ - [body] A creature with haste can attack and  as soon as it comes under your control. => 신속 능력을 가진 생물은 당신의 조종하에 들어오자마자 공격하거나 탭할 수 있다.
+ - [title] Haste => 신속 능력을 가진 생물은 당신의 조종하에 들어오자마자 공격하거나 탭할 수 있다.
+
+== Keyword: heist ==
+ - [body] Look at three random nonland cards from target opponent's library. Exile one of them face down. You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any type to cast that spell. => 상대의 서고에서 대지가 아닌 무작위 카드 세 장을 보고 그중 한 장을 뒷면 상태로 추방합니다. 그 카드가 추방된 상태로 남아 있는 한, 당신은 그 카드를 보고 발동할 수 있고, 주문 발동 비용을 지불하기 위한 마나를 원하는 유형의 마나인 것처럼 사용할 수 있습니다.
+ - [title] Heist => 탈취
+
+== Keyword: hexproof ==
+ - [body] A player or permanent with Hexproof can't be the target of spells or abilities your opponents control. => 방호 능력을 가진 플레이어나 지속물은 상대가 조종하는 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof => 방호 능력을 가진 플레이어나 지속물은 상대가 조종하는 주문이나 능력의 목표로 정해질 수 없다.
+
+== Keyword: hexproof from black ==
+ - [body] This permanent can't be the target of black spells or abilities your opponents control. => 이 지속물은 상대가 조종하는 흑색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof from Black => 이 지속물은 상대가 조종하는 흑색 주문이나 능력의 목표로 정해질 수 없다.
+
+== Keyword: hexproof from blue ==
+ - [body] This permanent can't be the target of blue spells or abilities your opponents control. => 이 지속물은 상대가 조종하는 청색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof from Blue => 이 지속물은 상대가 조종하는 청색 주문이나 능력의 목표로 정해질 수 없다.
+
+== Keyword: hexproof from white ==
+ - [body] This permanent can't be the target of white spells or abilities your opponents control. => 이 지속물은 상대가 조종하는 백색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof from White => 이 지속물은 상대가 조종하는 백색 주문이나 능력의 목표로 정해질 수 없다.
+
+== Keyword: hexproof_from_artifacts_and_enchantments ==
+ - [body] A permanent with hexproof from artifacts and enchantments can't be the target of abilities from artifacts or enchantments your opponents control, or Auras your opponents cast. => 마법물체와 부여마법에 대한 방호 능력을 가진 지속물은 상대가 조종하는 마법물체나 부여마법 또는 상대가 발동한 마법진의 목표로 정해질 수 없다.
+ - [title] Hexproof from Artifacts and Enchantments => 마법물체 및 부여마법으로부터 방호
+
+== Keyword: hexproof_from_black ==
+ - [title] Hexproof from Black => 흑색으로부터 방호
+
+== Keyword: hexproof_from_blue ==
+ - [title] Hexproof from Blue => 청색으로부터 방호
+
+== Keyword: hexproof_from_monocolored ==
+ - [body] This permanent can't be the target of monocolored spells or abilities your opponents control. => 이 지속물은 상대가 조종하는 단색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof_from_Monocolored => 이 지속물은 상대가 조종하는 단색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof from Monocolored => 단색으로부터 방호
+
+== Keyword: hexproof_from_planeswalkers ==
+ - [body] This permanent can't be the target of planeswalker abilities your opponents control. => 이 지속물은 상대가 조종하는 플레인즈워커 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof_from_Planeswalkers => 이 지속물은 상대가 조종하는 플레인즈워커 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof from Planeswalkers => 플레인즈워커로부터 방호
+
+== Keyword: hexproof_from_white ==
+ - [title] Hexproof from White => 백색으로부터 방호
+
+== Keyword: hexprooffromacolor ==
+ - [body] A player or permanent with hexproof from a color can't be target of spells or abilities your opponents control of that color. => 색으로부터 방호 능력을 가진 플레이어나 지속물은 상대가 조종하는 해당 색의 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof from a Color => 색으로부터의 방호
+
+== Keyword: hexprooffromgreen ==
+ - [body] This permanent can't be the target of green spells or abilities your opponents control. => 이 지속물은 상대가 조종하는 녹색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] HexproofFromGreen => 
+
+== Keyword: hexprooffrominstants ==
+ - [body] This permanent can't be the target of instant spells your opponents control. => 이 지속물은 상대가 조종하는 순간마법의 목표로 정해질 수 없다.
+ - [title] Hexproof from Instants => 순간마법으로부터 방호
+
+== Keyword: hexprooffromred ==
+ - [body] This permanent can't be the target of red spells or abilities your opponents control. => 이 지속물은 상대가 조종하는 적색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] HexproofFromRed => 
+
+== Keyword: hideaway5 ==
+ - [body] When this permanent enters the battlefield, look at the top five cards of your library, exile one face down, then put the rest on the bottom in a random order. => 이 지속물이 전장에 들어올 때, 당신의 서고 맨 위 카드 다섯 장을 보고 한 장을 뒷면 상태로 추방한 후, 나머지는 맨 밑에 무작위 순서로 넣는다.
+ - [title] Hideaway 5 => 은닉 5
+
+== Keyword: improvise ==
+ - [body] Your artifacts can help you cast this spell. Each artifact you tap pays for . => 당신의 마법물체들은 이 주문을 발동하는 것을 도울 수 있다. 당신이 탭하는 각 마법물체는 그 주문의 비용 중 1을 지불한다.
+ - [title] Improvise => 당신의 마법물체들은 이 주문을 발동하는 것을 도울 수 있다. 당신이 탭하는 각 마법물체는 그 주문의 비용 중 1을 지불한다.
+
+== Keyword: incubate1 ==
+ - [body] Create an Incubator token with a +1/+1 counter on it and ": Transform this artifact." It transforms into a 0/0 Phyrexian artifact creature. => +1/+1 카운터 1개 및 "2: 이 마법물체를 변신시킨다."를 가진 부화장치 토큰 한 개를 만든다. 그 토큰은 0/0 피렉시아 마법물체 생물로 변신한다.
+ - [title] Incubate 1 => 부화 1
+
+== Keyword: incubate2 ==
+ - [body] Create an Incubator token with 2 +1/+1 counters on it and ": Transform this artifact." It transforms into a 0/0 Phyrexian artifact creature. => +1/+1 카운터 2개 및 "2: 이 마법물체를 변신시킨다."를 가진 부화장치 토큰 한 개를 만든다. 그 토큰은 0/0 피렉시아 마법물체 생물로 변신한다.
+ - [title] Incubate 2 => 부화 2
+
+== Keyword: incubate3 ==
+ - [body] Create an Incubator token with 3 +1/+1 counters on it and ": Transform this artifact." It transforms into a 0/0 Phyrexian artifact creature. => +1/+1 카운터 3개 및 "2: 이 마법물체를 변신시킨다."를 가진 부화장치 토큰 한 개를 만든다. 그 토큰은 0/0 피렉시아 마법물체 생물로 변신한다.
+ - [title] Incubate 3 => 부화 3
+
+== Keyword: incubate4 ==
+ - [body] Create an Incubator token with 4 +1/+1 counters on it and ": Transform this artifact." It transforms into a 0/0 Phyrexian artifact creature. => +1/+1 카운터 4개 및 "2: 이 마법물체를 변신시킨다."를 가진 부화장치 토큰 한 개를 만든다. 그 토큰은 0/0 피렉시아 마법물체 생물로 변신한다.
+ - [title] Incubate 4 => 부화 4
+
+== Keyword: incubate5 ==
+ - [body] Create an Incubator token with 5 +1/+1 counters on it and ": Transform this artifact." It transforms into a 0/0 Phyrexian artifact creature. => +1/+1 카운터 5개 및 "2: 이 마법물체를 변신시킨다."를 가진 부화장치 토큰 한 개를 만든다. 그 토큰은 0/0 피렉시아 마법물체 생물로 변신한다.
+ - [title] Incubate 5 => 부화 5
+
+== Keyword: incubatex ==
+ - [body] Create an Incubator token with X +1/+1 counters on it and ": Transform this artifact." It transforms into a 0/0 Phyrexian artifact creature. => +1/+1 카운터 X개 및 "2: 이 마법물체를 변신시킨다."를 가진 부화장치 토큰 한 개를 만든다. 그 토큰은 0/0 피렉시아 마법물체 생물로 변신한다.
+ - [title] Incubate X => 부화 X
+
+== Keyword: indestructible ==
+ - [body] Effects that say "destroy" don't destroy a permanent with indestructible, and if it's a creature, it can't be destroyed by damage. => 무적을 가진 지속물은 "파괴"라고 명시된 효과에 의해 파괴되지 않으며, 그것이 생물이라면 피해에 의해 파괴될 수 없다.
+ - [title] Indestructible => 무적을 가진 지속물은 "파괴"라고 명시된 효과에 의해 파괴되지 않으며, 그것이 생물이라면 피해에 의해 파괴될 수 없다.
+
+== Keyword: infect ==
+ - [body] A creature with infect deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters. => 감염을 가진 생물은 생물에게는 -1/-1 카운터 형태로, 플레이어에게는 독 카운터 형태로 피해를 입힌다.
+ - [title] Infect => 감염
+
+== Keyword: investigate ==
+ - [body] Create a colorless Clue artifact token with ", Sacrifice this artifact: Draw a card." => "2, 이 마법물체를 희생한다: 카드 한 장을 뽑는다."를 가진 무색 단서 마법물체 토큰 한 개를 생성한다.
+ - [title] Investigate => "2, 이 마법물체를 희생한다: 카드 한 장을 뽑는다."를 가진 무색 단서 마법물체 토큰 한 개를 생성한다.
+ - [title] Investigate => 조사
+
+== Keyword: islandcycling ==
+ - [body] , Discard this card: Search your library for a Island card, reveal it, put it into your hand, then shuffle. => 비용 이 카드를 버린다: 당신의 서고에서 섬 카드 한 장을 찾아, 그 카드를 공개하고, 당신의 손으로 가져간 후, 서고를 섞는다.
+ - [title] Islandcycling => 섬순환
+
+== Keyword: islandwalk ==
+ - [body] This creature can't be blocked as long as defending player controls an Island. => 이 생물은 방어하는 플레이어가 섬을 조종하고 있다면 방어될 수 없다.
+ - [title] Islandwalk => 
+
+== Keyword: jump-start ==
+ - [body] You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card. => 당신은 이 카드의 다른 비용들을 지불하는 것에 추가로 카드 한 장을 버리는 것으로 이 카드를 당신의 무덤에서 발동할 수 있다. 그 뒤 이 카드를 추방한다.
+ - [title] Jump-start => 당신은 이 카드의 다른 비용들을 지불하는 것에 추가로 카드 한 장을 버리는 것으로 이 카드를 당신의 무덤에서 발동할 수 있다. 그 뒤 이 카드를 추방한다.
+
+== Keyword: kicker ==
+ - [body] You may pay an additional cost as you cast this spell. => 당신은 이 주문을 발동하면서 추가비용을 지불할 수 있다.
+ - [title] Kicker => 당신은 이 주문을 발동하면서 추가비용을 지불할 수 있다.
+
+== Keyword: learn ==
+ - [body] You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card. => 당신은 게임 밖에서 당신이 소유한 수업 카드 한 장을 공개하고 그 카드를 당신의 손에 넣거나, 카드 한 장을 버린 후 카드 한 장을 뽑을 수 있다.
+ - [title] Learn => 당신은 게임 밖에서 당신이 소유한 수업 카드 한 장을 공개하고 그 카드를 당신의 손에 넣거나, 카드 한 장을 버린 후 카드 한 장을 뽑을 수 있다.
+ - [title] Learn => 배우기
+
+== Keyword: lifelink ==
+ - [body] Damage dealt by a creature, planeswalker or spell with lifelink also causes its controller to gain that much life. => 생명연결을 가진 생물, 주문 또는 플레인즈워커가 피해를 입히면, 그 생물이나 주문의 조종자는 그 피해만큼의 생명점을 얻는다.
+ - [title] Lifelink => 생명연결을 가진 생물, 주문 또는 플레인즈워커가 피해를 입히면, 그 생물이나 주문의 조종자는 그 피해만큼의 생명점을 얻는다.
+
+== Keyword: livingweapon ==
+ - [body] When this Equipment enters the battlefield, create a 0/0 black Phyrexian Germ creature token, then attach this to it. => 이 장비가 전장에 들어올 때, 0/0 흑색 피렉시아 세균 생물 토큰 한 개를 만들고 그 생물에 이 장비를 부착한다.
+ - [title] Living Weapon => 생체병기
+
+== Keyword: longlistents ==
+ - [body] When you cast your next creature spell of that type this turn, that creature enters the battlefield with an additional +1/+1 counter on it. => 당신이 이 턴에 해당 생물 유형의 생물 주문을 또 발동하면, 해당 생물은 추가로 +1/+1 카운터를 가지고 전장에 들어온다. linkedInfoItems
+ - [title] Noted Creature Types => 언급된 생물 유형
+
+== Keyword: madness ==
+ - [body] If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard. => 이 카드를 버리면, 추방한다. 그렇게 한다면 광기 비용을 지불하고 발동하거나 당신의 무덤에 넣을 수 있다.
+ - [title] Madness => 이 카드를 버리면, 추방한다. 그렇게 한다면 광기 비용을 지불하고 발동하거나 당신의 무덤에 넣을 수 있다.
+ - [body] If you discard a card with madness, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard. => 광기를 가진 카드를 버리면, 추방한다. 그렇게 한다면 광기 비용을 지불하고 발동하거나 당신의 무덤에 넣을 수 있다.
+ - [title] Madness_Reference => 광기를 가진 카드를 버리면, 추방한다. 그렇게 한다면 광기 비용을 지불하고 발동하거나 당신의 무덤에 넣을 수 있다.
+
+== Keyword: manifestdread ==
+ - [body] To Manifest Dread, look at the top two cards of your library. Put one onto the battlefield face down as a 2/2 creature and the other into your graveyard. Turn it face up any time for its mana cost if it's a creature card. => 공포구현화하려면, 당신의 서고 맨 위 카드 2장을 본다. 하나는 뒷면 상태의 2/2 생물로 전장에 놓고 다른 하나는 당신의 무덤에 넣는다. 생물 카드라면 언제든 마나 비용을 지불하고 앞면이 보이도록 뒤집을 수 있다.
+ - [title] Manifest Dread => 공포구현화
+
+== Keyword: mayhem_body_land ==
+ - [body] You may play this card from your graveyard if you discarded it this turn. Timing rules still apply. => 당신이 이 턴에 이 카드를 버렸다면 당신은 이 카드를 무덤에서 발동할 수 있다. 발동 시기 제한은 여전히 적용된다.
+ - [title] Mayhem_Land => 
+
+== Keyword: mayhem_body_nonland ==
+ - [body] You may cast this card from your graveyard for  if you discarded it this turn. Timing rules still apply. => 당신이 이 턴에 이 카드를 버렸다면 당신은 비용 를 지불하고 이 카드를 무덤에서 발동할 수 있다. 발동 시기 제한은 여전히 적용된다.
+ - [title] Mayhem_Nonland => 
+
+== Keyword: mayhem_body ==
+ - [body] You may cast a card from your graveyard for its mayhem cost if you discarded it this turn. Timing rules still apply. => 당신이 이 턴에 이 카드를 버렸다면 당신은 아수라장 비용을 지불하고 이 카드를 무덤에서 발동할 수 있다. 발동 시기 제한은 여전히 적용된다.
+ - [title] Mayhem_Reference => 
+
+== Keyword: mayhem ==
+ - [title] Mayhem => 아수라장
+
+== Keyword: menace ==
+ - [body] A creature with menace can't be blocked except by two or more creatures. => 호전적이 있는 생물은 두 개 이상의 생물로만 방어할 수 있다.
+ - [title] Menace => 호전적이 있는 생물은 두 개 이상의 생물로만 방어할 수 있다.
+
+== Keyword: mentor ==
+ - [body] Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power. => 이 생물이 공격할 때마다, 공격력이 더 낮은 공격생물을 목표로 정한다. 그 생물에 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Mentor => 이 생물이 공격할 때마다, 공격력이 더 낮은 공격생물을 목표로 정한다. 그 생물에 +1/+1 카운터 한 개를 올려놓는다.
+
+== Keyword: mill ==
+ - [body] To mill a card a player puts the top card of their library into their graveyard. => 카드를 미는 것은, 플레이어가 자신의 서고 맨 위 카드를 자신의 무덤에 넣는 것이다.
+ - [title] Mill => 카드를 미는 것은, 플레이어가 자신의 서고 맨 위 카드를 자신의 무덤에 넣는 것이다.
+ - [title] Mill => 밀다
+
+== Keyword: mobilize_1 ==
+ - [body] Whenever this creature attacks, create a tapped and attacking 1/1 red Warrior creature token. Sacrifice it at the beginning of the next end step. => 생물이 공격할 때마다, 탭되어 공격 중인 1/1 적색 전사 생물 토큰을 만든다. 다음 종료단 시작에 토큰을 희생한다.
+ - [title] Mobilize_1 => 
+
+== Keyword: modified ==
+ - [body] Equipment, Auras you control, and counters are modifications. => 장비, 당신이 조종하는 마법진, 카운터들이 수정 사항이다.
+ - [title] Modified => 장비, 당신이 조종하는 마법진, 카운터들이 수정 사항이다.
+ - [title] Modifications => 수정 사항
+
+== Keyword: modular1 ==
+ - [body] This enters the battlefield with a +1/+1 counter on it. When it dies, you may put its +1/+1 counters on target artifact creature. => 이 생물은 +1/+1 카운터를 가지고 전장에 들어온다. 이 생물이 죽으면 목표 마법물체에 +1/+1 카운터를 올려놓는다.
+ - [title] Modular1 => 이 생물은 +1/+1 카운터를 가지고 전장에 들어온다. 이 생물이 죽으면 목표 마법물체에 +1/+1 카운터를 올려놓는다.
+
+== Keyword: modular2 ==
+ - [body] This enters the battlefield with two +1/+1 counters on it. When it dies, you may put its +1/+1 counters on target artifact creature. => 이 생물은 +1/+1 카운터 두 개를 가지고 전장에 들어온다. 이 생물이 죽으면 목표 마법물체에 +1/+1 카운터 두 개를 올려놓는다.
+ - [title] Modular2 => 이 생물은 +1/+1 카운터 두 개를 가지고 전장에 들어온다. 이 생물이 죽으면 목표 마법물체에 +1/+1 카운터 두 개를 올려놓는다.
+
+== Keyword: modular4 ==
+ - [body] This enters the battlefield with four +1/+1 counters on it. When it dies, you may put its +1/+1 counters on target artifact creature. => 이 생물은 +1/+1 카운터 네 개를 가지고 전장에 들어온다. 이 생물이 죽으면 목표 마법물체에 +1/+1 카운터 네 개를 올려놓는다.
+ - [title] Modular4 => 이 생물은 +1/+1 카운터 네 개를 가지고 전장에 들어온다. 이 생물이 죽으면 목표 마법물체에 +1/+1 카운터 네 개를 올려놓는다.
+
+== Keyword: monstrosity ==
+ - [body] If this creature isn't monstrous, put  +1/+1 counters on it and it becomes monstrous. => 이 생물이 괴수화하지 않았다면, 이 생물에 +1/+1 카운터 numeral개를 올려놓고 괴수화한다.
+ - [title] Monstrosity => 괴수화 numeral
+
+== Keyword: monstrosity1 ==
+ - [body] If this creature isn't monstrous, put a +1/+1 counter on it and it becomes monstrous. => 이 생물이 괴수화하지 않았다면, 이 생물에 +1/+1 카운터 1개를 올려놓고 괴수화한다.
+ - [title] Monstrosity1 => 
+
+== Keyword: monstrosityx ==
+ - [body] If this creature isn't monstrous, put X +1/+1 counters on it and it becomes monstrous. => 이 생물이 괴수화하지 않았다면, 이 생물에 +1/+1 카운터 X개를 올려놓고 괴수화한다.
+ - [title] Monstrosity X => 괴수화 X
+
+== Keyword: morph ==
+ - [body] You may cast this card face down as a 2/2 creature for <sprite="SpriteSheet_ManaIcons" name="x3">. Turn it face up any time for its morph cost. => 당신은 3를 지불해서 이 카드를 뒷면 상태의 2/2 생물로 발동할 수 있다. 언제든 변이 비용을 지불하고 앞면이 보이도록 뒤집을 수 있다.
+ - [title] Morph => 
+
+== Keyword: mountaincycling ==
+ - [body] , Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle. => 비용 이 카드를 버린다: 당신의 서고에서 산 카드 한 장을 찾아, 그 카드를 공개하고, 당신의 손으로 가져간 후, 서고를 섞는다.
+ - [title] Mountaincycling => 산순환
+
+== Keyword: mutate ==
+ - [body] If you cast this spell for its mutate cost, put it under or over target non-Human creature you own. They mutate into the creature on top plus all abilities from under it. => 당신이 돌연변이화 비용을 지불해 이 주문을 발동한다면, 이 카드를 당신이 소유한 인간이 아닌 생물의 위 또는 아래에 놓는다. 위에 있는 생물은 그 아래에 놓인 카드의 모든 능력을 가진 생물로 돌연변이화한다.
+ - [title] Mutate => 
+
+== Keyword: ninjutsu ==
+ - [body] , Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking. => 비용 당신이 조종하는 공격 중인 생물 중 방어 당하지 않은 생물 한 개를 손으로 되돌린다: 당신의 손에서 이 카드를 탭되어 공격하는 상태로 전장에 놓는다.
+ - [title] Ninjutsu => 인술
+
+== Keyword: outlast ==
+ - [body] , <sprite="SpriteSheet_ManaIcons" name="xT" color="#FFFFFF">: Put a +1/+1 counter on this creature. Outlast only as a sorcery. => 비용 탭: 이 생물에 +1/+1 카운터를 올려놓는다. 당신이 집중마법을 발동할 수 있는 시기에만 버티기를 활성화할 수 있다.
+ - [title] Outlast => 버티기
+
+== Keyword: overload ==
+ - [body] You may cast this spell for its overload cost. If you do, change its text by replacing all instances of "target" with "each." => 당신은 과부화 비용을 지불해 이 주문을 발동할 수 있다. 그렇게 한다면 해당 카드 텍스트에서 "대상"이 "각각"으로 변한다.
+ - [title] Overload => 당신은 과부화 비용을 지불해 이 주문을 발동할 수 있다. 그렇게 한다면 해당 카드 텍스트에서 "대상"이 "각각"으로 변한다.
+
+== Keyword: parameterized/scavenge ==
+ - [body] , Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery. => 비용 당신의 무덤에서 이 카드를 추방한다: 생물을 목표로 정한다. 그 생물에 이 카드의 공격력만큼 +1/+1 카운터를 올려놓는다. 당신이 집중마법을 발동할 수 있는 시기에만 섭취할 수 있다.
+ - [title] Scavenge => 섭취
+
+== Keyword: partner ==
+ - [body] You can have two commanders if both have Partner. => 둘 다 파트너가 있는 경우 두 명의 커맨더를 가질 수 있다.
+ - [title] Partner => 파트너
+
+== Keyword: permanenttypesingraveyard ==
+ - [body] Permanent types currently in graveyard: => 현재 무덤에 있는 지속물 유형: permanentTypes
+ - [title] PermanentTypesInGraveyard => 
+
+== Keyword: perpetual ==
+ - [body] Perpetual effects are not removed from cards that change zones. => 영구 효과는 영역이 변경되더라도 카드로부터 제거되지 않는다.
+ - [title] Perpetual => 영구
+
+== Keyword: persist ==
+ - [body] When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it. => 이 생물이 죽을 때, 이 생물이 -1/-1 카운터를 가지고 있지 않았다면, 이 생물을 -1/-1 카운터 한 개를 가진 채로 소유자의 조종하에 전장으로 되돌린다
+ - [title] Persist => 이 생물이 죽을 때, 이 생물이 -1/-1 카운터를 가지고 있지 않았다면, 이 생물을 -1/-1 카운터 한 개를 가진 채로 소유자의 조종하에 전장으로 되돌린다
+
+== Keyword: phasedout ==
+ - [body] This permanent is treated as if it doesn't exist until the start of its controller's next turn. => 이 지속물은 조종자의 다음 턴이 시작될 때까지 존재하지 않는 것으로 취급된다.
+ - [title] PhasedOut => 이 지속물은 조종자의 다음 턴이 시작될 때까지 존재하지 않는 것으로 취급된다.
+ - [title] Phased Out => 페이즈 아웃
+
+== Keyword: phasing ==
+ - [body] Permanents that phase out, and anything attached to them, are treated as if they don't exist until the start of their controller's next turn. => 페이즈 아웃하는 지속물 및 그 지속물에 부착된 것들은 해당 지속물의 조종자의 다음 턴까지 존재하지 않는 것처럼 취급한다.
+ - [title] Phase Out => 페이즈 아웃
+
+== Keyword: plainscycling ==
+ - [body] , Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle. => 비용 이 카드를 버린다: 당신의 서고에서 들 카드 한 장을 찾아, 그 카드를 공개하고, 당신의 손으로 가져간 후, 서고를 섞는다.
+ - [title] Plainscycling => 들순환
+
+== Keyword: proliferate ==
+ - [body] Choose any number of permanents and/or players, then give each another counter of each kind already there. => 지속물 및/또는 플레이어를 원하는 만큼 선택하고 이미 가지고 있는 각 카운터와 동일한 카운터 한 개를 추가로 올려놓는다.
+ - [title] Proliferate => 지속물 및/또는 플레이어를 원하는 만큼 선택하고 이미 가지고 있는 각 카운터와 동일한 카운터 한 개를 추가로 올려놓는다.
+ - [title] Proliferate => 증식
+
+== Keyword: protection ==
+ - [body] Can't be blocked, targeted, dealt damage, enchanted, or equipped by spells or by permanents that were cast this turn. => 이번 턴에 발동한 주문 또는 지속물에 방어될 수 없고, 그 유형의 목표로 정해질 수 없고, 그 유형으로부터 피해를 입지 않고, 그 유형이 부여되거나 장착될 수 없다.
+ - [title] Protection => 보호
+
+== Keyword: protectionfromblack ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything black. => 이 지속물은 흑색 원천에게 방어될 수 없고, 흑색 원천의 목표로 정해질 수 없고, 흑색 원천으로부터 피해를 입지 않고, 흑색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromBlack => 이 지속물은 흑색 원천에게 방어될 수 없고, 흑색 원천의 목표로 정해질 수 없고, 흑색 원천으로부터 피해를 입지 않고, 흑색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from Black => 흑색으로부터 보호
+
+== Keyword: protectionfromblue ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything blue. => 이 지속물은 청색 원천에게 방어될 수 없고, 청색 원천의 목표로 정해질 수 없고, 청색 원천으로부터 피해를 입지 않고, 청색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromBlue => 이 지속물은 청색 원천에게 방어될 수 없고, 청색 원천의 목표로 정해질 수 없고, 청색 원천으로부터 피해를 입지 않고, 청색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from Blue => 청색으로부터 보호
+
+== Keyword: protectionfromcardtype ==
+ - [body] A player or permanent with protection from a card type can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with that type. => 특정 색으로부터 보호 능력을 가진 플레이어 또는 생물은 그 색 원천에게 방어될 수 없고, 그 색 원천의 목표로 정해질 수 없고, 그 색 원천으로부터 피해를 입지 않고, 그 색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from a Card Type => 카드 유형으로부터의 보호
+
+== Keyword: protectionfromchosencard ==
+ - [body] You can't be targeted, dealt damage, or enchanted by anything with the chosen name. => 당신은 선택한 이름을 가진 주문의 목표로 정해질 수 없고, 그 이름을 가진 원천으로부터 피해를 입지 않으며, 그 이름을 가진 부여마법에 부여될 수 없다.
+ - [title] ProtectionFromChosenCard => 당신은 선택한 이름을 가진 주문의 목표로 정해질 수 없고, 그 이름을 가진 원천으로부터 피해를 입지 않으며, 그 이름을 가진 부여마법에 부여될 수 없다.
+
+== Keyword: protectionfromchosencardtypebody ==
+ - [body] A player or permanent with protection from a card type can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with that type. => 특정 색으로부터 보호 능력을 가진 플레이어 또는 생물은 그 색 원천에게 방어될 수 없고, 그 색 원천의 목표로 정해질 수 없고, 그 색 원천으로부터 피해를 입지 않고, 그 색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromChosenCardTypeBody => 특정 색으로부터 보호 능력을 가진 플레이어 또는 생물은 그 색 원천에게 방어될 수 없고, 그 색 원천의 목표로 정해질 수 없고, 그 색 원천으로부터 피해를 입지 않고, 그 색 원천이 부여되거나 장착될 수 없다.
+
+== Keyword: protectionfromchosencardtypetitle ==
+ - [body] Protection from a Card Type => 카드 유형으로부터의 보호
+ - [title] ProtectionFromChosenCardTypeTitle => 카드 유형으로부터의 보호
+
+== Keyword: protectionfromchosennumber ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with a mana value other than the chosen number. => 이 지속물은 마나비용이 선택한 숫자가 아닌 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromChosenNumber => 이 지속물은 마나비용이 선택한 숫자가 아닌 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from ... => ...로부터 보호
+
+== Keyword: protectionfromchosennumbern ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with a mana value other than . => 이 지속물은 마나비용이 0이(가) 아닌 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromChosenNumberN => 이 지속물은 마나비용이 0이(가) 아닌 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+
+== Keyword: protectionfromcolor ==
+ - [body] A player or permanent with protection from a color can't be blocked, targeted, dealt damage, enchanted, or equipped by anything of that color. => 특정 색으로부터 보호 능력을 가진 플레이어 또는 생물은 그 색 원천에게 방어될 수 없고, 그 색 원천의 목표로 정해질 수 없고, 그 색 원천으로부터 피해를 입지 않고, 그 색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromColor => 특정 색으로부터 보호 능력을 가진 플레이어 또는 생물은 그 색 원천에게 방어될 수 없고, 그 색 원천의 목표로 정해질 수 없고, 그 색 원천으로부터 피해를 입지 않고, 그 색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from a Color => 특정 색으로부터 보호
+
+== Keyword: protectionfromcoloredspells ==
+ - [body] This can't be targeted, enchanted, or dealt damage by colored spells. => 유색 주문의 목표로 정해질 수 없고, 유색 주문에 부여될 수 없으며, 유색 주문으로부터 피해를 입지 않는다.
+ - [title] Protection from Colored Spells => 유색 주문으로부터 보호
+
+== Keyword: protectionfromcolorless ==
+ - [body] A player or permanent with protection from colorless can't be blocked, targeted, dealt damage, enchanted, or equipped by anything colorless. => 무색으로부터 보호 능력을 가진 플레이어 또는 생물은 무색 원천에게 방어될 수 없고, 무색 원천의 목표로 정해질 수 없고, 무색 원천으로부터 피해를 입지 않고, 무색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from Colorless => 무색으로부터 보호
+
+== Keyword: protectionfromcolorlessoracolor ==
+ - [body] A player or permanent with protection from colorless or a color can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with that quality. => 무색 또는 특정 색으로부터 보호 능력을 가진 플레이어 또는 생물은 무색 또는 특정 색 원천에게 방어될 수 없고, 무색 또는 특정 색 원천의 목표로 정해질 수 없고, 무색 또는 특정 색 원천으로부터 피해를 입지 않고, 무색 또는 특정 색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from Colorless or a Color => 무색 또는 특정 색으로부터 보호
+
+== Keyword: protectionfromdemons ==
+ - [body] This permanent can't be blocked, targeted, or dealt damage by Demons. => 이 지속물은 악마에게 방어될 수 없고, 악마의 목표로 정해질 수 없고, 악마로부터 피해를 입지 않는다.
+ - [title] ProtectionFromDemons => 이 지속물은 악마에게 방어될 수 없고, 악마의 목표로 정해질 수 없고, 악마로부터 피해를 입지 않는다.
+ - [body] A permanent with protection from Demons can't be blocked, targeted, or dealt damage by Demons. => 악마로부터 보호 능력을 가진 지속물은 악마에게 방어될 수 없고, 악마의 목표로 정해질 수 없고, 악마로부터 피해를 입지 않는다.
+ - [title] ProtectionFromDemons_Reference => 악마로부터 보호 능력을 가진 지속물은 악마에게 방어될 수 없고, 악마의 목표로 정해질 수 없고, 악마로부터 피해를 입지 않는다.
+
+== Keyword: protectionfromdevils ==
+ - [body] This permanent can't be blocked, targeted, or dealt damage by Devils => 이 지속물은 악령에게 방어될 수 없고, 악령의 목표로 정해질 수 없고, 악령으로부터 피해를 입지 않는다.
+ - [body] A permanent with protection from Devils can't be blocked, targeted, or dealt damage by Devils. => 악령으로부터 보호 능력을 가진 지속물은 악령에게 방어될 수 없고, 악령의 목표로 정해질 수 없고, 악령으로부터 피해를 입지 않는다.
+ - [title] ProtectionFromDevils_Reference => 악령으로부터 보호 능력을 가진 지속물은 악령에게 방어될 수 없고, 악령의 목표로 정해질 수 없고, 악령으로부터 피해를 입지 않는다.
+ - [title] Protection from Devils => 악령으로부터 보호
+
+== Keyword: protectionfromdogs ==
+ - [body] A permanent with protection from Dogs can't be blocked, targeted, or dealt damage by Dogs. => 개로부터 보호 능력을 가진 지속물은 개에게 방어될 수 없고, 개의 목표로 정해질 수 없고, 개로부터 피해를 입지 않는다.
+ - [title] ProtectionFromDogs => 개로부터 보호 능력을 가진 지속물은 개에게 방어될 수 없고, 개의 목표로 정해질 수 없고, 개로부터 피해를 입지 않는다.
+
+== Keyword: protectionfromdragons ==
+ - [body] This permanent can't be blocked, targeted, or dealt damage by Dragons. => 이 지속물은 용에게 방어될 수 없고, 용의 목표로 정해질 수 없고, 용으로부터 피해를 입지 않는다.
+ - [title] ProtectionFromDragons => 이 지속물은 용에게 방어될 수 없고, 용의 목표로 정해질 수 없고, 용으로부터 피해를 입지 않는다.
+
+== Keyword: protectionfromeachcolor ==
+ - [body] A permanent with protection from each color can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with a color. => 각 색으로부터 보호 능력을 가진 지속물은 각 색 원천에게 방어될 수 없고, 각 색 원천의 목표로 정해질 수 없고, 각 색 원천으로부터 피해를 입지 않고, 각 색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection From Each Color => 각 색으로부터 보호
+
+== Keyword: protectionfromeachopponent ==
+ - [body] You can't be dealt damage, enchanted, or targeted by anything controlled by your opponents. => 당신은 상대의 원천으로부터 피해를 입지 않고, 상대의 부여마법에 부여될 수 없으며, 상대가 조종하는 주문의 목표로 정해질 수 없다.
+ - [title] Protection From Each Opponent => 각 상대로부터 보호
+
+== Keyword: protectionfromeven ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with an even mana value. => 이 지속물은 마나비용이 짝수인 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromEven => 이 지속물은 마나비용이 짝수인 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+
+== Keyword: protectionfromevenorodd ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with either an odd or even mana value. => 이 지속물은 마나비용이 홀수거나 짝수인 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromEvenOrOdd => 이 지속물은 마나비용이 홀수거나 짝수인 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+
+== Keyword: protectionfromeventext ==
+ - [body] Protection from even mana values. => 마나비용이 짝수인 원천으로부터 보호입니다.
+ - [title] ProtectionFromEvenText => 마나비용이 짝수인 원천으로부터 보호입니다.
+
+== Keyword: protectionfromeventitle ==
+ - [body] Protection from Even Mana Values => 마나비용이 짝수인 원천으로부터 보호
+ - [title] ProtectionFromEvenTitle => 마나비용이 짝수인 원천으로부터 보호
+
+== Keyword: protectionfromeverything_card ==
+ - [body] A permanent with protection from everything can't be blocked, targeted, dealt damage, enchanted, or equipped. => 모든 것으로부터의 보호 능력을 가진 지속물은 모든 것에게 방어될 수 없고, 모든 것의 목표로 정해질 수 없고, 모든 것으로부터 피해를 입지 않고, 모든 것이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromEverything_Card => 모든 것으로부터의 보호 능력을 가진 지속물은 모든 것에게 방어될 수 없고, 모든 것의 목표로 정해질 수 없고, 모든 것으로부터 피해를 입지 않고, 모든 것이 부여되거나 장착될 수 없다.
+
+== Keyword: protectionfromeverything_player ==
+ - [body] A player with protection from everything can't be targeted, dealt damage, or enchanted. => 모든 것으로부터의 보호 능력을 가진 플레이어는 방어될 수 없고, 모든 원천의 목표로 정해질 수 없고, 모든 원천으로부터 피해를 입지 않고, 모든 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromEverything_Player => 모든 것으로부터의 보호 능력을 가진 플레이어는 방어될 수 없고, 모든 원천의 목표로 정해질 수 없고, 모든 원천으로부터 피해를 입지 않고, 모든 원천이 부여되거나 장착될 수 없다.
+
+== Keyword: protectionfromeverything ==
+ - [title] Protection from Everything => 모든 것으로부터의 보호
+
+== Keyword: protectionfromgodcreatures ==
+ - [body] This permanent can't be blocked, targeted, or dealt damage by God creatures. => 이 지속물은 신 생물에게 방어될 수 없고, 신 생물의 목표로 정해질 수 없고, 신 생물으로부터 피해를 입지 않는다.
+ - [title] ProtectionFromGodCreatures => 이 지속물은 신 생물에게 방어될 수 없고, 신 생물의 목표로 정해질 수 없고, 신 생물으로부터 피해를 입지 않는다.
+ - [title] Protection from God Creatures => 신 생물들로부터 보호
+
+== Keyword: protectionfromgreen ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything green. => 이 지속물은 녹색 원천에게 방어될 수 없고, 녹색 원천의 목표로 정해질 수 없고, 녹색 원천으로부터 피해를 입지 않고, 녹색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromGreen => 이 지속물은 녹색 원천에게 방어될 수 없고, 녹색 원천의 목표로 정해질 수 없고, 녹색 원천으로부터 피해를 입지 않고, 녹색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from Green => 녹색으로부터 보호
+
+== Keyword: protectionfromhumans ==
+ - [body] This permanent can't be blocked, targeted, or dealt damage by Humans. => 이 지속물은 인간에게 방어될 수 없고, 인간의 목표로 정해질 수 없고, 인간으로부터 피해를 입지 않는다.
+ - [title] ProtectionFromHumans => 
+
+== Keyword: protectionfrommulticolored ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything multicolored. => 이 지속물은 다색 원천에게 방어될 수 없고, 다색 원천의 목표로 정해질 수 없고, 다색 원천으로부터 피해를 입지 않고, 다색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromMulticolored => 이 지속물은 다색 원천에게 방어될 수 없고, 다색 원천의 목표로 정해질 수 없고, 다색 원천으로부터 피해를 입지 않고, 다색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from Multicolored => 다색으로부터 보호
+
+== Keyword: protectionfromodd ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything with an odd mana value. => 이 지속물은 마나비용이 홀수인 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromOdd => 이 지속물은 마나비용이 홀수인 원천에게 방어될 수 없고, 그러한 원천의 목표로 정해질 수 없고, 그러한 원천으로부터 피해를 입지 않고, 그러한 원천이 부여되거나 장착될 수 없다.
+
+== Keyword: protectionfromoddtext ==
+ - [body] Protection from odd mana values. => 마나비용이 홀수인 원천으로부터 보호입니다.
+ - [title] ProtectionFromOddText => 마나비용이 홀수인 원천으로부터 보호입니다.
+
+== Keyword: protectionfromoddtitle ==
+ - [body] Protection from Odd Mana Values => 마나비용이 홀수인 원천으로부터 보호
+ - [title] ProtectionFromOddTitle => 마나비용이 홀수인 원천으로부터 보호
+
+== Keyword: protectionfromplaneswalkers ==
+ - [body] This creature can't be blocked, targeted, or dealt damage by planeswalkers. => 이 생물은 플레인즈워커에게 방어될 수 없고, 플레인즈워커의 목표로 정해질 수 없고, 플레인즈워커로부터 피해를 입지 않는다.
+ - [title] ProtectionFromPlaneswalkers => 이 생물은 플레인즈워커에게 방어될 수 없고, 플레인즈워커의 목표로 정해질 수 없고, 플레인즈워커로부터 피해를 입지 않는다.
+ - [title] Protection from Planeswalkers => 플레인즈워커로부터 보호
+
+== Keyword: protectionfromred ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything red. => 이 지속물은 적색 원천에게 방어될 수 없고, 적색 원천의 목표로 정해질 수 없고, 적색 원천으로부터 피해를 입지 않고, 적색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromRed => 이 지속물은 적색 원천에게 방어될 수 없고, 적색 원천의 목표로 정해질 수 없고, 적색 원천으로부터 피해를 입지 않고, 적색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from Red => 적색으로부터 보호
+
+== Keyword: protectionfromspellsatleastonecolor ==
+ - [body] This can't be targeted, enchanted, or dealt damage by spells that are one or more colors. => 하나 이상의 색을 가진 주문의 목표로 정해질 수 없고, 하나 이상의 색을 가진 주문에 부여될 수 없으며, 하나 이상의 색을 가진 주문으로부터 피해를 입지 않는다.
+ - [title] Protection from spells that are one or more colors => 하나 이상의 색을 가진 주문으로부터 보호
+
+== Keyword: protectionfromvampires ==
+ - [body] This permanent can't be blocked, targeted, or dealt damage by Vampires. => 이 지속물은 흡혈귀에게 방어될 수 없고, 흡혈귀의 목표로 정해질 수 없고, 흡혈귀로부터 피해를 입지 않는다.
+ - [title] ProtectionFromVampires => 
+
+== Keyword: protectionfromwerewolf ==
+ - [body] This permanent can't be blocked, targeted, or dealt damage by Werewolves. => 이 지속물은 늑대인간에게 방어될 수 없고, 늑대인간의 목표로 정해질 수 없고, 늑대인간으로부터 피해를 입지 않는다.
+ - [title] ProtectionFromWerewolf => 
+
+== Keyword: protectionfromwhite ==
+ - [body] This permanent can't be blocked, targeted, dealt damage, enchanted, or equipped by anything white. => 이 지속물은 백색 원천에게 방어될 수 없고, 백색 원천의 목표로 정해질 수 없고, 백색 원천으로부터 피해를 입지 않고, 백색 원천이 부여되거나 장착될 수 없다.
+ - [title] ProtectionFromWhite => 이 지속물은 백색 원천에게 방어될 수 없고, 백색 원천의 목표로 정해질 수 없고, 백색 원천으로부터 피해를 입지 않고, 백색 원천이 부여되거나 장착될 수 없다.
+ - [title] Protection from White => 백색으로부터 보호
+
+== Keyword: protectionfromzombies ==
+ - [body] This creature can't be blocked, targeted, or dealt damage by Zombies. => 이 생물은 좀비에게 방어될 수 없고, 좀비의 목표로 정해질 수 없고, 좀비로부터 피해를 입지 않는다.
+ - [title] ProtectionFromZombies => 이 생물은 좀비에게 방어될 수 없고, 좀비의 목표로 정해질 수 없고, 좀비로부터 피해를 입지 않는다.
+
+== Keyword: prototype ==
+ - [body] You may cast this spell with different mana cost, color, power, and toughness. It keeps its abilities and types. => 당신은 이 주문을 다른 마나 비용, 색, 공격력, 생명력으로 발동할 수 있다. 이 주문은 능력과 유형을 유지한다.
+ - [title] Prototype => 프로토타입
+
+== Keyword: prototype_title_cast_as ==
+ - [body] Cast as a Prototype => 프로토타입으로 발동
+ - [title] Prototype_Title_Cast_As => 프로토타입으로 발동
+
+== Keyword: prowess ==
+ - [body] Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn. => 당신이 생물이 아닌 주문을 발동할 때마다, 이 생물은 턴종료까지 +1/+1을 받는다.
+ - [title] Prowess => 당신이 생물이 아닌 주문을 발동할 때마다, 이 생물은 턴종료까지 +1/+1을 받는다.
+
+== Keyword: reach ==
+ - [body] A creature with reach can block creatures with flying. => 대공을 가진 생물은 비행을 가진 생물을 방어할 수 있다.
+ - [title] Reach => 대공을 가진 생물은 비행을 가진 생물을 방어할 수 있다.
+
+== Keyword: readahead ==
+ - [body] Choose a chapter and start with that many lore counters. Add one after your draw step. Skipped chapters don't trigger. Sacrifice after III. => 장을 선택하고 그만큼 전승 카운터를 가진 채로 시작한다. 당신의 뽑기단 후에 한 개를 추가한다. 넘겨진 장들은 격발하지 않는다. III 이후에 희생한다.
+ - [title] ReadAhead => 
+
+== Keyword: rebound ==
+ - [body] If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost. => 이 주문을 손에서 발동했다면, 이 주문이 해결될 때 추방한다. 당신의 다음 유지단 시작에 이 주문을 추방 영역에서 마나 비용 없이 발동할 수 있다.
+ - [title] Rebound => 
+
+== Keyword: reconfigure ==
+ - [body] : Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature. => 비용 : 당신이 조종하는 생물을 목표로 정한다. 그 생물에 부착한다; 또는 생물에서 분리한다. 집중마법 시기에만 재구성할 수 있다. 부착되어 있는 동안, 이 지속물은 생물이 아니다
+ - [title] Reconfigure => 재구성
+
+== Keyword: reinforce2 ==
+ - [body] <sprite="SpriteSheet_ManaIcons" name="x1" color="#FFFFFF"><sprite="SpriteSheet_ManaIcons" name="xG" color="#FFFFFF">, Discard this card: Put two +1/+1 counters on target creature => 1G, 이 카드를 버린다: 생물을 목표로 정한다. 그 생물에 +1/+1 카운터 두 개를 올려놓는다.
+ - [title] Reinforce 2 => 보강 2
+
+== Keyword: reinforcex ==
+ - [body] <sprite="SpriteSheet_ManaIcons" name="xX" color="#FFFFFF"><sprite="SpriteSheet_ManaIcons" name="xG" color="#FFFFFF"><sprite="SpriteSheet_ManaIcons" name="xG" color="#FFFFFF">, Discard this card: Put X +1/+1 counters on target creature. => XGG, 이 카드를 버린다: 생물 하나를 목표로 정한다. 그 생물에 +1/+1 카운터 X개를 올려놓는다.
+ - [title] Reinforce X => 보강 X
+
+== Keyword: retrace ==
+ - [body] You may cast this card from your graveyard by discarding a land card in addition to paying its other costs. => 당신은 이 카드의 다른 비용들을 지불하는 것에 추가로 대지 카드 한 장을 버리는 것으로 이 카드를 당신의 무덤에서 발동할 수 있다.
+ - [title] Retrace => 당신은 이 카드의 다른 비용들을 지불하는 것에 추가로 대지 카드 한 장을 버리는 것으로 이 카드를 당신의 무덤에서 발동할 수 있다.
+ - [body] You may cast a card with retrace from your graveyard by discarding a land card in addition to paying its other costs. => 당신은 회고를 가진 카드의 다른 비용들을 지불하는 것에 추가로 대지 카드 한 장을 버리는 것으로 이 카드를 당신의 무덤에서 발동할 수 있다.
+
+== Keyword: riot ==
+ - [body] A creature with riot enters the battlefield with your choice of a +1/+1 counter or haste. => 폭동을 가진 생물이 당신의 선택에 따라 +1/+1 카운터 한 개 또는 신속을 가지고 전장에 들어온다.
+ - [title] Riot => 폭동을 가진 생물이 당신의 선택에 따라 +1/+1 카운터 한 개 또는 신속을 가지고 전장에 들어온다.
+
+== Keyword: room ==
+ - [body] You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana cost of a locked door to unlock it. => 반쪽을  발동할 수 있다. 해당 문은 전장에서 잠금해제된다. 집중마법으로 잠긴 문의 마나 비용을 지불해 잠금해제할 수 있다.
+ - [title] Room => 방
+
+== Keyword: scavenge ==
+ - [body] <sprite="SpriteSheet_ManaIcons" name="x5" color="#FFFFFF"><sprite="SpriteSheet_ManaIcons" name="xG" color="#FFFFFF"><sprite="SpriteSheet_ManaIcons" name="xG" color="#FFFFFF">, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery. => 5GG, 당신의 무덤에서 이 카드를 추방한다: 생물을 목표로 정한다. 그 생물에 이 카드의 공격력만큼 +1/+1 카운터를 올려놓는다. 당신이 집중마법을 발동할 수 있는 시기에만 섭취할 수 있다.
+ - [title] Scavenge => 
+
+== Keyword: scry ==
+ - [body] Look at the top cards of your library, then put any number of them on the bottom of your library and the rest on top in any order. => 당신의 서고 맨 위 카드를 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry => 당신의 서고 맨 위 카드를 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+
+== Keyword: scry1 ==
+ - [body] Look at the top card of your library. You may put that card on the bottom of your library. => 당신의 서고 맨 위 카드 한 장을 본다. 당신은 그 카드를 당신의 서고 맨 밑에 놓을 수 있다.
+ - [title] Scry1 => 당신의 서고 맨 위 카드 한 장을 본다. 당신은 그 카드를 당신의 서고 맨 밑에 놓을 수 있다.
+ - [title] Scry 1 => 점술 1
+
+== Keyword: scry2 ==
+ - [body] Look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order. => 당신의 서고 맨 위 카드 2장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry2 => 당신의 서고 맨 위 카드 2장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry 2 => 점술 2
+
+== Keyword: scry3 ==
+ - [body] Look at the top three cards of your library, then put any number of them on the bottom of your library and the rest on top in any order. => 당신의 서고 맨 위 카드 3장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry3 => 당신의 서고 맨 위 카드 3장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry 3 => 점술 3
+
+== Keyword: scry4 ==
+ - [body] Look at the top four cards of your library, then put any number of them on the bottom of your library and the rest on top in any order. => 당신의 서고 맨 위 카드 4장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry4 => 당신의 서고 맨 위 카드 4장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry 4 => 점술 4
+
+== Keyword: scryx ==
+ - [body] Look at the top X cards of your library, then put any number of them on the bottom of your library and the rest on top in any order. => 당신의 서고 맨 위 카드 X장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] ScryX => 당신의 서고 맨 위 카드 X장을 본 후, 그 카드들 중 원하는 만큼을 당신의 서고 맨 아래에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Scry X => 점술 X
+
+== Keyword: seek ==
+ - [body] To seek a card, put one at random from your library into your hand. => 카드를 탐색하려면, 당신의 서고에서 무작위 카드 한 장을 당신의 손에 넣는다.
+ - [title] Seek => 탐색
+
+== Keyword: shadow ==
+ - [body] This creature can block or be blocked by only creatures with shadow. => 이 생물은 그림자를 가진 생물만을 방어하거나 방어될 수 있다.
+ - [title] Shadow => 그림자
+
+== Keyword: shroud ==
+ - [body] A player or permanent with shroud can't be the target of spells or abilities. => 은폐 능력을 가진 플레이어나 지속물은 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Shroud => 
+
+== Keyword: siege ==
+ - [body] A battle is a permanent type that enters with defense counters. As a Siege battle enters, your opponent will be chosen to protect it, while you can attack it. Damage removes its defense counters, when the last counter is removed, exile it, then cast it transformed. => 전투는 수비 카운터를 가지고 들어오는 지속물이다. 공성전 전투가 들어오면 이를 보호할 상대를 선택하고 당신은 공성전 전투를 공격할 수 있다. 피해는 수비 카운터를 제거하고 마지막 카운터가 제거되면 공성전을 추방하고 변신된 상태로 그 카드를 발동한다.
+ - [title] Battle - Siege => 전투 - 공성전
+
+== Keyword: skulk ==
+ - [body] A creature with skulk can't be blocked by creatures with greater power. => 은폐를 가진 생물은 그 생물보다 공격력이 높은 생물에게 방어될 수 없다.
+ - [title] Skulk => 은폐를 가진 생물은 그 생물보다 공격력이 높은 생물에게 방어될 수 없다.
+
+== Keyword: specialize ==
+ - [body] , Choose a color, discard a card of that color or associated basic land type: This creature perpetually specializes into that color. Activate only as a sorcery. => 비용 색 하나를 선택하고 해당 색의 카드 또는 관련된 기본 대지 유형을 버린다: 이 생물은 영구적으로 해당 색에 전문화된다. 집중마법을 발동할 수 있는 시기에만 사용할 수 있다.
+ - [title] Specialize => 전문화
+
+== Keyword: spectacle ==
+ - [body] You may cast this spell for its spectacle cost rather than its mana cost if an opponent lost life this turn. => 상대가 이 턴에 생명점을 잃었다면 당신은 이 주문을 마나 비용 대신 구경거리 비용으로 발동할 수 있다.
+ - [title] Spectacle => 상대가 이 턴에 생명점을 잃었다면 당신은 이 주문을 마나 비용 대신 구경거리 비용으로 발동할 수 있다.
+
+== Keyword: splitsecond ==
+ - [body] As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities. => 이 주문이 스택에 있는 동안 플레이어는 주문을 발동할 수 없고 마나 능력이 아닌 능력을 활성화할 수 없다.
+ - [title] SplitSecond => 이 주문이 스택에 있는 동안 플레이어는 주문을 발동할 수 없고 마나 능력이 아닌 능력을 활성화할 수 없다.
+
+== Keyword: station ==
+ - [body] Tap another creature you control: Put charge counters on this Spacecraft equal to its power. Station only as a sorcery. It's an artifact creature at + => 당신이 조종하는 다른 생물을 탭한다: 이 우주선에 그 공격력만큼 충전 카운터를 올려놓는다. 집중마법을 발동할 수 있는 시기에만 주둔할 수 있다. chargeRequirement개 이상이 되면 이 우주선은 마법물체 생물이 된다.
+ - [title] Station => 주둔
+
+== Keyword: station_planet ==
+ - [body] Tap another creature you control: Put charge counters on this Planet equal to its power. Station only as a sorcery. => 당신이 조종하는 다른 생물을 탭한다: 이 행성에 그 공격력만큼 충전 카운터를 올려놓는다. 집중마법을 시전할 수 있는 시기에만 주둔할 수 있다.
+ - [title] Station_Planet => 
+
+== Keyword: storm ==
+ - [body] When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies. => 이 주문을 발동할 때, 이번 턴에 이 주문이 발동되기 전에 발동된 주문의 수만큼 이 주문을 복사한다. 당신은 복사본의 목표를 새로 정할 수 있다.
+ - [title] Storm => 이 주문을 발동할 때, 이번 턴에 이 주문이 발동되기 전에 발동된 주문의 수만큼 이 주문을 복사한다. 당신은 복사본의 목표를 새로 정할 수 있다.
+
+== Keyword: sunburst ==
+ - [body] This enters with a charge counter for each color of mana spent to cast it. => 이 카드는 시전에 사용된 각 마나 색상마다 충전 카운터 하나를 가지고 들어온다.
+ - [title] Sunburst => 태양폭발
+
+== Keyword: support ==
+ - [body] Put a +1/+1 counter on each of up to  other target creatures. => 다른 생물을 최대 numeral개까지 목표로 정한다. 그 생물들에 각각 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Support => numeral 지원
+
+== Keyword: support2 ==
+ - [body] Put a +1/+1 counter on each of up to two other target creatures. => 
+ - [title] Support 2 => 지원 2
+
+== Keyword: surveil ==
+ - [body] Look at the top card(s) of your library, then put any number of them into your graveyard and the rest on top of your library in any order. => 당신의 서고 맨 위 카드를 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil => 당신의 서고 맨 위 카드를 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+
+== Keyword: surveil1 ==
+ - [body] Look at the top card of your library. You may put it into your graveyard. => 당신의 서고 맨 위 카드를 본다. 당신은 그 카드를 당신의 무덤에 넣을 수 있다.
+ - [title] Surveil1 => 당신의 서고 맨 위 카드를 본다. 당신은 그 카드를 당신의 무덤에 넣을 수 있다.
+ - [title] Surveil 1 => 감시 1
+
+== Keyword: surveil2 ==
+ - [body] Look at the top 2 cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order. => 당신의 서고 맨 위 카드 2장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil2 => 당신의 서고 맨 위 카드 2장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil 2 => 감시 2
+
+== Keyword: surveil3 ==
+ - [body] Look at the top 3 cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order. => 당신의 서고 맨 위 카드 3장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil3 => 당신의 서고 맨 위 카드 3장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil 3 => 감시 3
+
+== Keyword: surveil4 ==
+ - [body] Look at the top 4 cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order. => 당신의 서고 맨 위 카드 4장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil4 => 당신의 서고 맨 위 카드 4장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil 4 => 감시 4
+
+== Keyword: surveil5 ==
+ - [body] Look at the top 5 cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order. => 당신의 서고 맨 위 카드 5장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil5 => 당신의 서고 맨 위 카드 5장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil 5 => 감시 5
+
+== Keyword: surveilx ==
+ - [body] Look at the top X cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order. => 당신의 서고 맨 위 카드 X장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] SurveilX => 당신의 서고 맨 위 카드 X장을 본 후, 그 카드들 중 원하는 만큼을 당신의 무덤에 넣고 나머지를 당신의 서고 맨 위에 원하는 순서대로 놓는다.
+ - [title] Surveil X => 감시 X
+
+== Keyword: swampcycling ==
+ - [body] , Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle. => 비용 이 카드를 버린다: 당신의 서고에서 늪 카드 한 장을 찾아, 그 카드를 공개하고, 당신의 손으로 가져간 후, 서고를 섞는다.
+ - [title] Swampcycling => 늪순환
+
+== Keyword: swampwalk ==
+ - [body] This creature can't be blocked as long as defending player controls a Swamp. => 이 생물은 방어하는 플레이어가 늪을 조종하고 있다면 방어될 수 없다.
+ - [title] Swampwalk => 이 생물은 방어하는 플레이어가 늪을 조종하고 있다면 방어될 수 없다.
+
+== Keyword: theringtemptsyou ==
+ - [body] As the Ring tempts you, you get an emblem named The Ring if you don't have one. Then your emblem gains its next ability and you choose a creature you control to become or remain your Ring-bearer. => 반지가 당신을 유혹하면 반지라는 이름의 휘장이 없는 경우 이를 획득한다. 휘장은 다음 능력을 획득하고 당신은 당신이 조종하는 생물을 반지 소유자로 선택하거나 반지 소유자를 유지한다.
+ - [title] The Ring Tempts You => 반지의 유혹
+
+== Keyword: training ==
+ - [body] Whenever this creature attacks with another creature with greater power, put a +1/+1 counter on this creature. => 이 생물이 더 높은 공격력을 가진 다른 생물과 함께 공격할 때마다, 이 생물에 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Training => 
+
+== Keyword: trample ==
+ - [body] A creature with trample can deal excess combat damage to the player or planeswalker it's attacking. => 돌진을 가진 생물은 여분의 전투피해를 공격 중인 플레이어 또는 플레인즈워커에게 입힐 수 있습니다.
+ - [title] Trample => 돌진을 가진 생물은 여분의 전투피해를 공격 중인 플레이어 또는 플레인즈워커에게 입힐 수 있습니다.
+
+== Keyword: transform ==
+ - [body] Transform => 변신
+ - [title] Transform => 변신
+
+== Keyword: undying ==
+ - [body] When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it. => 이 생물이 죽을 때, 이 생물이 +1/+1 카운터를 가지고 있지 않았다면, 이 생물을 +1/+1 카운터 한 개를 가진 채로 소유자의 조종하에 전장으로 되돌린다.
+ - [title] Undying => 
+
+== Keyword: unearth ==
+ - [body] : Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery. => 비용 : 당신의 무덤에서 이 카드를 전장으로 되돌린다. 이 카드는 신속을 얻는다. 다음 종료단의 시작 또는 전장을 떠날 때 이 카드를 추방한다. 당신이 집중마법을 발동할 수 있는 시기에만 발굴할 수 있다.
+ - [title] Unearth => 발굴
+
+== Keyword: ventureintothedungeon ==
+ - [body] Enter the first room of a dungeon. If already in a dungeon advance to the next room instead. => 던전의 첫 번째 방으로 입장하십시오. 이미 던전에 있다면 다음 방으로 진행합니다.
+ - [title] VentureIntoTheDungeon => 던전의 첫 번째 방으로 입장하십시오. 이미 던전에 있다면 다음 방으로 진행합니다.
+ - [title] Venture into the Dungeon => 던전으로의 여정
+
+== Keyword: ventureintothedungeon_completeddungeons ==
+ - [body] Completed Dungeons => 완료한 던전
+ - [title] VentureIntoTheDungeon_CompletedDungeons => 완료한 던전
+
+== Keyword: vigilance ==
+ - [body] Attacking doesn't cause a creature with vigilance to tap. => 경계를 가진 생물은 공격하면서 탭되지 않습니다.
+ - [title] Vigilance => 경계를 가진 생물은 공격하면서 탭되지 않습니다.
+
+== Keyword: ward ==
+ - [body] Whenever a permanent with ward becomes the target of a spell or ability an opponent controls, counter it unless that player pays the ward cost. => 보호진을 가진 지속물이 상대가 조종하는 주문 또는 능력의 목표가 될 때마다, 그 플레이어가 보호진 비용을 지불하지 않는 한 그 주문 또는 능력을 무효화한다.
+ - [title] Ward => 보호진을 가진 지속물이 상대가 조종하는 주문 또는 능력의 목표가 될 때마다, 그 플레이어가 보호진 비용을 지불하지 않는 한 그 주문 또는 능력을 무효화한다.
+
+== Keyword: warp ==
+ - [body] You may cast this card from your hand for its warp cost. Exile it at the beginning of the next end step, then you may cast it from exile on a later turn. => 당신은 이 카드의 워프 비용을 지불해 이 카드를 당신의 손에서 발동할 수 있다. 다음 종료단 시작에 추방하고 이후 턴에 추방 영역에서 플레이할 수 있다.
+ - [title] Warp => 워프
+ - [body] You may cast a card with Warp from your hand for its warp cost. Exile that creature at the beginning of the next end step, then you may cast it from exile on a later turn. => 당신은 워프 비용을 지불해 워프가 있는 카드를 당신의 손에서 발동할 수 있다. 다음 종료단 시작에 추방하고 이후 턴에 추방 영역에서 플레이할 수 있다.
+
+== Keyword: x ==
+ - [body] X => X
+ - [title] X => X
+
+== Keyword: annihilator_1 ==
+ - [body] Whenever this creature attacks, defending player sacrifices a permanent. => 이 생물이 공격할 때마다, 수비플레이어는 지속물 한 개를 희생한다.
+ - [title] Annihilator 1 => 절멸 1
+
+== Keyword: annihilator_n ==
+ - [body] Whenever this creature attacks, defending player sacrifices  permanents. => 이 생물이 공격할 때마다, 수비플레이어는 지속물 numeral개를 희생한다.
+ - [title] Annihilator => 절멸 numeral
+
+== Keyword: annihilator_x ==
+ - [body] Whenever this creature attacks, defending player sacrifices X permanents. => 이 생물이 공격할 때마다, 수비플레이어는 지속물 X개를 희생한다.
+ - [title] Annihilator X => 절멸 X
+
+== Keyword: behold_dragon ==
+ - [body] To behold a Dragon, choose a Dragon you control or reveal a Dragon card from your hand. => 용을 보려면, 당신이 조종하는 용 하나를 선택하거나 당신의 손에서 용 카드 한 장을 공개한다.
+ - [title] Behold a Dragon => 용을 보다
+
+== Keyword: collectevidence ==
+ - [body] To collect evidence , exile cards with total mana value  or greater from your graveyard. => 증거 수집 numeral을 하려면, 당신의 무덤에서 총 마나 값이 numeral 이상이 되도록 카드들을 추방한다.
+ - [title] Collect Evidence => 증거 수집 numeral
+
+== Keyword: collectevidence_x ==
+ - [body] To collect evidence X, exile cards with total mana value X or greater from your graveyard. => 증거 수집 X를 하려면, 당신의 무덤에서 총 마나 값이 X 이상이 되도록 카드들을 추방한다.
+ - [title] Collect Evidence X => 증거 수집 X
+
+== Keyword: gift_card ==
+ - [body] You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects. => 당신은 이 주문을 발동하면서 상대에게 선물을 약속할 수 있다. 그렇게 한다면, 상대는 다른 효과보다 먼저 카드를 뽑는다.
+ - [title] Gift a Card => 카드 선물
+
+== Keyword: gift_fish ==
+ - [body] You may promise an opponent a gift as you cast this spell. If you do, they create a tapped Fish token before its other effects. => 당신은 이 주문을 발동하면서 상대에게 선물을 약속할 수 있다. 그렇게 한다면, 상대는 다른 효과보다 먼저 탭된 물고기 토큰을 생성한다.
+ - [title] Gift a Tapped Fish => 탭된 물고기 선물
+
+== Keyword: gift_food ==
+ - [body] You may promise an opponent a gift as you cast this spell. If you do, they create a Food token before its other effects. => 당신은 이 주문을 발동하면서 상대에게 선물을 약속할 수 있다. 그렇게 한다면, 상대는 다른 효과보다 먼저 음식 토큰을 생성한다.
+ - [title] Gift a Food => 음식 선물
+
+== Keyword: gift_treasure ==
+ - [body] You may promise an opponent a gift as you cast this spell. If you do, they create a Treasure token before its other effects. => 당신은 이 주문을 발동하면서 상대에게 선물을 약속할 수 있다. 그렇게 한다면, 상대는 다른 효과보다 먼저 보물 토큰을 생성한다.
+ - [title] Gift a Treasure => 보물 선물
+
+== Keyword: melee ==
+ - [body] Whenever this creature attacks, it gets +1/+1 until end of turn for each opponent you attacked this combat. => 이 생물이 공격할 때마다, 이 생물은 당신이 공격한 상대마다 턴종료까지 +1/+1을 받는다.
+ - [title] Melee => 근접
+
+== Keyword: suspect ==
+ - [body] A suspected creature has menace and can't block. => 용의자가 된 생물은 호전적을 가지고 방어할 수 없다.
+ - [title] Suspect a Creature => 용의자 생물
+
+== Keyword: suspected ==
+ - [body] This is a suspect It has menace and can't block. => 용의자입니다! 이 생물은 호전적을 가지고 방어할 수 없습니다.
+ - [title] Suspect => 용의자
+
+== Keyword: suspend ==
+ - [body] Rather than cast this card from your hand, you may pay  and exile it with  time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost => 이 카드를 손에서 발동하는 대신 비용 를 지불해 시간 카운터 numeral개를 올려 추방할 수 있다. 당신의 유지단 시작에 시간 카운터 한 개를 제거한다. 마지막 시간 카운터가 제거될 때, 당신은 이 카드의 마나 비용을 지불하지 않고 이 카드를 발동할 수 있다
+ - [body] At the beginning of your upkeep, remove a time counter. When the last is removed, you may play it without paying its mana cost. If it's a creature, it has haste. => 당신의 유지단 시작에 시간 카운터 한 개를 제거한다. 마지막 시간 카운터가 제거될 때, 당신은 이 카드의 마나 비용을 지불하지 않고 이 카드를 발동할 수 있다. 그 카드가 생물이라면 신속을 가진다.
+ - [title] Suspend => 유예
+ - [title] Suspend — => 유예 numeral—
+
+== Keyword: adapt ==
+ - [body] If this creature has no +1/+1 counters on it, put that many +1/+1 counters on it. => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 그만큼의 +1/+1 카운터를 올려놓는다.
+ - [title] Adapt => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 그만큼의 +1/+1 카운터를 올려놓는다.
+ - [body] If this creature has no +1/+1 counters on it, put  +1/+1 counters on it. => 이 생물이 +1/+1 카운터를 가지고 있지 않다면, 이 생물에 +1/+1 카운터 numeral개를 올려놓는다.
+ - [title] Adapt => 적응 numeral
+
+== Keyword: adapt1 ==
+ - [body] If this creature has no +1/+1 counters on it, put a +1/+1 counter on it. => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Adapt1 => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 한 개를 올려놓는다.
+ - [title] Adapt 1 => 적응 1
+
+== Keyword: adapt2 ==
+ - [body] If this creature has no +1/+1 counters on it, put two +1/+1 counters on it. => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 두 개를 올려놓는다.
+ - [title] Adapt2 => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 두 개를 올려놓는다.
+ - [title] Adapt 2 => 적응 2
+
+== Keyword: adapt3 ==
+ - [body] If this creature has no +1/+1 counters on it, put three +1/+1 counters on it. => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 세 개를 올려놓는다.
+ - [title] Adapt3 => 이 생물이 +1/+1 카운터를 가지고 있지 않다면 +1/+1 카운터 세 개를 올려놓는다.
+ - [title] Adapt 3 => 적응 3
+
+== Keyword: affinityforbirds ==
+ - [body] This spell costs  less to cast for each Bird you control. => 이 주문은 당신이 조종하는 조류 한 개당 발동 비용이 1만큼 덜 든다.
+ - [title] Affinity for Birds => 조류 친화
+
+== Keyword: affinityforslivers ==
+ - [body] This spell costs  less to cast for each Sliver you control. => 이 주문은 당신이 조종하는 슬리버 한 개당 발동 비용이 1만큼 덜 든다.
+ - [title] Affinity for Slivers => 슬리버 친화
+
+== Keyword: affinityfortowns ==
+ - [body] This spell costs  less to cast for each Town you control. => 이 주문은 당신이 조종하는 마을 한 개당 발동 비용이 1만큼 덜 든다.
+ - [title] Affinity for Towns => 마을 친화
+
+== Keyword: basiclandcycling ==
+ - [body] , Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle. => 비용 이 카드를 버린다: 당신의 서고에서 기본 대지 카드 한 장을 찾아 그 카드를 공개하고 당신의 손으로 가져간 후 서고를 섞는다.
+ - [title] Basic Landcycling => 기본 대지순환
+
+== Keyword: bestow ==
+ - [body] If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached. => 권능 비용을 지불하고 이 카드를 발동할 경우, 생물에게 부여할 수 있는 마법진 주문이 된다. 이 카드는 생물에 부착되지 않은 상태가 되면 다시 생물이 된다.
+ - [title] Bestow => 권능
+
+== Keyword: cloak ==
+ - [body] To cloak a card, put it onto the battlefield face down as a 2/2 creature with ward o2. Turn it face up any time for its mana cost if it's a creature card. => 카드를 비닉하려면, 해당 카드를 보호진 2을 가진 뒷면 상태의 2/2 생물로 전장에 놓는다. 생물 카드라면 언제든 마나 비용을 지불하고 앞면이 보이도록 뒤집을 수 있다.
+ - [title] Cloak => 비닉
+
+== Keyword: crime ==
+ - [body] Targeting opponents, anything they control, and/or cards in their graveyards is a crime. => 상대, 상대가 조종하는 것 및/또는 상대의 무덤에 있는 카드를 목표로 정하는 것이 범죄다.
+ - [title] Crime => 범죄
+
+== Keyword: cursedrole ==
+ - [body] Enchanted creature has base power and toughness 1/1. => 부여된 생물의 기본 공격력과 방어력은 1/1이다.
+ - [title] Cursed Role => 저주받은 자 역할
+
+== Keyword: disguise ==
+ - [body] You may cast this card face down for o3 as a 2/2 creature with ward o2. Turn it face up any time for its disguise cost. => 당신은 3을 지불해서 이 카드를 보호진 2를 가진 뒷면 상태의 2/2 생물로 발동할 수 있다. 언제든 위장 비용을 지불하고 앞면이 보이도록 뒤집을 수 있다.
+ - [title] Disguise => 위장
+
+== Keyword: dredge ==
+ - [body] If you would draw a card you may instead mill  cards and return a card with dredge  from your graveyard to your hand. => 당신이 카드를 뽑으려 한다면, 대신 카드 numeral장을 밀고 준설 numeral 카드 한 장을 무덤에서 손으로 되돌린다.
+ - [title] Dredge => 준설 numeral
+
+== Keyword: emergefromartifact ==
+ - [body] You may cast this spell by sacrificing an artifact and paying the emerge cost reduced by that artifact's mana value. => 당신은 마법물체 한 개를 희생하고 출현 비용에서 그 마법물체의 마나 값을 뺀 만큼을 지불해서 이 주문을 발동할 수 있다.
+ - [title] Emerge From Artifact => 마법물체로부터 출현
+
+== Keyword: expend_four ==
+ - [body] You expend 4 as you spend your fourth total mana to cast spells during a turn. => 한 턴 동안 당신이 주문을 발동하기 위해 지불하는 마나에서 네 번째 마나를 지불하면 소비 4를 하는 것이다.
+ - [title] Expend 4 => 소비 4
+
+== Keyword: fading5 ==
+ - [body] This enters with 5 fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can't, sacrifice it. => 이 카드는 페이드 카운터 5개를 가지고 들어온다. 당신의 유지단 시작에 이 카드에서 페이드 카운터 한 개를 제거한다. 당신이 그렇게 할 수 없다면, 이 카드를 희생한다.
+ - [title] Fading5 => 이 카드는 페이드 카운터 5개를 가지고 들어온다. 당신의 유지단 시작에 이 카드에서 페이드 카운터 한 개를 제거한다. 당신이 그렇게 할 수 없다면, 이 카드를 희생한다.
+
+== Keyword: forage ==
+ - [body] To forage, exile three cards from your graveyard or sacrifice a Food. => 징발하려면, 당신의 무덤에서 카드 세 장을 추방하거나 음식 한 개를 희생한다.
+ - [title] Forage => 징발
+
+== Keyword: harmonizen ==
+ - [body] You may cast this card from your graveyard for . You may tap a creature you control to reduce that cost by oX, where X is that creature's power. Then exile this spell. => 당신은 비용 를 지불해 이 카드를 당신의 무덤에서 발동할 수 있다. 당신은 당신이 조종하는 생물을 탭하여 비용을 oX만큼 줄일 수 있다. X는 해당 생물의 공격력이다. 그런 다음 이 주문을 추방한다.
+ - [title] Harmonize => 조화 비용
+
+== Keyword: harmonize ==
+ - [body] You may cast a card with Harmonize from your graveyard for its Harmonize cost. You may tap a creature you control to reduce that cost by , where X is that creature's power. Then exile that spell. => 당신은 조화 비용을 지불해 조화가 있는 카드를 당신의 무덤에서 발동할 수 있다. 당신은 당신이 조종하는 생물을 탭하여 비용을 X만큼 줄일 수 있다. X는 해당 생물의 공격력이다. 그런 다음 이 주문을 추방한다.
+ - [title] Harmonize => 조화
+
+== Keyword: hexproof_from_abilities ==
+ - [body] A permanent with hexproof from activated and triggered abilities can't be the target of abilities your opponents control. => 활성화 및 격발능력으로부터 방호 능력을 가진 지속물은 상대가 조종하는 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof From Abilities => 능력으로부터 방호
+
+== Keyword: hexprooffromeachcolor ==
+ - [body] A permanent with hexproof from each color can't be the target of spells or abilities your opponents control that are one or more colors. => 각 색으로부터 방호 능력을 가진 지속물은 상대가 조종하는 하나 이상의 색의 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof From Each Color => 각 색으로부터의 방호
+
+== Keyword: hexprooffrommulticolored ==
+ - [body] A permanent with hexproof from multicolored can't be the target of multicolored spells or abilities your opponents control. => 다색으로부터 방호 능력을 가진 지속물은 상대가 조종하는 다색 주문이나 능력의 목표로 정해질 수 없다.
+ - [title] Hexproof from Multicolored => 다색으로부터 방호
+
+== Keyword: hideaway4 ==
+ - [body] When this permanent enters the battlefield, look at the top four cards of your library, exile one face down, then put the rest on the bottom in a random order. => 이 지속물이 전장에 들어올 때, 당신의 서고 맨 위 카드 네 장을 보고 한 장을 뒷면 상태로 추방한 후, 나머지는 맨 밑에 무작위 순서로 넣는다.
+ - [title] Hideaway 4 => 은닉 4
+
+== Keyword: incorporate ==
+ - [body] A card incorporated this way costs  more to cast and is  in addition to its other colors. => 이렇게 통합된 카드는 발동 비용이 비용 만큼 증가하며 다른 색상에 더불어 color이다.
+ - [title] Incorporate => 통합
+
+== Keyword: is_cloaked ==
+ - [body] It's controller may turn it face up at any time for its mana cost if it's a creature card. => 생물 카드라면 조종자는 언제든 마나 비용을 지불하고 앞면이 보이도록 뒤집을 수 있다.
+ - [title] This Permanent is Cloaked => 비닉된 지속물
+
+== Keyword: job_select ==
+ - [body] When this Equipment enters, create a 1/1 colorless Hero creature token, then attach this to it. => 이 장비가 들어올 때, 1/1 무색 영웅 생물 토큰 한 개를 만든 후, 이 장비를 그 생물에 부착한다.
+ - [title] Job Select => 직업 선택
+
+== Keyword: manifest ==
+ - [body] To manifest a card, put it onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card. => 카드를 구현화하려면, 해당 카드를 뒷면 상태의 2/2 생물로 전장에 놓는다. 생물 카드라면 언제든 마나 비용을 지불하고 앞면이 보이도록 뒤집을 수 있다.
+ - [title] Manifest => 구현화
+
+== Keyword: manifested ==
+ - [body] It's controller may turn it face up at any time for its mana cost if it's a creature card. => 생물 카드라면 조종자는 언제든 마나 비용을 지불하고 앞면이 보이도록 뒤집을 수 있다.
+ - [title] This Permanent is Manifested => 구현화된 지속물
+
+== Keyword: mobilize ==
+ - [body] Whenever this creature attacks, create  tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step. => 생물이 공격할 때마다, 탭되어 공격 중인 1/1 적색 전사 생물 토큰 numeral개를 만든다. 다음 종료단 시작에 이들 토큰을 희생한다.
+ - [title] Mobilize => 동원 numeral
+
+== Keyword: modular3 ==
+ - [body] This enters the battlefield with three +1/+1 counters on it. When it dies, you may put its +1/+1 counters on target artifact creature. => 이 생물은 +1/+1 카운터 세 개를 가지고 전장에 들어온다. 이 생물이 죽으면 목표 마법물체 생물에 +1/+1 카운터 세 개를 올려놓는다.
+ - [title] Modular 3 => 모듈 3
+
+== Keyword: monsterrole ==
+ - [body] Enchanted creature gets +1/+1 and has trample. => 부여된 생물은 +1/+1을 받고 돌진 능력을 가진다.
+ - [title] Monster Role => 괴물 역할
+
+== Keyword: planeswalkeraffinity ==
+ - [body] This spell costs <sprite="SpriteSheet_ManaIcons" name="x1"> less to cast for each planeswalker you control. => 이 주문의 비용은 당신이 조종하는 플레인즈워커 하나당 1 감소한다.
+ - [title] Affinity for Planeswalkers => 플레인즈워커 친화
+
+== Keyword: plot ==
+ - [body] You may pay  and exile this card. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery. => 비용 를 지불해 이 카드를 추방할 수 있다. 이후 턴에 마나 비용을 지불하지 않고 이 카드를 집중마법으로 발동할 수 있다. 집중마법을 발동할 수 있는 시기에만 계획할 수 있다.
+ - [title] Plot => 계획
+ - [body] To plot a card, pay the plot cost and exile it. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery. => 카드를 계획하려면 계획 비용을 지불하고 이 카드를 추방한다. 이후 턴에 마나 비용을 지불하지 않고 이 카드를 집중마법으로 발동할 수 있다. 집중마법을 발동할 수 있는 시기에만 계획할 수 있다.
+
+== Keyword: plotted ==
+ - [body] This card may be cast as a sorcery on a later turn without paying its mana cost. => 이후 턴에 마나 비용을 지불하지 않고 이 카드를 집중마법으로 발동할 수 있다.
+ - [title] Plotted => 계획됨
+ - [body] Plotted cards may be cast as a sorcery on a later turn without paying its mana cost. => 이후 턴에 마나 비용을 지불하지 않고 계획된 카드를 집중마법으로 발동할 수 있다.
+
+== Keyword: populate ==
+ - [body] To populate, create a token that's a copy of a creature token you control. => 소집하려면, 당신이 조종하는 생물 토큰을 목표로 정한다. 그 토큰의 복사본인 토큰 한 개를 만든다.
+ - [title] Populate => 소집
+
+== Keyword: protectionfrominstants ==
+ - [body] A player or permanent with protection from instants can't be targeted or dealt damage by instant spells. => 순간마법으로부터 보호 능력을 가진 플레이어 또는 생물은 순간마법의 목표로 정해질 수 없고, 순간마법으로부터 피해를 입지 않는다.
+ - [title] Protection From Instants => 순간마법으로부터 보호
+
+== Keyword: protectionfromsorceries ==
+ - [body] A player or permanent with protection from sorceries can't be targeted or dealt damage by sorcery spells. => 집중마법으로부터 보호 능력을 가진 플레이어 또는 생물은 집중마법의 목표로 정해질 수 없고, 집중마법으로부터 피해를 입지 않는다.
+ - [title] Protection From Sorceries => 집중마법으로부터 보호
+
+== Keyword: rebound_d ==
+ - [body] If you cast a spell with rebound from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast that card from exile without paying its mana cost. => 반동을 가진 주문을 손에서 발동하는 경우 주문이 해결될 때 추방한다. 당신의 다음 유지단 시작에 이 주문을 추방 영역에서 마나 비용 없이 발동할 수 있다.
+ - [title] Rebound_Referenced => 
+
+== Keyword: reinforce_body_parameter ==
+ - [body] , Discard this card: Put two +1/+1 counters on target creature. => 비용 이 카드를 버린다: 생물을 목표로 정한다. 그 생물에 +1/+1 카운터 두 개를 올려놓는다.
+ - [title] Reinforce_Parameter => 
+
+== Keyword: reinforce_title_parameter ==
+ - [body] Reinforce => 보강 numeral
+ - [title] Reinforce_Title_Parameter => 보강 numeral
+
+== Keyword: replicate ==
+ - [body] When you cast this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies => 이 주문을 발동할 때, 주문의 복제 비용을 지불한 수만큼 이 주문을 복사한다. 당신은 복사본의 목표를 새로 정할 수 있다
+ - [title] Replicate => 복제
+
+== Keyword: role_addendum ==
+ - [body] If a creature has more than one Role controlled by the same player attached to it, all but the most recent one is put into the graveyard. => 생물에 동일한 플레이어가 조종하는 역할이 둘 이상 부착되어 있다면 가장 최근 역할을 제외한 모든 역할을 무덤에 넣는다.
+ - [title] Role_Addendum => 생물에 동일한 플레이어가 조종하는 역할이 둘 이상 부착되어 있다면 가장 최근 역할을 제외한 모든 역할을 무덤에 넣는다.
+
+== Keyword: role ==
+ - [body] If a creature has more than one Role controlled by the same player attached to it, all but the most recent one is put into the graveyard. => 생물에 동일한 플레이어가 조종하는 역할이 둘 이상 부착되어 있다면 가장 최근 역할을 제외한 모든 역할을 무덤에 넣는다.
+ - [title] Role => 역할
+
+== Keyword: royalrole ==
+ - [body] Enchanted creature gets +1/+1 and has ward . => 부여된 생물은 +1/+1을 받고 보호진 1을 가진다.
+ - [title] Royal Role => 왕족 역할
+
+== Keyword: saddle ==
+ - [body] Tap any number of other creatures you control with total power  or more: This Mount becomes saddled until end of turn. Saddle only as a sorcery => 당신이 조종하는 다른 생물을 공격력 총합이 numeral  이상이 되도록 원하는 수만큼 탭한다: 턴종료까지 이 탈것에 안장을 얹는다. 집중마법을 발동할 수 있는 시기에만 안장을 얹을 수 있다.
+ - [title] Saddle => 안장 numeral
+
+== Keyword: sorcererrole ==
+ - [body] Enchanted creature gets +1/+1 and has "Whenever this creature attacks, scry 1." => 부여된 생물은 +1/+1을 받고 "이 생물이 공격할 때마다, 점술 1을 한다."를 가진다.
+ - [title] Sorcerer Role => 마술사 역할
+
+== Keyword: station_eternityelevator ==
+ - [body] Tap another creature you control: Put charge counters on this Spacecraft equal to its power. Station only as a sorcery. => 당신이 조종하는 다른 생물을 탭한다: 이 우주선에 그 공격력만큼 충전 카운터를 올려놓는다. 집중마법을 발동할 수 있는 시기에만 주둔할 수 있다.
+ - [title] Station_EternityElevator => 
+
+== Keyword: tiered ==
+ - [body] Choose one mode and pay its additional cost. => 모드 하나를 선택하고 추가 비용을 지불한다.
+ - [title] Tiered => 단계
+
+== Keyword: umbraarmor ==
+ - [body] If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura. => 부여된 생물이 파괴되려고 하면, 대신 그 생물이 입은 피해를 모두 제거하고 이 마법진을 파괴한다.
+ - [title] Umbra Armor => 그림자 갑옷
+
+== Keyword: unearth_body_generic ==
+ - [body] As a sorcery you can you pay the unearth cost to return the card to the battlefield. If you do, it gains haste and is exiled at the beginning of the next end step or if it would leave the battlefield. => 집중마법으로 발굴 비용을 지불해 카드를 전장으로 되돌릴 수 있다. 당신이 그렇게 한다면,  카드는 신속을 얻고 다음 종료단의 시작 또는 전장을 떠날 때 그 카드를 추방한다.
+ - [title] Unearth_Generic => 
+
+== Keyword: vanishing ==
+ - [title] Vanishing => 소실 numeral
+
+== Keyword: vanishing1 ==
+ - [body] This permanent enters the battlefield with 1 time counter on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it. => 이 지속물은 시간 카운터 한 개를 가지고 전장에 들어온다. 당신의 유지단 시작에 시간 카운터 한 개를 제거한다. 마지막 시간 카운터가 제거될 때, 지속물을 희생한다.
+ - [title] Vanishing1 => 
+
+== Keyword: vanishingn ==
+ - [body] This permanent enters the battlefield with  time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it. => 이 지속물은 시간 카운터 numeral개를 가지고 전장에 들어온다. 당신의 유지단 시작에 시간 카운터 한 개를 제거한다. 마지막 시간 카운터가 제거될 때, 지속물을 희생한다.
+ - [title] VanishingN => 
+
+== Keyword: wickedrole ==
+ - [body] Enchanted creature gets +1/+1. When this Aura is put into a graveyard from the battlefield, each opponent loses 1 life. => 부여된 생물은 +1/+1을 받는다. 이 마법진이 전장에서 무덤에 놓일 때, 각 상대는 생명 1점을 잃는다.
+ - [title] Wicked Role => 사악한 자 역할
+
+== Keyword: wither ==
+ - [body] This deals damage to creatures in the form of -1/-1 counters. => 생물에게 -1/-1 카운터 형태로 피해를 입힌다.
+ - [title] Wither => 고사
+
+== Keyword: wither_d ==
+ - [body] A source with wither deals damage to creatures in the form of -1/-1 counters. => 고사를 가진 원천은 생물에게 -1/-1 카운터 형태로 피해를 입힌다.
+ - [title] Wither_Referenced => 
+
+== Keyword: youngherorole ==
+ - [body] Enchanted creature has "Whenever this creature attacks, if its toughness is 3 or less, put a +1/+1 counter on it." => 부여된 생물은 "이 생물이 공격할 때마다, 이 생물의 방어력이 3 이하라면, 이 생물에 +1/+1 카운터 한 개를 올려놓는다."를 가진다.
+ - [title] Young Hero Role => 젊은 영웅 역할
+

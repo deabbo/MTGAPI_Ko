@@ -504,7 +504,8 @@ def fetch_data_and_create_json(file):
                 c.abilityIds AS ability_ids,
                 c.Subtypes AS subtypes,
                 c.Order_MythicToCommon AS rarity_number,
-                c.Colors AS colors
+                c.Colors AS colors,
+                c.InterchangeableTitleId As alt_title_id
             FROM Cards c
             WHERE c.GrpId > 10
         ''')
@@ -516,10 +517,11 @@ def fetch_data_and_create_json(file):
         seen_search_values = set()
 
         for row in rows:
-            (arena_id, title_id, type_id, subtype_id, mana_value, power, toughness, flavor_text_id, ability_ids, subtypes, rarity_number, colors) = row
+            (arena_id, title_id, type_id, subtype_id, mana_value, power, toughness, flavor_text_id, ability_ids, subtypes, rarity_number, colors, alt_title_id) = row
 
             # Find card_name using TitleId
             card_name = get_localization_value(cursor, title_id, 'koKR') if title_id else None
+            alt_card_name = get_localization_value(cursor, alt_title_id, 'enUS') if alt_title_id else None
             search_value = get_localization_value(cursor, title_id, 'enUS') if title_id else None
             type_name = get_localization_value(cursor, type_id, 'koKR') if type_id else None
             subtype_name = get_localization_value(cursor, subtype_id, 'koKR') if subtype_id else None
@@ -594,6 +596,8 @@ def fetch_data_and_create_json(file):
                 record['text'] = plain_text
             if annotationed_text:
                 record['annotationed_text'] = annotationed_text
+            if alt_card_name:
+                record['alt_card_name'] = alt_card_name
             
             data.append(record)
 
