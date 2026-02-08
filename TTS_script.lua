@@ -41,11 +41,56 @@ function urlencode(str)
     -- URL 인코딩
     if str then
         str = string.gsub(str, "\n", "\r\n")
-        str = string.gsub(str, "([^%w %-%_%.%~])",
+        str = string.gsub(str, "([^%w %-%_%.%~,])",
             function(c) return string.format("%%%02X", string.byte(c)) end)
-        str = string.gsub(str, " ", "+")
+        str = string.gsub(str, " ", "%%20")
     end
     return str
+end
+
+function hasSpecialCharacters(name)
+    if not name then return false end
+
+    -- This is a list of characters we want to normalize.
+    local specialChars = {
+        'á', 'à', 'â', 'ä', 'ã', 'å', 'Á', 'À', 'Â', 'Ä', 'Ã', 'Å',
+        'é', 'è', 'ê', 'ë', 'É', 'È', 'Ê', 'Ë',
+        'í', 'ì', 'î', 'ï', 'Í', 'Ì', 'Î', 'Ï',
+        'ó', 'ò', 'ô', 'ö', 'õ', 'Ó', 'Ò', 'Ô', 'Ö', 'Õ',
+        'ú', 'ù', 'û', 'ü', 'Ú', 'Ù', 'Û', 'Ü',
+        'ñ', 'Ñ',
+        'ç', 'Ç',
+        'æ', 'Æ',
+        'œ', 'Œ',
+        'ß'
+    }
+
+    for _, char in ipairs(specialChars) do
+        if string.find(name, char, 1, true) then
+            return true
+        end
+    end
+
+    return false
+end
+
+function normalizeName(name)
+    if not name then return name end
+
+    name = string.gsub(name, "ñ", "n"); name = string.gsub(name, "Ñ", "N")
+    name = string.gsub(name, "á", "a"); name = string.gsub(name, "à", "a"); name = string.gsub(name, "â", "a"); name = string.gsub(name, "ä", "a"); name = string.gsub(name, "ã", "a"); name = string.gsub(name, "å", "a")
+    name = string.gsub(name, "Á", "A"); name = string.gsub(name, "À", "A"); name = string.gsub(name, "Â", "A"); name = string.gsub(name, "Ä", "A"); name = string.gsub(name, "Ã", "A"); name = string.gsub(name, "Å", "A")
+    name = string.gsub(name, "é", "e"); name = string.gsub(name, "è", "e"); name = string.gsub(name, "ê", "e"); name = string.gsub(name, "ë", "e")
+    name = string.gsub(name, "É", "E"); name = string.gsub(name, "È", "E"); name = string.gsub(name, "Ê", "E"); name = string.gsub(name, "Ë", "E")
+    name = string.gsub(name, "í", "i"); name = string.gsub(name, "ì", "i"); name = string.gsub(name, "î", "i"); name = string.gsub(name, "ï", "i")
+    name = string.gsub(name, "Í", "I"); name = string.gsub(name, "Ì", "I"); name = string.gsub(name, "Î", "I"); name = string.gsub(name, "Ï", "I")
+    name = string.gsub(name, "ó", "o"); name = string.gsub(name, "ò", "o"); name = string.gsub(name, "ô", "o"); name = string.gsub(name, "ö", "o"); name = string.gsub(name, "õ", "o")
+    name = string.gsub(name, "Ó", "O"); name = string.gsub(name, "Ò", "O"); name = string.gsub(name, "Ô", "O"); name = string.gsub(name, "Ö", "O"); name = string.gsub(name, "Õ", "O")
+    name = string.gsub(name, "ú", "u"); name = string.gsub(name, "ù", "u"); name = string.gsub(name, "û", "u"); name = string.gsub(name, "ü", "u")
+    name = string.gsub(name, "Ú", "U"); name = string.gsub(name, "Ù", "U"); name = string.gsub(name, "Û", "U"); name = string.gsub(name, "Ü", "U")
+    name = string.gsub(name, "ç", "c"); name = string.gsub(name, "Ç", "C")
+
+    return name
 end
 
 function hasKorean(text)
@@ -140,7 +185,9 @@ end
 
 function translateDFC(name, obj, args, onComplete)
     --양면카드 로직
-    -- print("translateDFC 호출됨")
+    if obj and obj.setGMNotes then
+        obj.setGMNotes(name)
+    end
     local objID = obj.getGUID()
     -- GUID 기준으로 오브젝트 가져옴
     if obj.getStateId() ~= 1 then
@@ -222,6 +269,11 @@ function translateDFC(name, obj, args, onComplete)
 end
 
 function translateSingleOrSplitCard(name, obj, args)
+
+    if obj and obj.setGMNotes then
+        obj.setGMNotes(name)
+    end
+
     local objID = obj.getGUID()
     translationStatus[objID] = { translationCount = 0, totalTranslations = 0, data1 = nil, data2 = nil }
 
@@ -241,7 +293,12 @@ function translateSingleOrSplitCard(name, obj, args)
 end
 
 function requestTranslation(name, obj, version, callback, args)
-    local url = "https://mtgapi-ko.lhs00900.workers.dev/translate?".. args .."=" .. urlencode(name)
+    local nameToSend = name
+    if hasSpecialCharacters(name) then
+        nameToSend = normalizeName(name)
+    end
+
+    local url = "https://mtgapi-ko.lhs00900.workers.dev/translate?".. args .."=" .. urlencode(nameToSend)
     -- print("요청URL"..tostring(url))
     WebRequest.get(url, function(request)
         handleResponse(request, obj, version, callback)
@@ -284,8 +341,13 @@ function applySingleTranslation(obj, data)
     local name = data.card_name or obj.getName()
     local typeName = data.type or ""
     local subType = data.sub_type or ""
+    local alt_card_name = data.alt_card_name or ""
 
     -- Format name and type information
+    if(alt_card_name ~= "" and alt_card_name ~= nil) then
+
+        name = name .. " (" .. alt_card_name .. ")"
+    end
     local fullName = name .. "\n" .. typeName
 
     if subType ~= "" then
@@ -295,7 +357,7 @@ function applySingleTranslation(obj, data)
     local originalName = obj.getName()
     local manaValueNumber = originalName:match("(%d+)%s*CMC")
     if manaValueNumber ~= "" then
-        fullName = fullName .. "\n" .. manaValueNumber .. "CMC"
+        fullName = fullName .. " " .. manaValueNumber .. "CMC"
     end
 
     if obj and obj.setName then
@@ -347,6 +409,7 @@ function applySingleTranslation(obj, data)
     if color then
         obj.addTag(color)
     end
+    obj.addTag("KOREAN_TRANSLATED")
 end
 
 function applySplitTranslation(obj)
@@ -387,7 +450,7 @@ function applySplitTranslation(obj)
     local manaValueNumber = originalName:match("(%d+)%s*CMC")
     local manaValue = manaValueNumber ~= "" and (manaValueNumber .. "CMC") or ""
 
-    local fullName = names .. "\n" .. typeNames .. "\n" .. manaValue
+    local fullName = names .. "\n" .. typeNames .. " " .. manaValue
     if obj and obj.setName then
         obj.setName(fullName)
     end
@@ -434,6 +497,7 @@ function applySplitTranslation(obj)
     if color then
         obj.addTag(color)
     end
+    obj.addTag("KOREAN_TRANSLATED")
 end
 
 -- "매직 한국어 번역기" is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC

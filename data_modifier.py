@@ -33,8 +33,9 @@ def clean_localizations_koKR(cursor, koKR, loc_id):
     def replace_brace_costs(match):
         inside = match.group(1)  # 예: o1oB, oT
         if inside == "oT":
-            return "탭"
-        return inside.replace("o", "")
+            return "{탭}"
+        new_inside = inside.replace("o", "")
+        return f"{{{new_inside}}}"
 
     cleaned_koKR = re.sub(r'\{([^}]+)\}', replace_brace_costs, koKR)
 
@@ -149,10 +150,7 @@ def clean_enus_text(text):
 
 def extract_core_key_and_type(key: str):
     """
-    주어진 key 문자열에서 core 키워드와 type(body/title)을 추출한다.
-    - 접두어 제거 (AbilityHanger/Keyword/, AbilityHanger/AbilityWord/)
-    - 접미어 파악: _Body, _Title → type 분류
-    - '_Reference'는 core 내부에서만 제거
+    주어진 key 문자열에서 core 키워드, type(body/title), reference 여부를 추출한다.
     """
     key = key.lower()
 
@@ -160,22 +158,25 @@ def extract_core_key_and_type(key: str):
     key = key.replace("abilityhanger/keyword/", "")
     key = key.replace("abilityhanger/abilityword/", "")
 
-    # 우선 type 추출 (접미어 유지)
+    is_reference = key.endswith('_reference')
+    if is_reference:
+        # _reference 접미어 제거
+        key = key[:-10]
+
+    # type 추출
     if key.endswith("_body"):
         key_type = "body"
-        core_part = re.sub(r'_body$', '', key)
+        core_part = key[:-5]
     elif key.endswith("_title"):
         key_type = "title"
-        core_part = re.sub(r'_title$', '', key)
+        core_part = key[:-6]
     else:
         key_type = "body"
         core_part = key
 
-    # '_reference'가 core 안에 있다면 제거
-    core_part = re.sub(r'reference', '', core_part)
-    core = core_part.strip('_')  # 남은 불필요한 '_' 제거
+    core = core_part.strip('_')
 
-    return core, key_type
+    return core, key_type, is_reference
 
 
 # 새로 만든 로직
@@ -208,7 +209,7 @@ def build_annotation_dictionary_from_file():
             if not key.startswith("AbilityHanger/Keyword/") and not key.startswith("AbilityHanger/AbilityWord/"):
                 continue  #
 
-            core, key_type = extract_core_key_and_type(key)
+            core, key_type, is_reference = extract_core_key_and_type(key)
             last_segment = key.split('/')[-1]
             kokr = replace_sprite_tags(kokr)
             kokr = replace_ability_cost_token(kokr)
@@ -219,7 +220,8 @@ def build_annotation_dictionary_from_file():
                 "key": key,
                 "type": key_type,
                 "enUS": enus_cleaned if enus else "",
-                "koKR": kokr.strip() if kokr else ""
+                "koKR": kokr.strip() if kokr else "",
+                "is_reference": is_reference
             }
             if core not in ANNOTATION_DATA_DETAILED:
                 ANNOTATION_DATA_DETAILED[core] = {"variants": []}
@@ -263,28 +265,67 @@ def build_annotation_dictionary_from_file():
 def get_ability_annotation(ability_name, used_cores: set):
     cleaned_name = clean_ability_name_for_matching(ability_name)
 
-    # Step 1: title 매칭 - 공백 제거 방식 통일
+    all_titles = []
     for core, data in ANNOTATION_DATA_DETAILED.items():
         variants = data["variants"]
         for idx, variant in enumerate(variants):
             if variant["type"] == "title":
-                # 🔽 title도 공백 제거해서 비교
                 title_en = re.sub(r'\s+', '', variant["enUS"].strip().lower())
+                if title_en:
+                    all_titles.append({
+                        'title': title_en,
+                        'core': core,
+                        'variants': variants,
+                        'idx': idx
+                    })
 
-                if title_en and title_en in cleaned_name:
-                    if core in used_cores:
-                        return None
+    sorted_titles = sorted(all_titles, key=lambda x: len(x['title']), reverse=True)
 
-                    if idx > 0 and variants[idx - 1]["type"] == "body":
-                        body_koKR = variants[idx - 1]["koKR"]
-                        if body_koKR:
-                            used_cores.add(core)
-                            return body_koKR
+    for item in sorted_titles:
+        title_en = item['title']
+        core = item['core']
 
-                    for j in range(len(variants)):
-                        if variants[j]["type"] == "body" and variants[j]["koKR"]:
-                            used_cores.add(core)
-                            return variants[j]["koKR"]
+        if title_en == 'equipment':
+            continue
+
+        if title_en in cleaned_name:
+            if core in used_cores:
+                continue
+
+            # --- Start of special keyword logic ---
+            # Disguise must have a cost to be annotated
+            if title_en == 'disguise':
+                if not re.search(r'\bdisguise\s*\{[^}]+\}', ability_name, re.IGNORECASE):
+                    continue
+            
+            # Equip must have a cost to be annotated
+            if title_en == 'equip':
+                if not re.search(r'\bequip\s*\{[^}]+\}', ability_name, re.IGNORECASE):
+                    continue
+            # --- End of special keyword logic ---
+
+            variants = item['variants']
+            idx = item['idx']
+
+            # --- Start of prioritized body search ---
+            all_body_variants = [v for v in variants if v["type"] == "body" and v["koKR"]]
+            
+            # Priority 1: Any non-reference body
+            normal_body = next((v['koKR'] for v in all_body_variants if not v.get('is_reference', False)), None)
+            if normal_body:
+                used_cores.add(core)
+                return normal_body
+
+            # Priority 2: Any reference body
+            reference_body = next((v['koKR'] for v in all_body_variants if v.get('is_reference', False)), None)
+            if reference_body:
+                used_cores.add(core)
+                return reference_body
+            # --- End of prioritized body search ---
+
+            # If match found but no body, stop to prevent shorter matches.
+            used_cores.add(core)
+            return None
 
     return None
 
@@ -398,6 +439,15 @@ def get_localization_value(cursor, loc_id, lang_col):
     return result[0] if result else None
 
 
+def process_numeral_in_annotation(annotation, enUS_text):
+    if 'numeral' in annotation and enUS_text:
+        match = re.search(r'(\d+)$', enUS_text.strip())
+        if match:
+            number = match.group(1)
+            return annotation.replace('numeral', number)
+    return annotation
+
+
 def process_ability_ids(cursor, ability_ids, subtypes):
 
     text_parts = []
@@ -405,15 +455,13 @@ def process_ability_ids(cursor, ability_ids, subtypes):
     ability_id_list = ability_ids.split(',')
     used_cores = set()
     is_saga = subtypes and '347' in subtypes.split(',')
-
-    # Check if 260 is in the list 미리읽기일 경우 
-    is_prelude_first = ability_id_list and ability_id_list[0].split(':')[-1] == '614628'
     
     # Create a list of ability parts
     for idx, ability_id in enumerate(ability_id_list):
 
         parts = ability_id.split(':')
         loyalty_cost = None
+        ability_key = parts[0]
         loc_id = parts[-1]  # The part after the last ':'
         
         cursor.execute('''
@@ -430,35 +478,41 @@ def process_ability_ids(cursor, ability_ids, subtypes):
         
         if koKR_value:
             if is_saga:  # 서사시
-                if loc_id == '614628':
-                    text_parts.append(koKR_value)
-                    annotationed_parts.append(koKR_value)
-                else:
-                    base_index = ability_id_list.index(ability_id)
-                    if is_prelude_first:
-                        base_index -= 1
-                    index = base_index + 1
-                    numbered_text = f"{index} — {koKR_value}"
+                cursor.execute('SELECT BaseIdNumeral FROM Abilities WHERE Id = ?', (ability_key,))
+                result = cursor.fetchone()
+                base_id_numeral = result[0] if result else None
+
+                if base_id_numeral is not None and base_id_numeral != 0:
+                    # Saga chapter ability
+                    numbered_text = f"{base_id_numeral} — {koKR_value}"
 
                     annotated_text = numbered_text
                     if annotation and annotation != "X":
+                        annotation = process_numeral_in_annotation(annotation, enUS_value)
                         annotated_text += f" [sup][{annotation}][/sup]"
 
                     text_parts.append(numbered_text)
                     annotationed_parts.append(annotated_text)
+                else:
+                    # Not a chapter ability (e.g., Read Ahead)
+                    text_parts.append(koKR_value)
+                    annotationed_parts.append(koKR_value)
+
             elif loyalty_cost is not None:
                 formatted_text = f"{loyalty_cost} : {koKR_value}"
                 annotated_text = formatted_text
                 if annotation and annotation != "X":
+                    annotation = process_numeral_in_annotation(annotation, enUS_value)
                     annotated_text += f" [sup][{annotation}][/sup]"
                 text_parts.append(formatted_text)
                 annotationed_parts.append(annotated_text)
             else:  # 그 이외 능력일시
                 plain_text = koKR_value
-                annotationed_text = koKR_value
+                annotated_text = koKR_value
                 if annotation and annotation != "X":
-                    annotationed_text += f" [sup][{annotation}][/sup]"
-                annotationed_parts.append(annotationed_text)
+                    annotation = process_numeral_in_annotation(annotation, enUS_value)
+                    annotated_text += f" [sup][{annotation}][/sup]"
+                annotationed_parts.append(annotated_text)
 
                 text_parts.append(plain_text)
                 
@@ -521,7 +575,7 @@ def fetch_data_and_create_json(file):
 
             # Find card_name using TitleId
             card_name = get_localization_value(cursor, title_id, 'koKR') if title_id else None
-            alt_card_name = get_localization_value(cursor, alt_title_id, 'enUS') if alt_title_id else None
+            # alt_card_name = get_localization_value(cursor, alt_title_id, 'enUS') if alt_title_id else None
             search_value = get_localization_value(cursor, title_id, 'enUS') if title_id else None
             type_name = get_localization_value(cursor, type_id, 'koKR') if type_id else None
             subtype_name = get_localization_value(cursor, subtype_id, 'koKR') if subtype_id else None
@@ -596,8 +650,8 @@ def fetch_data_and_create_json(file):
                 record['text'] = plain_text
             if annotationed_text:
                 record['annotationed_text'] = annotationed_text
-            if alt_card_name:
-                record['alt_card_name'] = alt_card_name
+            # if alt_card_name:
+            #     record['alt_card_name'] = alt_card_name
             
             data.append(record)
 
