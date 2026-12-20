@@ -6,7 +6,10 @@
     "test": "node --test",
     "dev": "wrangler dev --local --ip 127.0.0.1",
     "build": "wrangler deploy --dry-run",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "predev": "python data_modifier.py --check",
+    "pretest": "python data_modifier.py --check",
+    "predeploy": "python data_modifier.py --check"
   },
   "devDependencies": {
     "wrangler": "4.172.1"

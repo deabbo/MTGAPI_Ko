@@ -1,0 +1,374 @@
+[
+  {
+    "Key": "AbilityHanger/Keyword/Conjure_Body",
+    "KoKR": "카드를 불러 게임에 추가합니다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Conjure_Title",
+    "KoKR": "부른다"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover10_Body",
+    "KoKR": "마나 비용이 10 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover10_Title",
+    "KoKR": "탐색 10"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover3_Body",
+    "KoKR": "마나 비용이 3 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover3_Title",
+    "KoKR": "탐색 3"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover4_Body",
+    "KoKR": "마나 비용이 4 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover4_Title",
+    "KoKR": "탐색 4"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover5_Body",
+    "KoKR": "마나 비용이 5 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Discover5_Title",
+    "KoKR": "탐색 5"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/DiscoverX_Body",
+    "KoKR": "마나 비용이 X 이하인 대지가 아닌 카드를 추방할 때까지 서고 맨 위의 카드를 추방한다. 당신은 해당 카드를 마나 비용 없이 발동하거나 손으로 가져갈 수 있다. 나머지 카드는 서고 맨 밑에 무작위 순서로 추가한다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/DiscoverX_Title",
+    "KoKR": "탐색 X"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/EmpowerJaceX_Body",
+    "KoKR": "당신이 조종하는 제이스 토큰 한 개에 충성 카운터 {numeral}개를 올려놓는다. 당신이 제이스 토큰을 조종하지 않는다면, 우선 \"[-1]: 감시 1을 한다.\" 및 \"[-3]: 카드 한 장을 뽑는다.\"를 가진 청색 제이스 플레인즈워커 토큰 한 개를 만든다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/EmpowerJace_Body",
+    "KoKR": "당신이 조종하는 제이스 토큰 한 개에 충성 카운터 한 개를 올려놓는다. 당신이 제이스 토큰을 조종하지 않는다면, 우선 \"[-1]: 감시 1을 한다.\" 및 \"[-3]: 카드 한 장을 뽑는다.\"를 가진 청색 제이스 플레인즈워커 토큰 한 개를 만든다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/EndureN",
+    "KoKR": "감내 {numeral}"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Harness_Body",
+    "KoKR": "활용되면 이 지속물의 기원 능력이 활성화된다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Harness_Title",
+    "KoKR": "활용"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Harness_UB_Body",
+    "KoKR": "활용되면 이 지속물의 ∞ 능력이 활성화된다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Perpetual_Title",
+    "KoKR": "영구"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Recruit_Title",
+    "KoKR": "모병"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Seek_Body",
+    "KoKR": "카드를 발견하려면, 당신의 서고에서 무작위 카드 한 장을 당신의 손에 넣는다."
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Seek_Title",
+    "KoKR": "발견"
+  },
+  {
+    "Key": "AbilityHanger/Keyword/Sneak_Title",
+    "KoKR": "잠행"
+  },
+  {
+    "Key": "AbilityHanger/LayeredEffect/PerpetualPowerToughness_Title",
+    "KoKR": "영구적인 공격력 및 방어력 변경"
+  },
+  {
+    "Key": "AbilityHanger/PhyrexianMana_Title",
+    "KoKR": "피렉시아 마나"
+  },
+  {
+    "Key": "Achievements/Core/Advanced/KeywordSoup_desc",
+    "KoKR": "매치메이킹 게임에서 비행, 경계, 돌진, 생명연결, 신속을 가진 생물로 공격하십시오."
+  },
+  {
+    "Key": "Achievements/Core/Advanced/KeywordSoup_desc_alt",
+    "KoKR": "비행, 경계, 돌진, 생명연결, 신속을 가진 생물로 공격하십시오."
+  },
+  {
+    "Key": "Achievements/Core/Black/ReanimatorOneshot_desc",
+    "KoKR": "매치메이킹 게임에서 마나 비용이 8 이상인 생물이 당신의 무덤에서 전장으로 들어오도록 하십시오"
+  },
+  {
+    "Key": "Achievements/Core/Black/ReanimatorOneshot_desc_alt",
+    "KoKR": "마나 비용이 8 이상인 생물 카드가 당신의 무덤에서 전장으로 들어오도록 하십시오"
+  },
+  {
+    "Key": "Achievements/Core/Formats/Explorer_1_desc",
+    "KoKR": "파이어니어 매치메이킹 게임을 25번 플레이하십시오."
+  },
+  {
+    "Key": "Achievements/Core/Formats/Explorer_2_desc",
+    "KoKR": "파이어니어 매치메이킹 게임을 150번 플레이하십시오."
+  },
+  {
+    "Key": "Achievements/Core/Formats/Explorer_3_desc",
+    "KoKR": "파이어니어 매치메이킹 게임을 450번 플레이하십시오."
+  },
+  {
+    "Key": "Achievements/TRK/Archetypes/Resistance_is_Futile_desc",
+    "KoKR": "매치메이킹 게임 횟수에 상관없이 보그 주문을 100번 발동하십시오."
+  },
+  {
+    "Key": "Codex/Profile_Constructed",
+    "KoKR": "<color #E9E9F6><b>컨스트럭티드</b><color #CCCCCC> 형식은 <color #E9E9F6><b>스탠다드</b><color #CCCCCC>, <color #E9E9F6><b>알케미</b><color #CCCCCC>, <color #E9E9F6><b>파이어니어</b><color #CCCCCC>, <color #E9E9F6><b>역사</b><color #CCCCCC> 같이 자신만의 덱을 사용합니다. 해당 형식에서는 합법적으로 사용할 수 있는 카드만 사용하지만 게임의 \"규칙\"은 모든 컨스트럭티드 형식에서 동일합니다. 이 형식의 결과는 등급전에서 플레이하는 경우에만 순위에 영향을 미칩니다. 대부분의 이벤트와 대기열에서는 아무런 부담 없이 플레이할 수 있습니다!"
+  },
+  {
+    "Key": "Codex/RotationRenewal_2",
+    "KoKR": "<color #E9E9F6><b>새단장 시즌</b> 중 MTG 아레나 및 테이블탑 매직: 더 개더링 모두 로테이션합니다. 가을 세트가 출시되면 <b>스탠다드</b> 및 <b>알케미</b>에서 가장 오래된 대략 네 개의 세트가 퇴출되어 해당 형식에서 사용할 수 없는 카드가 된다는 의미입니다. 하지만 이러한 세트는 여전히 MTG 아레나의 비로테이션 모드인 <b>역사적</b>, <b>파이어니어</b>, <b>역사적 난투</b>에서 사용할 수 있습니다."
+  },
+  {
+    "Key": "Codex/RotationRenewal_2b",
+    "KoKR": "<color #E9E9F6><b>새단장 시즌</b> 중 MTG 아레나 및 테이블탑 매직: 더 개더링 모두 로테이션합니다. 가을 세트가 출시되면 <b>스탠다드</b> 및 <b>알케미</b>의 가장 오래된 대략 네 개의 세트가 퇴출되어 해당 형식에서 사용할 수 없는 카드가 된다는 의미입니다. 하지만 이러한 세트는 여전히 MTG 아레나의 비순환 모드인 <b>파이어니어</b>, <b>역사적</b>, <b>난투</b> 및 <b>영원</b>에서 사용할 수 있습니다."
+  },
+  {
+    "Key": "Codex/ThePlayBlade_FindMatch",
+    "KoKR": "<color #E9E9F6><b>매치 찾기</b><color #CCCCCC>를 통해 <i>등급전, 플레이, 난투</i> 컨스트럭티드 대기열에 참가할 수 있습니다!<br><br><color #E9E9F6><b><indent=5%>• 등급전</b><color #CCCCCC>에서는 스탠다드, 알케미, 역사적, 파이어니어 컨스트럭티드 형식에서 실력을 시험할 수 있습니다. 이 대기열의 매치는 시즌 등급에 영향을 줍니다. 한 번의 게임을 플레이하는 단판승이나 사이드보드가 포함된 게임에서 두 번의 매치를 먼저 승리한 플레이어가 승리하는 3판 2선승을 선택할 수 있습니다.<br><br><color #E9E9F6><b><indent=5%>• 플레이</b><color #CCCCCC>에서는 동일한 형식을 플레이하지만, 컨스트럭티드 등급에 영향을 주지 않습니다. 단판승이나 3판 2선승을 선택할 수 있고 봇 매치에서 스파키를 상대할 수도 있습니다!<br><br><color #E9E9F6><b><indent=5%>• 난투</b><color #CCCCCC>는 난투 및 스탠다드 난투의 캐주얼 싱글톤 형식(덱에 각 카드의 한 장만 허용되는 형식)을 플레이할 수 있습니다! 커맨더를 선택하고 덱을 만들어 전투하십시오!"
+  },
+  {
+    "Key": "Codex/WaysToPlay/Formats/Constructed_Explorer_A",
+    "KoKR": "<indent=5%><color #E9E9F6><b>파이어니어</b><color #CCCCCC>는 스탠다드와 마찬가지로 진정한 종이 형식입니다. 하지만 스탠다드와는 달리 카드가 로테이션하지 않아 영원히 합법입니다! 아레나에 있고 2013년(라브니카로의 귀환) 이후 스탠다드에서 합법인 카드도 합법입니다. 다시 말하지만 MTG 아레나는 카드의 합법성을 쉽게 이해할 수 있게 해주고 덱 구성 필터를 사용하면 필요한 카드를 찾을 수 있습니다!"
+  },
+  {
+    "Key": "Codex/WaysToPlay/Formats/Constructed_Explorer_Header",
+    "KoKR": "<indent=5%>파이어니어"
+  },
+  {
+    "Key": "Codex/WaysToPlay/Formats/Constructed_Historic_A",
+    "KoKR": "<indent=5%><color #E9E9F6><b>역사적</b><color #CCCCCC>은 카드가 로테이션하지 않는다는 점에서 파이어니어와 비슷합니다. 가장 큰 차이점은 디지털 우선 카드와 2013년 이전 종이 카드를 포함해 MTG 아레나 대부분의 카드를 원하는 대로 사용할 수 있다는 것입니다. 실제로 카드가 금지되거나 유예된 적이 없다면 역사적에서 합법일 가능성이 높습니다! 폭넓지만 엄선된 매직: 더 개더링의 경험을 찾고 있다면 역사적이 바로 여러분이 찾는 형식입니다!"
+  },
+  {
+    "Key": "DuelScene/ClientPrompt/ExaminePerpetual",
+    "KoKR": "영구 카드 보기"
+  },
+  {
+    "Key": "DuelScene/FaceHanger/Conjure",
+    "KoKR": "부른다"
+  },
+  {
+    "Key": "DuelScene/FaceHanger/Original",
+    "KoKR": "원본"
+  },
+  {
+    "Key": "DuelScene/SettingsMenu/Gameplay/FloatAll",
+    "KoKR": "모든 마나 뽑기"
+  },
+  {
+    "Key": "Events/Event_Desc_Explorer_Challenge",
+    "KoKR": "파이어니어 덱으로 3판 2선승 매치를 플레이하십시오! 승리한 횟수에 따라 보상을 받습니다."
+  },
+  {
+    "Key": "Events/Event_Desc_Explorer_Event",
+    "KoKR": "파이어니어 덱으로 게임을 플레이하고 승리한 횟수에 따라 보상을 받으십시오!"
+  },
+  {
+    "Key": "Events/Event_Desc_Explorer_Ladder",
+    "KoKR": "파이어니어는 2012년 10월로 거슬러 올라가는 스탠다드 세트의 카드를 사용합니다. 결과는 컨스트럭티드 등급에 영향을 미칩니다."
+  },
+  {
+    "Key": "Events/Event_Desc_Pioneer_Showcase",
+    "KoKR": "경쟁전 쇼케이스 이벤트와 함께 아레나의 파이어니어 출시를 기념하세요!\n 파이어니어 덱으로 3판 2선승 매치를 플레이하십시오! 승리한 횟수에 따라 보상을 받습니다.\n참가할 때마다 보상으로 새로운 아레나 파이어니어 카드를 받습니다:\n\n침식의 황야\n니사의 패배\n굽기\n카줄의 통행세 징수원\n비트는 통곡\n트리톤 해안추적자\n교각 전투\n우진의 성소\n격노한 보르보리그모스\n마그마의 통찰력\n락도스 부적"
+  },
+  {
+    "Key": "Events/Event_Desc_QualifierPlayIn_Bo1_Pioneer",
+    "KoKR": "이번 달의 예선 주말이 다가옵니다! 아직 자격을 갖추지 못했다면, 이번 플레이인 이벤트에서 모든 여섯 번의 승리를 거두고 자격을 얻으십시오. \n이번 플레이인 이벤트의 형식은 개인 타이머를 사용하는 파이어니어 단판 매치입니다. 여섯 게임에서 승리하고 다음 주의 예선 주말에 참가하세요!\n<size=100%><b><color=\"red\">이벤트에 참가하려면 18세 이상이어야 합니다. 모든 지역에서 가능한 것은 아닙니다. 이러한 이벤트가 금지된 지역에서는 적용되지 않습니다. 추가 사용약관이 적용됩니다. <u><link=https://magic.gg/events/qualifier-weekend?utm_medium=product&utm_source=arena>여기</link></u>에서 세부 내용을 확인하십시오.</color></b></size>"
+  },
+  {
+    "Key": "Events/Event_Desc_QualifierPlayIn_Bo3_Pioneer",
+    "KoKR": "이번 달의 예선 주말이 임박했습니다! 아직 자격을 갖추지 못했다면, 이번 플레이인 이벤트에서 모든 여섯 번의 승리를 거두고 자격을 얻으십시오. \n이번 플레이인 이벤트의 형식은 사이드보드와 개인 타이머를 사용하는 파이어니어 3판 2선승 매치입니다. 네 게임에서 승리하고 다음 주의 예선 주말에 참가하세요!\n<size=100%><b><color=\"red\">이벤트에 참가하려면 18세 이상이어야 합니다. 모든 지역에서 가능한 것은 아닙니다. 이러한 이벤트가 금지된 지역에서는 적용되지 않습니다. 추가 사용약관이 적용됩니다. <u><link=https://magic.gg/events/qualifier-weekend?utm_medium=product&utm_source=arena>여기</link></u>에서 세부 내용을 확인하십시오.</color></b></size>"
+  },
+  {
+    "Key": "Events/Event_Desc_Sealed_PIO_Devotion",
+    "KoKR": "`<i>파이어니어 마스터</i> 팩을 6개 받습니다. 선택한 카드는 내 카드에 추가되며 이 카드와 기본 대지를 사용해 40장 덱을 만듭니다. 게임을 플레이하고 승리한 횟수에 따른 보상을 받으십시오!\n\n현재 보너스 시트: <b>헌신</b>\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"> <b>템포 비행생물</b> 하늘로 날아오르십시오! 순간주문과 다른 능력을 사용해 비행 생물이 승리를 쟁취할 때까지 지상을 지키십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"> <b>무덤 컨트롤</b> 무덤을 자원으로 활용하는 충격적인 주문으로 장기적인 게임을 지배하고 승리를 쟁취하십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"> <b>치명적인 미드레인지</b> 상대의 위협을 태우고 파괴하여 주도권을 잡으십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"> <b>공격력의 중요성</b> 힘은 옳은 것입니다! 가장 큰 생물을 배치하고 강하게 공격해 상대를 순식간에 제압하십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"> <b>부여마법</b> 강력한 마법진과 다른 부여마법을 부여하여 강력한 위협을 가하고 상대를 짓밟으십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"> <b>희생</b> 사후 세계에서 힘을 찾으십시오. 생물을 희생해 주문을 강화하십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"> <b>기량</b> 순간마법과 집중마법을 휘둘러 생물을 욱 강하게 만들고 막대한 피해를 입히십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"> <b>무덤 괴물</b> 죽음은 끝이 아닙니다. 잘 채워진 무덤으로 강력한 위협을 부활시키고 재활용하며 생물을 키우십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"> <b>영웅</b> 마법진의 지원을 받고 주문으로 강화된 당신의 영웅적인 생물이 공격적인 전술로 전장으로 돌진합니다!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"> <b>관문 통합</b> 라브니카의 관문을 마스터하고 마나를 사용해 다양한 색상의 강력한 주문을 발동하십시오!"
+  },
+  {
+    "Key": "Events/Event_Desc_Sealed_PIO_Planeswalkers",
+    "KoKR": "`<i>파이어니어 마스터</i> 팩을 6개 받습니다. 선택한 카드는 내 카드에 추가되며 이 카드와 기본 대지를 사용해 40장 덱을 만듭니다. 게임을 플레이하고 승리한 횟수에 따른 보상을 받으십시오!\n\n현재 보너스 시트: <b>헌신</b>\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"> <b>템포 비행생물</b> 하늘로 날아오르십시오! 순간주문과 다른 능력을 사용해 비행 생물이 승리를 쟁취할 때까지 지상을 지키십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"> <b>무덤 컨트롤</b> 무덤을 자원으로 활용하는 충격적인 주문으로 장기적인 게임을 지배하고 승리를 쟁취하십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"> <b>치명적인 미드레인지</b> 상대의 위협을 태우고 파괴하여 주도권을 잡으십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"> <b>공격력의 중요성</b> 힘은 옳은 것입니다! 가장 큰 생물을 배치하고 강하게 공격해 상대를 순식간에 제압하십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"> <b>부여마법</b> 강력한 마법진과 다른 부여마법을 부여하여 강력한 위협을 가하고 상대를 짓밟으십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"> <b>희생</b> 사후 세계에서 힘을 찾으십시오. 생물을 희생해 주문을 강화하십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"> <b>기량</b> 순간마법과 집중마법을 휘둘러 생물을 욱 강하게 만들고 막대한 피해를 입히십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"> <b>무덤 괴물</b> 죽음은 끝이 아닙니다. 잘 채워진 무덤으로 강력한 위협을 부활시키고 재활용하며 생물을 키우십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"> <b>영웅</b> 마법진의 지원을 받고 주문으로 강화된 당신의 영웅적인 생물이 공격적인 전술로 전장으로 돌진합니다!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"> <b>관문 통합</b> 라브니카의 관문을 마스터하고 마나를 사용해 다양한 색상의 강력한 주문을 발동하십시오!"
+  },
+  {
+    "Key": "Events/Event_Desc_Sealed_PIO_Spells",
+    "KoKR": "`<i>파이어니어 마스터</i> 팩을 6개 받습니다. 선택한 카드는 내 카드에 추가되며 이 카드와 기본 대지를 사용해 40장 덱을 만듭니다. 게임을 플레이하고 승리한 횟수에 따른 보상을 받으십시오!\n\n현재 보너스 시트: <b>헌신</b>\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"> <b>템포 비행생물</b> 하늘로 날아오르십시오! 순간주문과 다른 능력을 사용해 비행 생물이 승리를 쟁취할 때까지 지상을 지키십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"> <b>무덤 컨트롤</b> 무덤을 자원으로 활용하는 충격적인 주문으로 장기적인 게임을 지배하고 승리를 쟁취하십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"> <b>치명적인 미드레인지</b> 상대의 위협을 태우고 파괴하여 주도권을 잡으십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"> <b>공격력의 중요성</b> 힘은 옳은 것입니다! 가장 큰 생물을 배치하고 강하게 공격해 상대를 순식간에 제압하십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"> <b>부여마법</b> 강력한 마법진과 다른 부여마법을 부여하여 강력한 위협을 가하고 상대를 짓밟으십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"> <b>희생</b> 사후 세계에서 힘을 찾으십시오. 생물을 희생해 주문을 강화하십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"> <b>기량</b> 순간마법과 집중마법을 휘둘러 생물을 욱 강하게 만들고 막대한 피해를 입히십시오!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xB\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"> <b>무덤 괴물</b> 죽음은 끝이 아닙니다. 잘 채워진 무덤으로 강력한 위협을 부활시키고 재활용하며 생물을 키우십시오.\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xR\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xW\"> <b>영웅</b> 마법진의 지원을 받고 주문으로 강화된 당신의 영웅적인 생물이 공격적인 전술로 전장으로 돌진합니다!\n\n<sprite=\"SpriteSheet_ManaIcons\" name=\"xG\"><sprite=\"SpriteSheet_ManaIcons\" name=\"xU\"> <b>관문 통합</b> 라브니카의 관문을 마스터하고 마나를 사용해 다양한 색상의 강력한 주문을 발동하십시오!"
+  },
+  {
+    "Key": "Events/Event_Desc_Traditional_Explorer_Event",
+    "KoKR": "사이드보드가 있는 파이어니어 덱으로 3판 2선승제 매치를 플레이하고 승리한 횟수에 따라 보상을 받으십시오!"
+  },
+  {
+    "Key": "Events/Event_Desc_Traditional_Explorer_Ladder",
+    "KoKR": "파이어니어는 2012년 10월로 거슬러 올라가는 스탠다드 세트의 카드를 사용합니다. 사이드보드가 있는 3판 2선승제 매치를 플레이하십시오. 결과는 컨스트럭티드 등급에 영향을 미칩니다."
+  },
+  {
+    "Key": "Events/Event_Desc_Traditional_Explorer_Play",
+    "KoKR": "파이어니어는 2012년 10월로 거슬러 올라가는 스탠다드 세트의 카드를 사용합니다. 사이드보드가 있는 3판 2선승제 매치를 플레이하십시오."
+  },
+  {
+    "Key": "Events/Event_Title_Explorer_Challenge",
+    "KoKR": "파이어니어 메타게임 챌린지"
+  },
+  {
+    "Key": "Events/Event_Title_Explorer_Event",
+    "KoKR": "파이어니어 이벤트"
+  },
+  {
+    "Key": "Events/Event_Title_Explorer_Ladder",
+    "KoKR": "파이어니어 등급전"
+  },
+  {
+    "Key": "Events/Event_Title_Explorer_Play",
+    "KoKR": "파이어니어 플레이"
+  },
+  {
+    "Key": "Events/Event_Title_PIO_Premier_Draft",
+    "KoKR": "파이어니어 마스터 프리미어 드래프트"
+  },
+  {
+    "Key": "Events/Event_Title_PIO_Trad_Draft",
+    "KoKR": "파이어니어 마스터 전통 드래프트"
+  },
+  {
+    "Key": "Events/Event_Title_Pioneer_Showcase",
+    "KoKR": "파이어니어 쇼케이스"
+  },
+  {
+    "Key": "Events/Event_Title_Sealed_PIO",
+    "KoKR": "파이어니어 마스터 실드"
+  },
+  {
+    "Key": "Events/Event_Title_Trad_Sealed_PIO",
+    "KoKR": "파이어니어 마스터 전통 실드"
+  },
+  {
+    "Key": "Events/Event_Title_Traditional_Explorer_Event",
+    "KoKR": "전통 파이어니어 이벤트"
+  },
+  {
+    "Key": "Events/Event_Title_Traditional_Explorer_Ladder",
+    "KoKR": "전통 파이어니어 등급전"
+  },
+  {
+    "Key": "Events/Event_Title_Traditional_Explorer_Play",
+    "KoKR": "전통 파이어니어 플레이"
+  },
+  {
+    "Key": "General/Sets/PIO",
+    "KoKR": "파이어니어 마스터"
+  },
+  {
+    "Key": "MainNav/BannedCards/Subtitle_Banned_Explorer",
+    "KoKR": "파이어니어 금지 목록에 다음 카드가 추가되었습니다."
+  },
+  {
+    "Key": "MainNav/BannedCards/Subtitle_Restricted_Explorer",
+    "KoKR": "파이어니어 제한 목록에 다음 카드가 추가되었습니다."
+  },
+  {
+    "Key": "MainNav/BannedCards/Subtitle_Suspended_Explorer",
+    "KoKR": "파이어니어 유예 목록에 다음 카드가 추가되었습니다."
+  },
+  {
+    "Key": "MainNav/BannedCards/Title_Banned_Explorer",
+    "KoKR": "금지된 파이어니어 카드"
+  },
+  {
+    "Key": "MainNav/BannedCards/Title_Restricted_Explorer",
+    "KoKR": "제한된 파이어니어 카드"
+  },
+  {
+    "Key": "MainNav/BannedCards/Title_Suspended_Explorer",
+    "KoKR": "유예된 파이어니어 카드"
+  },
+  {
+    "Key": "MainNav/DeckFormat/Explorer",
+    "KoKR": "파이어니어"
+  },
+  {
+    "Key": "MainNav/DeckFormat/Pioneer",
+    "KoKR": "아레나 파이어니어"
+  },
+  {
+    "Key": "MainNav/DeckFormat/TraditionalExplorer",
+    "KoKR": "전통 파이어니어"
+  },
+  {
+    "Key": "MainNav/DeckFormat/TraditionalPioneer",
+    "KoKR": "전통 아레나 파이어니어"
+  },
+  {
+    "Key": "MainNav/DeckManager/DeckManager_Top_Clone",
+    "KoKR": "복사하기"
+  },
+  {
+    "Key": "MainNav/DeckManager/DeckManager_Top_Favorite",
+    "KoKR": "즐겨찾기"
+  },
+  {
+    "Key": "MainNav/General/ExplorerPack_Desc",
+    "KoKR": "팩은 MTG 아레나에서 합법인 무작위 파이어니어 세트입니다"
+  },
+  {
+    "Key": "MainNav/Mailbox/2024_44_0_PM1_Announcement_Description",
+    "KoKR": "매직을 탐험할 준비가 되셨나요? 3개의 팩을 가지고 파이어니어 마스터 플레이를 시작하세요."
+  },
+  {
+    "Key": "MainNav/Mailbox/2024_44_0_PM1_Announcement_Title",
+    "KoKR": "파이어니어 마스터가 찾아왔습니다!"
+  },
+  {
+    "Key": "MainNav/PrivateGame/ExplorerCards",
+    "KoKR": "파이어니어 카드"
+  },
+  {
+    "Key": "MainNav/PrivateGame/ExplorerTournamentMatch",
+    "KoKR": "파이어니어 토너먼트 매치"
+  },
+  {
+    "Key": "MainNav/Store/Popups/SetRotation/RotatingOutSoonStandard_Message",
+    "KoKR": "경고: 이 세트의 카드는 가을에 로테이션되면 스탠다드 형식에서 사용할 수 없게 됩니다. 파이어니어와 역사적 모드에서는 계속 플레이할 수 있습니다."
+  },
+  {
+    "Key": "MainNav/Store/Tags/ExplorerLegal",
+    "KoKR": "파이어니어에서 사용 가능"
+  },
+  {
+    "Key": "NPE/PLP/Playblade/sparkyIntroExplorer_01",
+    "KoKR": "파이어니어를 소개합니다!"
+  },
+  {
+    "Key": "NPE/PLP/Playblade/sparkyIntroExplorer_02",
+    "KoKR": "파이어니어는 실물 매직 카드만 사용하는 비 로테이션 형식입니다."
+  },
+  {
+    "Key": "NPE/PLP/Playblade/sparkyIntroExplorer_07",
+    "KoKR": "파이어니어 형식에서는 카드가 로테이션되지 않습니다."
+  },
+  {
+    "Key": "NPE/PLP/Playblade/sparkyIntroExplorer_09",
+    "KoKR": "오래된 카드와 새로운 카드 모두 파이어니어에 추가됩니다."
+  },
+  {
+    "Key": "PlayBlade/Filters/Dynamic/PIOLimitedTitle",
+    "KoKR": "파이어니어 마스터 리미티드"
+  }
+]

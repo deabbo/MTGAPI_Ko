@@ -3,5 +3,12 @@
   "name": "mtgapi-ko",
   "main": "src/index.js",
   "compatibility_date": "2025-06-07",
-  "observability": { "enabled": true }
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./build/assets",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
 }
