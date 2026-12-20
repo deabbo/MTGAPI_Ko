@@ -166,11 +166,16 @@ def build(data, check=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--extract", action="store_true", help="Read Original_Raw_*.mtga only")
+    parser.add_argument("--extract", action="store_true", help="Read Original_Raw_*.mtga or Raw_*.mtga")
+    parser.add_argument("--cards", type=Path)
+    parser.add_argument("--client", type=Path)
     parser.add_argument("--check", action="store_true", help="Compare tracked files without replacing them")
     args = parser.parse_args()
-    if args.extract:
-        data = extract(original("CardDatabase"), original("ClientLocalization"))
+    if args.extract or args.cards or args.client:
+        cards = args.cards or original("CardDatabase")
+        client = args.client or original("ClientLocalization")
+        print(f"Inputs: {cards.name}, {client.name}")
+        data = extract(cards, client)
         # Keep unrelated client UI and unused localization rows local.
         write(BUILD / "client.original.jsonl", "".join(compact(r) + "\n" for r in data["client"]))
         client_keys = corrections("client", "Key", "KoKR")

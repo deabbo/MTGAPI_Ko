@@ -6,10 +6,24 @@ from tempfile import TemporaryDirectory
 
 from annotations import annotation_for, build_titles
 from data_modifier import BASE, corrected, corrections, format_rules, read_rows, render
-from extract import localizations, open_db
+from extract import localizations, open_db, original
 
 
 class GeneratorTests(unittest.TestCase):
+    def test_input_names(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("CardDatabase", "ClientLocalization"):
+                plain = root / f"Raw_{name}_a.mtga"
+                plain.touch()
+                self.assertEqual(original(name, root), plain)
+                (root / f"Raw_{name}_b.mtga").touch()
+                with self.assertRaises(ValueError):
+                    original(name, root)
+                marked = root / ("Original_" + plain.name)
+                marked.touch()
+                self.assertEqual(original(name, root), marked)
+
     def test_input_is_read_only(self):
         with TemporaryDirectory() as tmp:
             path = Path(tmp) / "sample.mtga"

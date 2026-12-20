@@ -21,7 +21,7 @@ npm run dev
 
 ## 원본 갱신
 
-Original_Raw_CardDatabase_*.mtga와 Original_Raw_ClientLocalization_*.mtga를 각각 하나씩 루트에 둔다. 원본 DB를 Git에 추가하지 않는다. 오역 패치가 적용된 Raw_* 파일은 입력으로 사용하지 않는다.
+게임에서 복사한 Raw_CardDatabase_*.mtga와 Raw_ClientLocalization_*.mtga를 그대로 사용한다. 같은 종류에 Original_Raw_*가 있으면 우선한다. 후보가 여러 개거나 다른 파일을 선택하려면 `python data_modifier.py --extract --cards 카드파일.mtga --client UI파일.mtga`로 지정한다. 파일명만으로 패치 여부를 판단할 수 없으므로 출력되는 파일명을 확인한다. DB는 Git에 추가하지 않는다.
 
 - `python data_modifier.py --extract`로 원본을 읽고 data/base 및 API 스냅샷을 갱신한다. `--extract --check`는 추적 파일을 덮어쓰지 않고 대조한다.
 - [data/base](data/base)에는 인쇄본별 카드와 능력 ID, 관련 한영 텍스트, 주석 및 교정 대상 UI가 JSON Lines 형식으로 들어 있다. 새 교정 대상이 이 범위 밖이면 먼저 교정을 추가하고 원본에서 다시 추출한다.

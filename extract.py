@@ -11,10 +11,13 @@ def open_db(path):
     return sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
 
 
-def original(name):
-    paths = list(ROOT.glob(f"Original_Raw_{name}_*.mtga"))
+def original(name, directory=ROOT):
+    # Prefer an explicitly marked original when a patched copy also exists.
+    paths = sorted(directory.glob(f"Original_Raw_{name}_*.mtga"))
+    if not paths:
+        paths = sorted(directory.glob(f"Raw_{name}_*.mtga"))
     if len(paths) != 1:
-        raise ValueError(f"Expected one original {name} database, got {len(paths)}")
+        raise ValueError(f"Expected one {name} database, got {len(paths)}. Select with --cards and --client.")
     return paths[0]
 
 
