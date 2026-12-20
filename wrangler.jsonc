@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mtgapi-ko",
+  "main": "src/index.js",
+  "compatibility_date": "2025-06-07",
+  "observability": { "enabled": true }
+}
